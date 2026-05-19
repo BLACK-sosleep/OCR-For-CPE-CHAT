@@ -11,9 +11,11 @@ OCR For CPE CHAT/
 |- regulations/
 |- ocr_txt/
 |- translated_en/
+|- translated_th_formal/
 |- scripts/
 |  \- typhoon_ocr_pdfs_to_txt.py
 |  \- typhoon_translate_txt_to_en.py
+|  \- typhoon_translate_txt_to_th_formal.py
 |- .env
 |- requirements.txt
 \- README.md
@@ -26,6 +28,7 @@ OCR For CPE CHAT/
 - ถ้าไม่มี text layer หรือคุณภาพไม่พอ จะส่งไฟล์ไป OCR ผ่าน Typhoon API
 - เก็บผลลัพธ์เป็นไฟล์ `.txt` โดยคงโครงสร้าง path เดิมไว้ใต้ `ocr_txt/`
 - แปลไฟล์ `.txt` เป็นภาษาอังกฤษด้วย Typhoon LLM และแยก output ต่อไฟล์ใต้ `translated_en/`
+- แปลไฟล์ภาษาอังกฤษเป็นภาษาไทยแบบทางการสำหรับเอกสารสารเคมี/เทคนิค และแยก output ต่อไฟล์ใต้ `translated_th_formal/`
 - รองรับ `dry-run`, `overwrite`, เลือกหน้า OCR และ debug การโหลด `.env`
 
 ## Requirements
@@ -148,6 +151,39 @@ python scripts/typhoon_translate_txt_to_en.py --model typhoon-v2.5-30b-a3b-instr
 python scripts/typhoon_translate_txt_to_en.py --chunk-chars 8000 --max-tokens 4096
 ```
 
+### 3. แปลอังกฤษเป็นไทยแบบทางการแยกไฟล์
+
+ใช้สำหรับเอกสารสารเคมี, ความปลอดภัย, SDS, เอกสารห้องปฏิบัติการ, หรือข้อมูลเทคนิค:
+
+```powershell
+python scripts/typhoon_translate_txt_to_th_formal.py
+```
+
+คำสั่งนี้จะ:
+
+- สแกนหาไฟล์ `.txt` ใต้ `translated_en/` ตามค่า default
+- แปลจากอังกฤษเป็นไทยแบบทางการด้วย Typhoon LLM
+- รักษาตัวเลข, หน่วย, CAS number, chemical name, formula, heading และ tag ให้มากที่สุด
+- เขียนผลลัพธ์ไปที่ `translated_th_formal/`
+
+ตัวอย่างที่ใช้บ่อย:
+
+```powershell
+python scripts/typhoon_translate_txt_to_th_formal.py --dry-run
+```
+
+```powershell
+python scripts/typhoon_translate_txt_to_th_formal.py --overwrite
+```
+
+```powershell
+python scripts/typhoon_translate_txt_to_th_formal.py --root translated_en --out-dir translated_th_formal
+```
+
+```powershell
+python scripts/typhoon_translate_txt_to_th_formal.py --chunk-chars 8000 --max-tokens 4096
+```
+
 ## Arguments สำคัญ
 
 - `--root` โฟลเดอร์ต้นทางสำหรับสแกน PDF
@@ -174,6 +210,16 @@ Arguments สำคัญของสคริปต์แปล:
 - `--max-tokens` จำนวน output token สูงสุดต่อ chunk
 - `--system-prompt` override prompt การแปล หากต้องการกำหนด style เอง
 
+Arguments สำคัญของสคริปต์แปลอังกฤษ -> ไทยทางการ:
+
+- `--root` โฟลเดอร์ต้นทางของไฟล์อังกฤษ `.txt`
+- `--out-dir` โฟลเดอร์ปลายทางของไฟล์ภาษาไทย
+- `--overwrite` เขียนทับไฟล์แปลเดิม
+- `--dry-run` ตรวจรายการไฟล์โดยยังไม่เรียก API
+- `--chunk-chars` ขนาด chunk โดยประมาณสำหรับไฟล์ยาว
+- `--max-tokens` จำนวน output token สูงสุดต่อ chunk
+- `--system-prompt` override prompt ได้ หากต้องการศัพท์เฉพาะหน่วยงาน
+
 ## รูปแบบ Output
 
 ถ้ามีไฟล์:
@@ -194,10 +240,17 @@ ocr_txt/announcements/วิชา LNG 2562.txt
 translated_en/announcements/วิชา LNG 2562.txt
 ```
 
+ถ้าแปลอังกฤษเป็นไทยแบบทางการต่อ จะได้:
+
+```text
+translated_th_formal/announcements/วิชา LNG 2562.txt
+```
+
 ## หมายเหตุ
 
 - ถ้าไฟล์มี text layer ที่ดีอยู่แล้ว จะไม่เรียก OCR API
 - ถ้าไม่มี API key และไฟล์นั้นจำเป็นต้อง OCR สคริปต์จะรายงาน error สำหรับไฟล์นั้น
 - สคริปต์แปลจะรักษาไฟล์เป็นคนละไฟล์ ไม่รวมหลายเอกสารเข้าด้วยกัน
+- สคริปต์ `typhoon_translate_txt_to_th_formal.py` ตั้ง prompt ให้เหมาะกับเอกสารสารเคมี/ความปลอดภัย และพยายามรักษาศัพท์เทคนิค, สูตรเคมี, CAS number, และหน่วยวัด
 - โมเดล `Typhoon Translate` มีหน้าโมเดลแยก แต่จากเอกสารที่ตรวจล่าสุดยังไม่เปิดให้ใช้ผ่าน Typhoon API ดังนั้นสคริปต์นี้ใช้ `chat/completions` กับ Typhoon LLM แทน
-- โฟลเดอร์ `ocr_txt/`, `translated_en/` และไฟล์ `.env` ถูก ignore ใน git แล้ว
+- โฟลเดอร์ `ocr_txt/`, `translated_en/`, `translated_th_formal/` และไฟล์ `.env` ถูก ignore ใน git แล้ว

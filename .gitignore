@@ -1,4 +1,5 @@
 .venv/
 ocr_txt/
 translated_en/
+translated_th_formal/
 .env
