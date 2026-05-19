@@ -10,8 +10,10 @@ OCR For CPE CHAT/
 |- curriculum/
 |- regulations/
 |- ocr_txt/
+|- translated_en/
 |- scripts/
 |  \- typhoon_ocr_pdfs_to_txt.py
+|  \- typhoon_translate_txt_to_en.py
 |- .env
 |- requirements.txt
 \- README.md
@@ -23,6 +25,7 @@ OCR For CPE CHAT/
 - ถ้า PDF มี text layer ที่ใช้งานได้ จะดึงข้อความด้วย `pypdf`
 - ถ้าไม่มี text layer หรือคุณภาพไม่พอ จะส่งไฟล์ไป OCR ผ่าน Typhoon API
 - เก็บผลลัพธ์เป็นไฟล์ `.txt` โดยคงโครงสร้าง path เดิมไว้ใต้ `ocr_txt/`
+- แปลไฟล์ `.txt` เป็นภาษาอังกฤษด้วย Typhoon LLM และแยก output ต่อไฟล์ใต้ `translated_en/`
 - รองรับ `dry-run`, `overwrite`, เลือกหน้า OCR และ debug การโหลด `.env`
 
 ## Requirements
@@ -49,6 +52,8 @@ TYPHOON_API_KEY=your_api_key_here
 `--api-key` -> `TYPHOON_API_KEY` -> `api_key` -> `API_KEY`
 
 ## วิธีใช้งาน
+
+### 1. OCR PDF เป็น TXT
 
 รันจาก root ของโปรเจ็กต์:
 
@@ -106,6 +111,43 @@ python scripts/typhoon_ocr_pdfs_to_txt.py --root . --out-dir ocr_txt
 python scripts/typhoon_ocr_pdfs_to_txt.py --debug-env
 ```
 
+### 2. แปล TXT เป็นอังกฤษแยกไฟล์
+
+หลังจากได้ไฟล์ใน `ocr_txt/` แล้ว ให้รัน:
+
+```powershell
+python scripts/typhoon_translate_txt_to_en.py
+```
+
+คำสั่งนี้จะ:
+
+- สแกนหาไฟล์ `.txt` ใต้ `ocr_txt/`
+- แปลเป็นภาษาอังกฤษด้วย Typhoon LLM
+- เขียนผลลัพธ์ไปที่ `translated_en/`
+- คงโครงสร้าง path เดิมแยกตามไฟล์
+
+ตัวอย่างที่ใช้บ่อย:
+
+```powershell
+python scripts/typhoon_translate_txt_to_en.py --dry-run
+```
+
+```powershell
+python scripts/typhoon_translate_txt_to_en.py --overwrite
+```
+
+```powershell
+python scripts/typhoon_translate_txt_to_en.py --root ocr_txt --out-dir translated_en
+```
+
+```powershell
+python scripts/typhoon_translate_txt_to_en.py --model typhoon-v2.5-30b-a3b-instruct
+```
+
+```powershell
+python scripts/typhoon_translate_txt_to_en.py --chunk-chars 8000 --max-tokens 4096
+```
+
 ## Arguments สำคัญ
 
 - `--root` โฟลเดอร์ต้นทางสำหรับสแกน PDF
@@ -121,6 +163,17 @@ python scripts/typhoon_ocr_pdfs_to_txt.py --debug-env
 - `--timeout` timeout ต่อ request
 - `--retries` จำนวน retry เมื่อ API ตอบกลับชั่วคราวผิดพลาด
 
+Arguments สำคัญของสคริปต์แปล:
+
+- `--root` โฟลเดอร์ต้นทางของไฟล์ `.txt` ที่ต้องการแปล
+- `--out-dir` โฟลเดอร์ปลายทางของไฟล์อังกฤษ
+- `--overwrite` เขียนทับไฟล์แปลเดิม
+- `--dry-run` ตรวจรายการไฟล์โดยยังไม่เรียก API
+- `--model` โมเดล Typhoon LLM ที่ใช้แปล
+- `--chunk-chars` ขนาด chunk โดยประมาณสำหรับไฟล์ยาว
+- `--max-tokens` จำนวน output token สูงสุดต่อ chunk
+- `--system-prompt` override prompt การแปล หากต้องการกำหนด style เอง
+
 ## รูปแบบ Output
 
 ถ้ามีไฟล์:
@@ -135,8 +188,16 @@ announcements/วิชา LNG 2562.pdf
 ocr_txt/announcements/วิชา LNG 2562.txt
 ```
 
+และเมื่อแปล จะได้:
+
+```text
+translated_en/announcements/วิชา LNG 2562.txt
+```
+
 ## หมายเหตุ
 
 - ถ้าไฟล์มี text layer ที่ดีอยู่แล้ว จะไม่เรียก OCR API
 - ถ้าไม่มี API key และไฟล์นั้นจำเป็นต้อง OCR สคริปต์จะรายงาน error สำหรับไฟล์นั้น
-- โฟลเดอร์ `ocr_txt/` และไฟล์ `.env` ถูก ignore ใน git แล้ว
+- สคริปต์แปลจะรักษาไฟล์เป็นคนละไฟล์ ไม่รวมหลายเอกสารเข้าด้วยกัน
+- โมเดล `Typhoon Translate` มีหน้าโมเดลแยก แต่จากเอกสารที่ตรวจล่าสุดยังไม่เปิดให้ใช้ผ่าน Typhoon API ดังนั้นสคริปต์นี้ใช้ `chat/completions` กับ Typhoon LLM แทน
+- โฟลเดอร์ `ocr_txt/`, `translated_en/` และไฟล์ `.env` ถูก ignore ใน git แล้ว
