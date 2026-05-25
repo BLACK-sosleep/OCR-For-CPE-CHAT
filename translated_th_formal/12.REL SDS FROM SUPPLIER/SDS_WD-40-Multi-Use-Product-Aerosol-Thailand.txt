@@ -1,0 +1,824 @@
+WD-40 WD-40 WD-40 WD-40 Aerosol Aerosol Aerosol Aerosol  
+1.1 Product Identifier according to GHS system  
+GHS (GHS product identifier) GHS (GHS product identifier) GHS (GHS product identifier) GHS (GHS product identifier)  
+
+1.2 Other identification  
+CSSS-TCO-010-126846 CSSS-TCO-010-126846 CSSS-TCO-010-126846 CSSS-TCO-010-126846 SDS SDS SDS SDS  
+
+1.3 Guidance and other restrictions regarding use of single substances or mixtures  
+Lubricant, removes moisture, helps prevent surface corrosion  
+Guidance for use Guidance for use Guidance for use Guidance for use  
+No restrictions No restrictions No restrictions No restrictions  
+
+1.4 Manufacturer details  
+Company name Company name Company name Company name  
+Address Address Address Address  
+Email Email Email Email  
+Phone number Phone number Phone number Phone number  
+Fax Fax Fax Fax  
+Emergency phone number Emergency phone number Emergency phone number Emergency phone number  
+WD-40 Company  
+9715 Business Park Ave, San Diego, CA, USA 92131  
+-  
++1-800-448-9340 +1-858-251-5600  
+-  
+1-888-324-7596 (PROSAR) 1-800-424-9300 (Chemtrec) 1-703-527-3887 (International Calls)  
+
+2. Hazard identification  
+2.1 Classification of single substance or mixture according to GHS system and national or regional data  
+Category 1 Flammable aerosol Physical hazard Physical hazard Physical hazard  
+Category 1 Acute toxicity Health hazard Health hazard Health hazard  
+Not classified Environmental hazard Environmental hazard Environmental hazard Environmental hazard  
+
+2.2 Label elements according to GHS system  
+Hazard pictogram Hazard pictogram Hazard pictogram Hazard pictogram  
+Signal word Signal word Signal word Signal word Danger  
+Hazard statement Hazard statement Hazard statement Hazard statement  
+Highly flammable aerosol Pressure vessel: may burst if heated May cause death if swallowed and enters respiratory tract  
+Precautionary statement Precautionary statement Precautionary statement Precautionary statement  
+Keep away from heat – hot surfaces/sparks/open flames / No smoking  
+Do not spray on open flame or other ignition sources  
+Do not puncture or incinerate container after use  
+Handling Handling Handling Handling If swallowed: Immediately call poison center or physician. Do not induce vomiting  
+Storage Storage Storage Storage Store locked up, protected from sunlight. Avoid exposure to temperatures exceeding 50 °C/122 °F  
+Disposal Disposal Disposal Disposal Dispose of substance/container in accordance with local/regional/national/international regulations  
+
+2.3 Other hazards not covered by classification under GHS system  
+Combustible  
+Additional information Additional information Additional information Additional information  
+60.98% of the mixture consists of components with unknown acute oral toxicity  
+60.98% of the mixture consists of components with unknown acute dermal toxicity  
+
+3. Composition/information on ingredients  
+3.2 Mixture  
+Common name Common name Common name Common name (common name) (common name) (common name) (common name) and synonym and synonym and synonym and synonym (synonym) (synonym) (synonym) (synonym)  
+CAS number CAS number CAS number CAS number and other specific identifiers and other specific identifiers and other specific identifiers and other specific identifiers  
+Chemical identity Chemical identity Chemical identity Chemical identity (chemical identity) (chemical identity) (chemical identity) (chemical identity)  
+Concentration or concentration range Concentration or concentration range Concentration or concentration range Concentration or concentration range  
+Aliphatic hydrocarbon 50–70 64742-47-8  
+Non-hazardous component 30–50 Mixture  
+1 / 8  
+
+Product Name: WD-40 Aerosol  
+Version Number: 01 Issue Date: 12-10-2018 Last Updated: 12-10-2018  
+SDS THAILAND
+
+ชื่อสามัญ (common name) (common name) (common name) (common name) และชื่อพ้อง (synonym) (synonym) (synonym) (synonym)  
+หมายเลขระบุ (CAS) (CAS) (CAS) (CAS) และตัวบ่งชี้ (identification code) (identification code) (identification code) (identification code)  
+ลักษณะเฉพาะอื่น ๆ (other specific characteristics) (other specific characteristics) (other specific characteristics) (other specific characteristics)  
+ชื่อทางเคมี (chemical identity) (chemical identity) (chemical identity) (chemical identity)  
+ความเข้มข้นหรือช่วงความเข้มข้น (concentration or concentration range) (concentration or concentration range) (concentration or concentration range) (concentration or concentration range)  
+คาร์บอนไดออกไซด์ 2–3 124-38-9  
+*ระบุว่าชื่อเฉพาะของสารเคมีและ/หรือร้อยละของส่วนประกอบได้รับการปกปิดไว้ในฐานะความลับทางการค้า  
+
+4. มาตรการปฐมพยาบาล  
+4.1 บรรยายถึงวิธีการปฐมพยาบาล  
+ย้ายผู้บาดเจ็บไปยังพื้นที่ที่มีอากาศบริสุทธิ์ พบแพทย์ทันทีหากมีอาการหรืออาการไม่ดีขึ้น  
+การสูดดม (inhalation)  
+ล้างด้วยสบู่และน้ำ พบแพทย์ทันที หากมีอาการระคายเคืองเพิ่มขึ้นและยังคงมีอยู่  
+การสัมผัสผิวหนัง (skin contact)  
+ล้างด้วยน้ำ พบแพทย์ทันที หากมีอาการระคายเคืองเพิ่มขึ้นและยังคงมีอยู่  
+การสัมผัสดวงตา (eye contact)  
+โทรแจ้งแพทย์หรือศูนย์ควบคุมวัตถุมีพิษทันที ล้างปาก ห้ามทำให้อาเจียน หากเกิดอาการอาเจียน ให้รักษาศีรษะอยู่ในระดับต่ำ เพื่อป้องกันไม่ให้ของเหลวจากกระเพาะอาหารไหลเข้าสู่ปอด  
+การกลืนกิน (ingestion)  
+การสำลักอาจทำให้เกิดปอดบวมน้ำและอักเสบ  
+
+4.2 อาการหรือผลกระทบสำคัญ (acute and delayed)  
+ทั้งที่เกิดเฉียบพลันและที่เกิดขึ้นภายหลัง  
+ให้ดำเนินการรักษาและสนับสนุนอาการอย่างเหมาะสม จัดให้มีบุคคลดูแลผู้ประสบเหตุตลอดเวลา  
+อาการอาจปรากฏขึ้นในภายหลังได้  
+
+4.3 ระบุถึงข้อควรพิจารณาทางการแพทย์ที่ต้องดำเนินการทันทีและข้อควรดูแลรักษาเฉพาะที่  
+ตรวจสอบให้แน่ใจว่าบุคลากรทางการแพทย์ทราบถึงสารเคมีที่เกี่ยวข้อง และใช้มาตรการป้องกันความปลอดภัยส่วนตัวของตนเอง  
+
+ข้อแนะนำทั่วไป  
+
+5. มาตรการผจญเพลิง  
+5.1 สารดับเพลิงที่ห้ามใช้และสารดับเพลิงที่เหมาะสม  
+ละอองน้ำ โฟม สารเคมีแห้ง ก๊าซคาร์บอนไดออกไซด์ (CO₂)  
+สารดับเพลิงที่เหมาะสม  
+ห้ามใช้น้ำหรือน้ำท่วม เพราะผลิตภัณฑ์จากการเผาไหม้จะลอยอยู่บนผิวและทำให้ไฟลุกลาม  
+สารดับเพลิงที่ไม่เหมาะสม  
+ส่วนประกอบอยู่ภายใต้ความดัน ภาชนะบรรจุที่มีแรงดันอาจระเบิดได้เมื่อได้รับความร้อนหรือเปลวไฟ  
+ระหว่างเกิดไฟไหม้ อาจเกิดแก๊สที่เป็นอันตรายต่อสุขภาพ  
+
+5.2 ความเป็นอันตรายเฉพาะที่เกิดขึ้นจากสารเคมี  
+นักผจญเพลิงต้องใช้อุปกรณ์ป้องกันมาตรฐาน ได้แก่ เสื้อผ้าป้องกันเปลวไฟ หมวกนิรภัยพร้อมแผ่นกันหน้า ถุงมือ รองเท้าบูทยางค์ และในพื้นที่แคบ ต้องใช้เครื่องหายใจแบบแยกตัว (SCBA)  
+
+5.3 อุปกรณ์ป้องกันพิเศษและข้อควรระวังสำหรับนักผจญเพลิง  
+ย้ายภาชนะบรรจุออกจากพื้นที่ที่กำลังไหม้ หากทำได้โดยไม่มีความเสี่ยง  
+ฉีดน้ำละอองเพื่อทำให้ภาชนะบรรจุเย็นลง และย้ายภาชนะออกไป หากไม่มีความเสี่ยง  
+ควรรีดเย็นภาชนะบรรจุด้วยน้ำเพื่อป้องกันการก่อตัวของแรงดันไอ  
+ในกรณีที่เกิดไฟไหม้จำนวนมากในพื้นที่คลังสินค้า หากสามารถทำได้ ให้ใช้ตำแหน่งฉีดน้ำที่ไม่ต้องอาศัยบุคคลเฝ้าสังเกตหัวฉีด หากทำไม่ได้ ให้ออกจากพื้นที่และปล่อยให้ไฟไหม้จนหมดเอง  
+
+อุปกรณ์ดับเพลิง/คำแนะนำ  
+ละอองลอยไวไฟสูงมาก ความเป็นอันตรายจากอัคคีภัยโดยทั่วไป  
+ใช้ขั้นตอนการผจญเพลิงมาตรฐาน และพิจารณาอันตรายของสารอื่น ๆ ที่เกี่ยวข้อง  
+ย้ายภาชนะบรรจุออกจากพื้นที่ที่ติดไฟ หากทำได้โดยไม่มีความเสี่ยง  
+ฉีดพ่นละอองน้ำเพื่อทำให้ภาชนะปิดเย็นตัวลง  
+ในกรณีที่เกิดอัคคีภัยและ/หรือการระเบิด ห้ามสูดควันเข้าไป  
+
+วิธีการเฉพาะ  
+
+6. มาตรการจัดการเมื่อมีการหก รั่ว ไหลของสาร  
+ห้ามบุคคลที่ไม่เกี่ยวข้องเข้าใกล้ ใช้อุปกรณ์ป้องกันส่วนบุคคลตามที่แนะนำไว้ในส่วนที่ 8 ของเอกสารข้อมูลความปลอดภัย (SDS)  
+6.1 ข้อควรระวังด้านส่วนบุคคลและอุปกรณ์  
+ป้องกันอันตรายและขั้นตอนการปฏิบัติงานฉุกเฉิน  
+หลีกเลี่ยงการทิ้งสารลงในระบบระบายน้ำ แหล่งน้ำ หรือพื้นดิน  
+6.2 ข้อควรระวังด้านสิ่งแวดล้อม  
+
+2 / 8  
+ชื่อวัตถุ: WD-40 Aerosol  
+หมายเลขเวอร์ชัน: 01 วันที่ออกให้: 12-10-2018 วันปรับปรุงแก้ไข: 12-10-2018  
+SDS THAILAND
+
+Refer to the attached Safety Data Sheet and/or user manual for instructions on handling leaks.  
+If safe to do so, stop the leak.  
+If repair of the leak is not feasible, move the container to a safe, well-ventilated area.  
+Use water mist to suppress vapors or divert the vapor cloud. Eliminate all sources of ignition (no smoking, sparks, flames, or open fires in the vicinity). Keep flammable materials (wood, paper, oil, etc.) away from spilled substance.  
+
+Large spill: Construct a containment dike around the spill if possible. Absorb using Vermiculite, dry sand, or soil. Collect the absorbent material and place it into an appropriate container. Transfer used absorbent material into another suitable container or drum. After completing the cleanup procedure, thoroughly wash the area with water.  
+
+Small spill: Wipe up with absorbent material (e.g., cloth, fleece). Clean the surface thoroughly to remove any remaining residue.  
+Do not pour spilled material back into the original container for reuse. For waste disposal, please refer to Section 13 of the SDS.
+
+6.3 Methods and Materials for Containment and Cleanup  
+7. Handling, Storage, Transport, and Use  
+7.1 Precautions During Handling, Transport, and Storage  
+7.2 Safe Storage Conditions Including Prohibited Storage Combinations  
+
+8. Exposure Controls and Personal Protection  
+8.1 Control Parameters  
+Permissible exposure limits during work activities:  
+- TWA 9000 mg/m³ Carbon dioxide (CAS 124-38-9)  
+- 5000 ppm  
+- ACGIH TLV (Threshold Limit Value):  
+ - TWA 5000 ppm  
+ - STEL 30000 ppm  
+No biological exposure limit has been established for this mixture (components).  
+
+Ensure adequate general ventilation (normally equivalent to 10 air changes per hour). Ventilation rates must be adjusted according to actual conditions; where applicable, use process enclosures. Local exhaust ventilation or other engineering controls shall be employed to maintain airborne contaminant levels below recommended exposure limits. If no specific exposure limit is established, ensure airborne concentrations remain at acceptable levels.
+
+8.2 Appropriate Engineering Controls  
+8.3 Personal Protective Measures  
+
+Eye protection: Use face shields with side protection (or safety goggles with side shields).  
+Skin protection: Wear appropriate chemical-resistant gloves.  
+Protective clothing: Wear suitable protective garments.  
+Respiratory protection: In cases where ventilation is insufficient, wear appropriate respiratory protection.  
+Thermal protection: Wear suitable thermal protective clothing if necessary due to temperature hazards.
+
+3 / 8  
+Product Name: WD-40 Aerosol  
+Version Number: 01  Issue Date: 12-10-2018  Revision Date: 12-10-2018  
+SDS THAILAND
+
+ห้ามสูบบุหรี่ขณะใช้สารนี้ ควรหมั่นปฏิบัติตามหลักเกณฑ์ด้านสุขอนามัยส่วนบุคคลอย่างเคร่งครัด เช่น  
+การล้างมือหลังสัมผัสสารเคมี และก่อนรับประทานอาหาร ดื่มน้ำ และ/หรือ สูบบุหรี่  
+ควรซักล้างชุดทำงานและอุปกรณ์ป้องกันเป็นประจำ เพื่อกำจัดสารปนเปื้อน  
+
+ข้อพิจารณาด้านสุขอนามัยทั่วไป  
+ข้อพิจารณาด้านสุขอนามัยทั่วไป  
+ข้อพิจารณาด้านสุขอนามัยทั่วไป  
+ข้อพิจารณาด้านสุขอนามัยทั่วไป  
+
+๙. คุณสมบัติทางกายภาพและทางเคมี  
+๙. คุณสมบัติทางกายภาพและทางเคมี  
+๙. คุณสมบัติทางกายภาพและทางเคมี  
+๙. คุณสมบัติทางกายภาพและทางเคมี  
+
+๙.๑ ลักษณะทั่วไป  
+สถานะทางกายภาพ  
+รูปแบบ  
+สี  
+
+ของเหลว  
+ละอองลอย  
+สีเหลืองใส  
+กลิ่นน้ำมันปิโตรเลียมอ่อน  
+
+๙.๒ กลิ่น  
+กลิ่นน้ำมันปิโตรเลียมอ่อน  
+
+๙.๓ ค่าขีดจำกัดของกลิ่นที่รับได้ (odor threshold limit)  
+ไม่มีอยู่  
+
+๙.๔ ค่าความเป็นกรด-ด่าง (pH)  
+ไม่มีอยู่  
+
+๙.๕ จุดหลอมเหลวและจุดเยือกแข็ง (melting point/freezing point)  
+ไม่มีอยู่  
+
+๙.๖ จุดเดือดเริ่มต้นและช่วงของการเดือด (initial boiling point and boiling range)  
+147 – 663 °C (296.6 – 1225.4 °F)  
+
+๙.๗ จุดวาบไฟ (flash point)  
+79.5 °C (175.1 °F)  
+
+๙.๘ อัตราการระเหย (evaporation rate)  
+ไม่มีอยู่  
+
+Flammable Aerosol  
+
+๙.๙ ความสามารถในการลุกติดไฟได้ของของแข็งและก๊าซ (flammability (solid, gas))  
+ไม่มีอยู่  
+
+๙.๑๐ ค่าขีดจำกัดสูงสุดและต่ำสุดของความไวไฟ หรือค่าจํากัดสูงสุดและต่ำสุดของการระเบิด (upper/lower flammability or explosive limits)  
+ค่าขีดจำกัดของความไวไฟ – ต่ำสุด (เปอร์เซ็นต์)  
+0.6 % อะลิฟาติก ไฮโดรคาร์บอน  
+ค่าขีดจำกัดของความไวไฟ – สูงสุด (เปอร์เซ็นต์)  
+5 % อะลิฟาติก ไฮโดรคาร์บอน  
+ค่าจํากัดของ การระเบิด – ต่ำสุด (เปอร์เซ็นต์)  
+ไม่มีอยู่  
+ค่าจํากัดของ การระเบิด – สูงสุด (เปอร์เซ็นต์)  
+ไม่มีอยู่  
+
+๙.๑๑ ความดันไอ (vapour pressure)  
+0.023 kPa ที่ 20°C  
+
+๙.๑๒ ความหนาแน่นไอ (vapour density)  
+6.2  
+
+๙.๑๓ ความหนาแน่นสัมพัทธ์ (relative density)  
+ไม่มีอยู่  
+
+๙.๑๔ ความสามารถในการละลายได้ (solubility)  
+ความสามารถในการละลายได้ (น้ำ)  
+ไม่ละลายในน้ำ  
+
+๙.๑๕ ค่าสัมประสิทธิ์การละลายของสารในชั้นของ n-octanol ต่อน้ำ (partition coefficient : n-octanol/water)  
+ไม่มีอยู่  
+
+๙.๑๖ อุณหภูมิที่ลุกติดไฟได้เอง (auto-ignition temperature)  
+239 °C (462.2 °F)  
+
+๙.๑๗ อุณหภูมิของการสลายตัว (decomposition temperature)  
+ไม่มีอยู่  
+
+๙.๑๘ ความหนืด (viscosity)  
+3.72 mm²/s ที่ 40°C  
+
+ข้อมูลอื่น ๆ  
+ไม่มีอยู่  
+คุณสมบัติของ การระเบิด  
+ไม่มีอยู่  
+คุณสมบัติใน การออกซิไดซ์  
+จุดไหลเท -42 °C (-43.6 °F)  
+
+4 / 8  
+
+ชื่อวัตถุ: WD-40 Aerosol  
+รหัสเวอร์ชัน: 01  
+วันที่ออกให้: 12-10-2018  
+วันที่ปรับปรุงแก้ไข: 12-10-2018  
+
+SDS THAILAND
+
+VOC VOC VOC VOC (volatile organic compounds) (volatile organic compounds) (volatile organic compounds) (volatile organic compounds)  
+65 %
+
+10. Stability and Reactivity  
+10.1 Reactivity  
+The product is stable and does not react under normal conditions of use, storage, and transportation.  
+
+10.2 Chemical Stability  
+No hazardous reactions occur under normal conditions of use.  
+
+10.3 Possibility of Hazardous Reactions  
+Avoid heat, sparks, open flames, and other sources of ignition. Do not mix with incompatible substances.  
+Do not puncture or incinerate containers.  
+
+10.4 Conditions to Avoid  
+Strong oxidizing agents.  
+
+10.5 Incompatible Materials  
+Carbon monoxide (CO), carbon dioxide (CO₂).  
+
+10.6 Hazards Arising from Decomposition  
+Decomposition products may include toxic gases such as carbon monoxide and carbon dioxide.  
+
+11. Toxicological Information  
+11.1 Routes of Exposure  
+Inhalation: Prolonged inhalation may be harmful.  
+Skin Contact: Not expected to cause adverse effects upon skin contact.  
+Eye Contact: Direct eye contact may cause temporary irritation.  
+Ingestion: Small amounts ingested or aspirated into the lungs during vomiting may lead to chemical pneumonitis due to corrosive substances.  
+
+11.2 Symptoms Related to Physical, Chemical, and Toxicological Properties  
+Aspiration may result in pulmonary edema and inflammation.  
+Exposure to the substance or its mixture during work activities may cause adverse health effects.  
+
+11.3 Immediate and Delayed Effects, Including Chronic Effects  
+From short- and long-term exposure (acute and chronic effects):  
+- Inhalation: May cause respiratory irritation, dizziness, headache, nausea, and central nervous system depression.  
+- Skin Contact: May cause mild irritation; prolonged contact may lead to dermatitis.  
+- Eye Contact: May cause severe irritation and corneal damage.  
+- Sensitization: Not classified as a respiratory sensitizer.  
+- Skin Sensitization: No evidence that this product causes skin sensitization.  
+- Mutagenicity: No data indicate that the product or any component present above 0.1% concentration causes mutagenicity or genotoxicity.  
+- Carcinogenicity: Not classified as carcinogenic.  
+- Reproductive Toxicity: No indication that this product affects fertility or fetal development.  
+
+5 / 8  
+Product Name: WD-40 Aerosol  
+Version Number: 01   Issue Date: 12-10-2018    Revision Date: 12-10-2018  
+SDS THAILAND
+
+Toxicity to target organs  
+Toxicity to target organs  
+Toxicity to target organs  
+Toxicity to target organs  
+
+Specific organ toxicity following single exposure  
+Specific organ toxicity following single exposure  
+Specific organ toxicity following single exposure  
+Specific organ toxicity following single exposure  
+
+Single exposure  
+Single exposure  
+Single exposure  
+Single exposure  
+
+Not classified  
+
+Toxicity to target organs  
+Toxicity to target organs  
+Toxicity to target organs  
+Toxicity to target organs  
+
+Specific organ toxicity following repeated exposure  
+Specific organ toxicity following repeated exposure  
+Specific organ toxicity following repeated exposure  
+Specific organ toxicity following repeated exposure  
+
+Repeated exposure  
+Repeated exposure  
+Repeated exposure  
+Repeated exposure  
+
+Not classified  
+
+Hazard of aspiration  
+Hazard of aspiration  
+Hazard of aspiration  
+Hazard of aspiration  
+
+May be fatal if swallowed and enters the respiratory tract  
+
+12. Ecological Information  
+12. Ecological Information  
+12. Ecological Information  
+12. Ecological Information  
+
+This product is not classified as hazardous to the environment. However, there is potential for harmful or damaging environmental impacts if large spills occur or repeated spills happen.  
+
+12.1 Toxicity to aquatic life  
+12.1 Toxicity to aquatic life  
+12.1 Toxicity to aquatic life  
+12.1 Toxicity to aquatic life  
+
+Components expected to be readily biodegradable  
+
+12.2 Persistence  
+12.2 Persistence  
+12.2 Persistence  
+12.2 Persistence  
+
+And degradability (degradability)  
+And degradability (degradability)  
+And degradability (degradability)  
+And degradability (degradability)  
+
+Bioaccumulation potential  
+Bioaccumulation potential  
+Bioaccumulation potential  
+Bioaccumulation potential  
+
+Not expected to bioaccumulate based on mixture assessment  
+
+12.3 Bioaccumulative potential  
+12.3 Bioaccumulative potential  
+12.3 Bioaccumulative potential  
+12.3 Bioaccumulative potential  
+
+No data available  
+
+12.4 Mobility in soil  
+12.4 Mobility in soil  
+12.4 Mobility in soil  
+12.4 Mobility in soil  
+
+(mobility in soil)  
+(mobility in soil)  
+(mobility in soil)  
+(mobility in soil)  
+
+12.5 Other adverse effects  
+12.5 Other adverse effects  
+12.5 Other adverse effects  
+12.5 Other adverse effects  
+
+(other adverse effects)  
+(other adverse effects)  
+(other adverse effects)  
+(other adverse effects)  
+
+The product contains volatile organic compounds which may contribute to photochemical ozone formation.  
+
+13. Disposal Considerations  
+13. Disposal Considerations  
+13. Disposal Considerations  
+13. Disposal Considerations  
+
+Store and use or dispose of in closed containers at authorized disposal sites. Components are under pressure.  
+Do not puncture, incinerate, or impact.  
+
+Dispose of substance/container according to local, regional, national, or international regulations specified.  
+
+Disposal recommendations  
+Disposal recommendations  
+Disposal recommendations  
+Disposal recommendations  
+
+Handle in accordance with all applicable regulations.  
+Follow local disposal regulations.  
+Dispose in compliance with local requirements.  
+Empty container contents completely.  
+Otherwise, internal materials may retain residue.  
+
+Dispose of this substance and its container safely (refer to: Disposal Guidelines).  
+
+Waste from unused sludge/product  
+Waste from unused sludge/product  
+Waste from unused sludge/product  
+Waste from unused sludge/product  
+
+Due to possible residue remaining in empty containers, follow label warnings even after container is empty.  
+Send empty containers to certified waste management facilities for recycling or disposal.  
+Do not reuse empty containers.  
+
+Contaminated packaging  
+Contaminated packaging  
+Contaminated packaging  
+Contaminated packaging  
+
+14. Transport Information  
+14. Transport Information  
+14. Transport Information  
+14. Transport Information  
+
+ADRA DR ADR ADR  
+1950 14.1 United Nations Number (UN number)  
+1950 14.1 United Nations Number (UN number)  
+1950 14.1 United Nations Number (UN number)  
+1950 14.1 United Nations Number (UN number)  
+
+Aerosol, flammable  
+Aerosol, flammable  
+Aerosol, flammable  
+Aerosol, flammable  
+
+14.2 Proper Shipping Name (UN proper shipping name)  
+14.2 Proper Shipping Name (UN proper shipping name)  
+14.2 Proper Shipping Name (UN proper shipping name)  
+14.2 Proper Shipping Name (UN proper shipping name)  
+
+2.1 Hazard class  
+2.1 Hazard class  
+2.1 Hazard class  
+2.1 Hazard class  
+
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+
+- Secondary risk  
+- Secondary risk  
+- Secondary risk  
+- Secondary risk  
+
+2.1 Labeling  
+2.1 Labeling  
+2.1 Labeling  
+2.1 Labeling  
+
+Not available  
+Not available  
+Not available  
+Not available  
+
+ADR code  
+ADR code  
+ADR code  
+ADR code  
+
+D Restricted passage through tunnels  
+D Restricted passage through tunnels  
+D Restricted passage through tunnels  
+D Restricted passage through tunnels  
+
+Not available  
+Not available  
+Not available  
+Not available  
+
+14.4 Packing group  
+14.4 Packing group  
+14.4 Packing group  
+14.4 Packing group  
+
+Not available  
+Not available  
+Not available  
+Not available  
+
+14.5 Marine pollutant  
+14.5 Marine pollutant  
+14.5 Marine pollutant  
+14.5 Marine pollutant  
+
+Read safety instructions, SDS, and emergency procedures before handling and transporting.  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+
+Must be aware of and comply with requirements  
+Must be aware of and comply with requirements  
+Must be aware of and comply with requirements  
+Must be aware of and comply with requirements  
+
+6 / 8  
+
+Product Name: WD-40 Aerosol  
+Version Number: 01  
+Issue Date: 12-10-2018  
+Revision Date: 12-10-2018  
+SDS THAILAND  
+
+RID RID RID RID  
+1950 14.1 United Nations Number (UN number)  
+1950 14.1 United Nations Number (UN number)  
+1950 14.1 United Nations Number (UN number)  
+1950 14.1 United Nations Number (UN number)  
+
+Aerosol, flammable  
+Aerosol, flammable  
+Aerosol, flammable  
+Aerosol, flammable  
+
+14.2 Proper Shipping Name (UN proper shipping name)  
+14.2 Proper Shipping Name (UN proper shipping name)  
+14.2 Proper Shipping Name (UN proper shipping name)  
+14.2 Proper Shipping Name (UN proper shipping name)  
+
+2.1 Hazard class  
+2.1 Hazard class  
+2.1 Hazard class  
+2.1 Hazard class  
+
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+
+2.1 Labeling  
+2.1 Labeling  
+2.1 Labeling  
+2.1 Labeling  
+
+Read safety instructions, SDS, and emergency procedures before handling and transporting.  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+
+Must be aware of and comply with requirements  
+Must be aware of and comply with requirements  
+Must be aware of and comply with requirements  
+Must be aware of and comply with requirements  
+
+IATA IATA IATA IATA  
+1950 14.1 UN number  
+1950 14.1 UN number  
+1950 14.1 UN number  
+1950 14.1 UN number  
+
+Aerosols, flammable  
+Aerosols, flammable  
+Aerosols, flammable  
+Aerosols, flammable  
+
+14.2 UN proper shipping name  
+14.2 UN proper shipping name  
+14.2 UN proper shipping name  
+14.2 UN proper shipping name  
+
+2.1 Class  
+2.1 Class  
+2.1 Class  
+2.1 Class  
+
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+
+- Subsidiary risk  
+- Subsidiary risk  
+- Subsidiary risk  
+- Subsidiary risk  
+
+Not available  
+Not available  
+Not available  
+Not available  
+
+14.4 Packing group  
+14.4 Packing group  
+14.4 Packing group  
+14.4 Packing group  
+
+No  
+No  
+No  
+No  
+
+14.5 Environmental hazards  
+14.5 Environmental hazards  
+14.5 Environmental hazards  
+14.5 Environmental hazards  
+
+10L ERG Code  
+10L ERG Code  
+10L ERG Code  
+10L ERG Code  
+
+Read safety instructions, SDS and emergency procedures before handling.  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+
+Allowed with restrictions. Passenger and cargo aircraft  
+Allowed with restrictions. Passenger and cargo aircraft  
+Allowed with restrictions. Passenger and cargo aircraft  
+Allowed with restrictions. Passenger and cargo aircraft  
+
+Other information  
+Other information  
+Other information  
+Other information  
+
+Allowed with restrictions. Cargo aircraft only  
+Allowed with restrictions. Cargo aircraft only  
+Allowed with restrictions. Cargo aircraft only  
+Allowed with restrictions. Cargo aircraft only  
+
+IMDG IMDG IMDG IMDG  
+1950 14.1 UN number  
+1950 14.1 UN number  
+1950 14.1 UN number  
+1950 14.1 UN number  
+
+Aerosols, flammable  
+Aerosols, flammable  
+Aerosols, flammable  
+Aerosols, flammable  
+
+14.2 UN proper shipping name  
+14.2 UN proper shipping name  
+14.2 UN proper shipping name  
+14.2 UN proper shipping name  
+
+2.1 Class  
+2.1 Class  
+2.1 Class  
+2.1 Class  
+
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+14.3 Transport hazard class(es)  
+
+- Subsidiary risk  
+- Subsidiary risk  
+- Subsidiary risk  
+- Subsidiary risk  
+
+Not available  
+Not available  
+Not available  
+Not available  
+
+14.4 Packing group  
+14.4 Packing group  
+14.4 Packing group  
+14.4 Packing group  
+
+No  
+No  
+No  
+No  
+
+Marine pollutant  
+Marine pollutant  
+Marine pollutant  
+Marine pollutant  
+
+14.5 Environmental hazards  
+14.5 Environmental hazards  
+14.5 Environmental hazards  
+14.5 Environmental hazards  
+
+F-D, S-U EmS EmS EmS EmS  
+
+Read safety instructions, SDS and emergency procedures before handling.  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+14.6 Special precautions for user  
+
+Not yet designated  
+14.7 Transport in large containers (as per Annex II of MARPOL 73/78 and IBC Code)  
+14.7 Transport in large containers (as per Annex II of MARPOL 73/78 and IBC Code)  
+14.7 Transport in large containers (as per Annex II of MARPOL 73/78 and IBC Code)  
+
+ADR; IATA; IMDG; RID  
+ADR; IATA; IMDG; RID  
+ADR; IATA; IMDG; RID  
+ADR; IATA; IMDG; RID  
+
+15. Regulatory Information  
+15. Regulatory Information  
+15. Regulatory Information  
+15. Regulatory Information  
+
+National government regulations  
+National government regulations  
+National government regulations  
+National government regulations  
+
+7 / 8  
+
+Product Name: WD-40 Aerosol  
+Version Number: 01  
+Issue Date: 12-10-2018  
+Revision Date: 12-10-2018  
+SDS THAILAND
+
+ประเทศไทย วัตถุระเบิดและสารที่ใช้ผลิตวัตถุระเบิด (ประกาศกระทรวงกลาโหม เรื่อง : กำหนดชนิดยุทธภัณฑ์ที่ต้องขออนุญาตนำเข้า)  
+ไม่อยู่ภายใต้การควบคุม  
+
+ประเทศไทย วัตถุอันตรายภายใต้หมวด 33 หน้าที่และหน้าที่ความรับผิดทางละเมิด (ประกาศกระทรวงอุตสาหกรรม เรื่อง วัตถุอันตรายภายใต้หมวด 33 ของพระราชบัญญัติวัตถุอันตราย)  
+
+คาร์บอนไดออกไซด์ (CAS 124-38-9) 3  
+
+ประเทศไทย วัตถุอันตรายที่ต้องแจ้ง (ประกาศกระทรวงอุตสาหกรรม เรื่อง การให้แจ้งข้อเท็จจริงของผู้ผลิต ผู้นำเข้า ผู้ส่งออก หรือผู้มีในครอบครอง ซึ่งวัตถุอันตรายที่กรมโรงงานอุตสาหกรรมมีอำนาจหน้าที่รับผิดชอบ พ.ศ. 2547)  
+ไม่อยู่ภายใต้การควบคุม  
+
+กฎระเบียบระหว่างประเทศ  
+พิธีสารเกียวโต  
+
+คาร์บอนไดออกไซด์ (CAS 124-38-9) ที่ระบุไว้  
+
+บัญชีรายการระหว่างประเทศ  
+
+ประเทศหรือภูมิภาค | ชื่อบัญชีรายการ | ในบัญชีรายการ (ใช่/ไม่ใช่)  
+---|---|---  
+ออสเตรเลีย | บัญชีรายการสารเคมีประเทศออสเตรเลีย (AICS) | ไม่ใช่  
+แคนาดา | รายการวัตถุภายในประเทศ (DSL) | ไม่ใช่  
+แคนาดา | รายการวัตถุที่ไม่ได้อยู่ในประเทศ (NDSL) | ไม่ใช่  
+จีน | บัญชีรายการสารเคมีที่มีอยู่แล้วในประเทศจีน (IECSC) | ไม่ใช่  
+ยุโรป | บัญชีรายการสารเคมีที่มีการซื้อขายกันในยุโรป (EINECS) | ไม่ใช่  
+ยุโรป | รายการสารเคมีที่ต้องส่งเสริมของกลุ่มประเทศยุโรป (ELINCS) | ไม่ใช่  
+ญี่ปุ่น | บัญชีรายการสารเคมีที่มีอยู่แล้วและสารเคมีใหม่ (ENCS) | ไม่ใช่  
+เกาหลี | รายการสารเคมีที่มีอยู่แล้ว (ECL) | ไม่ใช่  
+นิวซีแลนด์ | บัญชีรายการของประเทศนิวซีแลนด์ | ไม่ใช่  
+ฟิลิปปินส์ | บัญชีรายการสารเคมีและวัตถุเคมีของประเทศฟิลิปปินส์ (PICCS) | ไม่ใช่  
+ไต้หวัน | Taiwan Toxic Chemical Substances (TCS) | ไม่ใช่  
+สหรัฐอเมริกากับเปอร์โตริโก | บัญชีรายการในกฎหมายควบคุมวัตถุที่เป็นพิษ (TSCA) | ไม่ใช่  
+
+*คำว่า "ใช่" แสดงว่าส่วนประกอบทั้งหมดในผลิตภัณฑ์นี้เป็นไปตามข้อกำหนดว่าด้วยสินค้าคงคลัง ซึ่งบริหารจัดการโดยประเทศที่บังคับใช้  
+คำว่า "ไม่ใช่" ใช้เพื่อระบุว่า ส่วนประกอบตั้งแต่หนึ่งชนิดขึ้นไปในผลิตภัณฑ์นี้ไม่อยู่ในรายการ หรือได้รับการยกเว้นจากบัญชีรายการที่ดำเนินการโดยประเทศ (ต่างๆ) ที่ควบคุมดูแล  
+
+16. ข้อมูลอื่น ๆ รวมทั้งข้อมูลการจัดทำ และการปรับปรุงแก้ไขเอกสารข้อมูลความปลอดภัย  
+
+12-10-2018 วันที่ออกให้  
+12-10-2018 วันปรับปรุงแก้ไข  
+01 หมายเลขเวอร์ชัน  
+
+Wu Di (Shanghai) Industrial Co., Ltd.  
+
+ไม่สามารถคาดการณ์เกี่ยวกับเงื่อนไขทั้งหมดสำหรับการใช้ข้อมูลนี้และผลิตภัณฑ์ของบริษัท รวมทั้งผลิตภัณฑ์ของผู้ผลิตรายอื่นที่ใช้ร่วมกับผลิตภัณฑ์ของบริษัท ผู้ใช้เป็นผู้รับผิดชอบในการใช้งาน จัดเก็บ และกำจัดผลิตภัณฑ์อย่างปลอดภัย และต้องรับผิดชอบต่อการสูญหาย ความเสียหาย การบาดเจ็บ หรือค่าใช้จ่ายที่เกิดขึ้นอันเนื่องมาจากการใช้งานไม่ถูกต้อง  
+
+ข้อมูลในเอกสารนั้นเขียนขึ้นโดยอาศัยภูมิความรู้และประสบการณ์ที่ดีที่สุดเท่าที่มีอยู่ในเวลาปัจจุบัน  
+
+ข้อความปฏิเสธความรับผิดชอบ  
+
+8 / 8  
+
+ชื่อวัตถุ : WD-40 Aerosol  
+หมายเลขเวอร์ชัน : 01   วันที่ออกให้ : 12-10-2018    วันปรับปรุงแก้ไข : 12-10-2018  
+SDS THAILAND

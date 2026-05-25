@@ -1,0 +1,386 @@
+เอกสารข้อมูลความปลอดภัย  
+According to Globally Harmonized System of Classification and Labelling of Chemicals (GHS)  
+วันที่ปรับปรุง 20 กันยายน 2024  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                    หน้า 1 ของ 11  
+
+SDS-AST-020 / RV.01 / วันที่มีผลใช้บังคับ 20-09-24  
+
+ส่วนที่ 1: ข้อมูลเกี่ยวกับสารเคมีและชื่อผู้ผลิตและผู้แทนจำหน่าย (Identification of the substance/mixture and of the company/undertaking)  
+
+1.1 การบ่งชี้ผลิตภัณฑ์  
+ชื่อผลิตภัณฑ์: กรดซัลฟูริก 96% (SULFURIC ACID 96%)  
+หมายเลข CAS: 7664-93-9  
+รหัสผลิตภัณฑ์: AR1075, AR1191, AR1341, EP1191, EP1192, RP1191, SL1191, SM1191, VL1191  
+
+1.2 คำแนะนำการใช้สารหรือของผสม และข้อจำกัดการใช้งาน  
+การระบุการใช้งาน: สารเคมีสำหรับงานวิเคราะห์และงานการผลิต  
+
+1.3 รายละเอียดของผู้ผลิต  
+ผู้ผลิต: บริษัท อาร์ซีไอ แล็บสแกน จำกัด  
+24 ถนนพระราม 1 แขวงรองเมือง เขตปทุมวัน กรุงเทพฯ 10330 ประเทศไทย  
+โทรศัพท์: (662) 613-7911-4  
+โทรสาร: (662) 613-7915  
+
+1.4 โทรศัพท์กรณีฉุกเฉิน  
+เบอร์โทรศัพท์ฉุกเฉิน: (662) 613-7911-4  
+
+ส่วนที่ 2: ข้อมูลบ่งชี้ความเป็นอันตราย (Hazards identification)  
+
+2.1 การจำแนกสารเดี่ยวหรือสารผสม  
+การจำแนกประเภทตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+- สารกัดกร่อนโลหะ (ประเภทย่อย 1), H290  
+- การกัดกร่อนผิวหนัง (ประเภทย่อย 1A), H314  
+- การทำลายดวงตาอย่างรุนแรง (ประเภทย่อย 1), H318  
+สำหรับข้อความแบบเต็มของข้อความแสดงความอันตรายที่แสดงไว้ในส่วนนี้ โปรดดูส่วนที่ 16  
+
+2.2 องค์ประกอบของฉลาก  
+การติดฉลากตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+- รูปสัญลักษณ์แสดงความเป็นอันตราย  
+
+  
+- คำสัญญาณ: อันตราย  
+
+กรดซัลฟูริก 96%  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                หน้า 2 ของ 11  
+
+SDS-AST-020 / RV.01 / วันที่มีผลใช้บังคับ 20-09-24  
+
+- ข้อความแสดงความอันตราย  
+H290: อาจกัดกร่อนโลหะ  
+H314: ทำให้ผิวหนังไหม้อย่างรุนแรงและอันตรายต่อดวงตา  
+
+- ข้อความแสดงข้อควรระวัง  
+P234: เก็บในภาชนะบรรจุเดิมของสารนี้เท่านั้น  
+P260: ห้ามสูดดมเอาฝุ่นหรือละอองลอยเข้าไป  
+P280: สวมถุงมือป้องกัน/ชุดป้องกัน/อุปกรณ์ป้องกันดวงตา/อุปกรณ์ป้องกันใบหน้า  
+P301 + P330 + P331: หากกลืนกิน: ให้บ้วนปาก ห้ามทำให้อาเจียน  
+P302 + P361 + P354: ถ้าสัมผัสผิวหนัง (หรือเส้นผม): ให้ถอดเสื้อผ้าที่ได้รับการปนเปื้อนออกทันที ล้างบริเวณที่สัมผัสด้วยน้ำเป็นเวลานานๆ  
+P304 + P340: ถ้าหายใจเข้าไป: ให้ย้ายคนไปยังที่ที่มีอากาศบริสุทธิ์และทำให้หายใจได้สะดวก  
+P305 + P354 + P338: ถ้าเข้าตา: ล้างออกด้วยน้ำสะอาดเป็นเวลานานๆในทันที หากใส่คอนแทกเลนส์อยู่ ให้ถอดออกหากสามารถถอดได้ และล้างต่อไป  
+P363: ซักล้างเสื้อผ้าที่ปนเปื้อนก่อนนำกลับมาใช้ใหม่  
+
+2.3 อันตรายอื่นๆ: ไม่มีข้อมูล  
+
+ส่วนที่ 3: องค์ประกอบ / ข้อมูลเกี่ยวกับส่วนผสม (Composition/information on ingredients)  
+
+3.1 สารเคมี  
+ไม่จัดเป็นประเภทสารเดี่ยว  
+
+3.2 สารผสม  
+กรดซัลฟูริก  
+ชื่ออื่น: Battery acid, Dihydrogen sulfate, Dipping acid, Electrolyte acid, Mattling acid, Sulfuric acid  
+หมายเลข CAS: 7664-93-9  
+หมายเลข EC: 231-639-5  
+หมายเลข EC-Index: 016-020-00-8  
+สูตรโมเลกุล: H₂SO₄  
+น้ำหนักโมเลกุล: 98.08 กรัม/โมล  
+ปริมาณร้อยละ: 95–97  
+
+ส่วนผสมที่เป็นอันตรายตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+
+| องค์ประกอบ | หมายเลข CAS | สูตรโมเลกุล | ปริมาณ (%) | การจำแนกประเภท |
+|------------|--------------|---------------|-------------|----------------|
+| กรดซัลฟูริก | 7664-93-9 | H₂SO₄ | 95–97 | สารกัดกร่อนโลหะ (ประเภทย่อย 1), H290<br>การกัดกร่อนผิวหนัง (ประเภทย่อย 1A), H314<br>การทำลายดวงตาอย่างรุนแรง (ประเภทย่อย 1), H318 |
+| น้ำ | 7732-18-5 | H₂O | 3–5 | – |
+
+สำหรับข้อความแบบเต็มของข้อความแสดงความอันตรายที่แสดงไว้ในส่วนนี้ โปรดดูส่วนที่ 16  
+
+กรดซัลฟูริก 96%  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                หน้า 3 ของ 11  
+
+SDS-AST-020 / RV.01 / วันที่มีผลใช้บังคับ 20-09-24  
+
+ส่วนที่ 4: มาตรการการปฐมพยาบาล (First aid measures)  
+
+4.1 คำอธิบายของมาตรการการปฐมพยาบาล  
+
+คำแนะนำทั่วไป: แสดงเอกสารข้อมูลความปลอดภัยนี้ให้แพทย์ทราบ  
+เมื่อเข้าสู่ระบบหายใจ: ย้ายผู้ป่วยไปยังที่ที่มีอากาศบริสุทธิ์ ทำให้ผู้ป่วยตัวอุ่นอยู่ตลอดเวลา หากผู้ป่วยมีอาการหายใจไม่สะดวกหรือหายใจเร็ว ให้ออกซิเจน หากผู้ป่วยไม่มีการหายใจ หรืออยู่ภายใต้การดูแลของแพทย์เท่านั้น ห้ามช่วยเหลือผู้ป่วยด้วยวิธีเป่าลมหายใจลักษณะปากต่อปาก หรือเป่าลมหายใจเข้าทางจมูก สามารถใช้อุปกรณ์/เครื่องมือที่เหมาะสมได้  
+เมื่อสัมผัสผิวหนัง: ถอดเสื้อผ้าที่ปนเปื้อนสารเคมีออกทันที ล้างผิวหนังด้วยน้ำและสบู่ ทาด้วยโพลีเอทิลีนไกลคอล 400 หากมีอาการเป็นพิษ ให้ดำเนินการเช่นเดียวกับกรณีการสูดดม รีบไปพบแพทย์ ทำความสะอาดเสื้อผ้าที่ปนเปื้อนก่อนนำกลับมาใช้ใหม่  
+เมื่อเข้าตา: ล้างตาทันทีด้วยน้ำสะอาดอย่างน้อย 15 นาที แล้วรีบไปพบแพทย์  
+เมื่อเข้าสู่ระบบทางเดินอาหาร: หากกลืนกิน ให้ผู้ป่วยดื่มน้ำ (2 แก้ว) ห้ามทำให้อาเจียน เพราะอาจทำให้เกิดการกัดทะลุ นำส่งแพทย์ทันที ห้ามปรับสภาพสารให้เป็นกลาง  
+
+4.2 อาการและผลกระทบที่สำคัญทั้งที่เกิดแบบเฉียบพลันและที่เกิดภายหลัง  
+อาการและผลกระทบที่สำคัญอธิบายไว้ในหัวข้อ 2.2 และหัวข้อ 11  
+
+4.3 ข้อควรพิจารณาทางการแพทย์ที่ต้องทำทันที และการดูแลรักษาเฉพาะที่ที่ควรดำเนินการ  
+ไม่ระบุ  
+
+ส่วนที่ 5: มาตรการในการดับเพลิง (Firefighting measures)  
+
+5.1 สารดับเพลิง  
+สารดับเพลิงที่เหมาะสม: เลือกใช้สารที่เหมาะสมกับวัสดุในบริเวณใกล้เคียง  
+
+5.2 ความเป็นอันตรายเฉพาะที่เกิดจากสารเคมี  
+ไม่ลุกไหม้และติดไฟ เปลวไฟในบริเวณใกล้เคียงอาจทำให้เกิดไอระเหยที่เป็นอันตรายได้ เมื่อสัมผัสกับโลหะจะก่อให้เกิดก๊าซไฮโดรเจน ซึ่งเป็นอันตรายและอาจทำให้เกิดการระเบิดได้ ในกรณีที่เกิดเพลิงไหม้อาจก่อให้เกิดก๊าซซัลเฟอร์ออกไซด์  
+
+5.3 คำแนะนำสำหรับนักดับเพลิง  
+ห้ามอยู่ในเขตพื้นที่อันตรายโดยปราศจากหน้ากากช่วยหายใจ ควรอยู่ในระยะห่างที่ปลอดภัยและสวมใส่อุปกรณ์ป้องกันอย่างเหมาะสมเพื่อหลีกเลี่ยงการสัมผัสโดยตรงกับผิวหนัง  
+
+5.4 ข้อมูลเพิ่มเติม  
+ใช้น้ำกักเก็บไอระเหยและป้องกันไม่ให้น้ำที่ใช้ดับเพลิงแล้วไหลลงสู่แหล่งน้ำบนดินหรือใต้ดิน  
+
+กรดซัลฟูริก 96%  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                หน้า 4 ของ 11  
+
+SDS-AST-020 / RV.01 / วันที่มีผลใช้บังคับ 20-09-24  
+
+ส่วนที่ 6: มาตรการจัดการเมื่อมีการหกรั่วไหล (Accidental release measures)  
+
+6.1 ข้อควรระวังส่วนบุคคล อุปกรณ์ป้องกัน และวิธีการปฏิบัติงานกรณีเหตุฉุกเฉิน  
+ย้ายคนไปอยู่ในพื้นที่ปลอดภัย และอยู่บริเวณเหนือลมจากพื้นที่ที่มีการหกหรือรั่ว ใส่ชุดป้องกันสารเคมี และหน้ากากช่วยหายใจ หากไม่มีความเสี่ยงอื่นใด ให้ปิดบริเวณที่มีการรั่วนั้น  
+
+6.2 ข้อควรระวังด้านสิ่งแวดล้อม  
+เก็บหรือดูดซับสารเคมีที่รั่วไหลด้วยทรายหรือดิน ปรึกษาผู้เชี่ยวชาญ ป้องกันการไหลลงท่อระบายน้ำ หากเกิดการรั่วไหล ให้ปรึกษาเจ้าหน้าที่ที่เกี่ยวข้องเพื่อกำจัด  
+
+6.3 วิธีและวัสดุสำหรับการกักเก็บและทำความสะอาด  
+เมื่อหกรั่วไหล ให้ดูดซับด้วยสารเคมีที่ไม่ไวไฟ เช่น ทราย ซิลิกาเจล หรือแผ่นดูดซับสารเคมี ป้องกันไม่ให้ไหลลงสู่แหล่งน้ำ แล้วเก็บกวาดใส่ภาชนะที่มีฝาปิด ปิดฉลากและส่งไปกำจัด ทำความสะอาดพื้นที่ที่ปนเปื้อนด้วยน้ำและสารซักฟอก  
+
+6.4 อ้างอิงไปยังส่วนอื่น  
+สำหรับการกำจัดของเสีย โปรดดูในส่วนที่ 13  
+
+ส่วนที่ 7: การใช้และการเก็บรักษา (Handling and storage)  
+
+7.1 ข้อควรระวังในการใช้งาน  
+พื้นที่ปฏิบัติงานควรมีระบบระบายอากาศที่ดี พื้นที่สำหรับวางภาชนะควรทำจากวัสดุที่ทนกรด วัสดุที่เหมาะสมโดยทั่วไปได้แก่ แก้ว, เอนามล์ วัสดุที่เหมาะสมที่อุณหภูมิต่ำ: โพลีเอทิลีน (PE), โพลีไวนิลคลอไรด์, โพลีโพรไพลีน (PP) ระดับความเข้มข้นรวมทั้งช่วงอุณหภูมิที่แตกต่างกันมีผลทำให้ความสามารถในการทนการกัดกร่อนของกรดของโลหะมีความแตกต่างกันมาก ควรศึกษาข้อมูลลักษณะการใช้งานก่อนการเลือกวัสดุที่ใช้ในการทำพื้นผิว วัสดุที่ไม่เหมาะสมได้แก่: โลหะที่ไม่ทนต่อการกัดกร่อนและการออกซิเดชันโดยอากาศ อย่าเปิดภาชนะทิ้งไว้ หลีกเลี่ยงการสัมผัสสารเคมีขณะใช้งาน  
+
+7.2 สภาวะในการจัดเก็บที่ปลอดภัย รวมทั้งวัสดุที่เข้ากันไม่ได้  
+เก็บสารเคมีในภาชนะที่ปิดสนิท ในที่แห้ง เย็น และอากาศถ่ายเทได้สะดวก เก็บให้พ้นจากการถูกแสงแดดโดยตรง และอยู่ห่างจากความร้อน น้ำ และวัสดุที่เข้ากันไม่ได้ ข้อบังคับสำหรับภาชนะบรรจุ: ห้ามใช้ภาชนะบรรจุที่เป็นโลหะ  
+
+7.3 การใช้งานที่เฉพาะเจาะจง  
+นอกจากการใช้งานที่กล่าวถึงในส่วนที่ 1.2 แล้ว ไม่มีการใช้งานที่เฉพาะเจาะจงอื่นๆ เพิ่มเติม  
+
+ส่วนที่ 8: การควบคุมการรับสัมผัส และ การป้องกันภัยอันตรายส่วนบุคคล (Exposure controls/personal protection)  
+
+8.1 ขีดจำกัดในการสัมผ
+
+Sulfuric Acid 96%  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 7 of 11 
+ 
+SDS-AST-020 / RV.01 / Effective Date 20-09-24    
+Section 9: Physical and Chemical Properties  
+
+9.1 Data on Physical and Chemical Properties  
+
+Physical State   Liquid  
+Color       Colorless-clear  
+Odor   Odorless  
+Odor Threshold Value    Not specified  
+pH        0.3 at 49 g/l H₂O at 25ºC  
+Melting Point   -11.1 ºC  
+Boiling Point   310 ºC  
+Flash Point   Not specified  
+Evaporation Rate    Not specified  
+Flammability (solid, gas)   Not specified  
+Explosive Limits: Minimum   Not specified  
+Maximum    Not specified  
+Vapor Pressure               ~0.0001 hPa   
+Relative Vapor Density   ~3.4 
+Density    1.84 g/ml at 20ºC  
+Water Solubility    Miscible at 20ºC (Caution: May generate heat)  
+Octanol/Water Partition Coefficient (n-octanol/water)   Not specified  
+Autoignition Temperature   Not specified  
+Decomposition Temperature     Approximately 335°C  
+Viscosity    26.9 mPa·s  
+Explosive Properties   Non-explosive  
+Oxidizing Properties   Not specified  
+
+Section 10: Stability and Reactivity  
+
+10.1 Reactivity  
+        Incompatible materials include metals, metal alloys; at elevated temperatures may act as an oxidizing agent.  
+        Concentrated sulfuric acid can dehydrate organic compounds, resulting in charring to black carbon.  
+
+10.2 Chemical Stability  
+           Stable under normal conditions when stored properly.
+
+Sulfuric Acid 96%  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 8 of 11 
+ 
+SDS-AST-020 / RV.01 / Effective Date 20-09-24    
+10.3 Hazardous Reactions That May Occur  
+  May cause explosion upon contact with flammable substances, potassium metal, potassium hydroxide, bases, sodium metal,  
+  sodium hydroxide, organic compounds, water, hydrogen peroxide, acetaldehyde, benzyl alcohol (heat), bromine,  
+  carbides, chlorates, chlorosulfonic acid, cyclopentadiene, diethylamine, alkaline earth metal hydroxides,  
+  hydrofluoric acid, fulminate, potassium tert-butoxide, methyl ethyl ketone peroxide, sodium tetrahydroborate,  
+  sodium oxide, nitromethane, N-nitromethylamine, nitrotoluene, picric acid, mercury cyanide, nitric acid + organic matter,  
+  trinitrotoluene.  
+
+  Reacts violently with aluminum, organic compounds, reducing agents, nitric acid, acetonitrile, acrylic nitrile,  
+  aminoethanol, concentrated ammonia, aniline, bromopentafluoride, calcium hydride, para-chloronitrobenzene + sulfur trioxide (heat),  
+  chlorine trifluoride, hydrogen chloride + concentrated sulfuric acid, 1,4-diazobenzene, diethyl ether,  
+  para-dimethylaminobenzaldehyde, alkaline earth metal oxides, acetic acid, acetic anhydride, ethylene cyanohydrin,  
+  ethylenediamine, lithium silicide, highly flammable solvents, 4-methylpyridine, sodium carbonate, sodium thiosulfate,  
+  para-nitroacetanilide (heat), para-nitroaniline (heat), para-nitroanilinesulfate (heat), para-nitroanilinesulfonic acid (heat),  
+  meta-nitrobenzenesulfonic acid, red and white phosphorus, phosphorus pentoxide, propylene oxide, mercury,  
+  tetramethylbenzene, 1,2,4,5-tetrazine, water + concentrated acid, sugar.  
+
+  Polymerization occurs upon contact with 1-chloro-2,3-epoxypropane.  
+
+10.4 Conditions to Avoid  
+           High temperature  
+
+10.5 Incompatible Materials  
+  Alkali metals, alkali metal compounds, ammonia, alkaline earth metals, alkaline earth metal compounds, caustics, acids,  
+  flammable materials, organic solvents, halogenated compounds, permanganates.  
+  Inappropriate materials for use include various metals and metal alloys, which may produce sulfur oxides and hydrogen gas.  
+
+10.6 Hazardous Chemicals Generated by Decomposition  
+            May undergo violent and hazardous reactions when contacting metals, animal/plant tissues; reaction with metals produces  
+         hydrogen gas and sulfur dioxide gas, which may explode.  
+
+Section 11: Toxicological Information  
+
+11.1 Data on Toxicological Effects  
+  Acute Toxicity  
+           No data available  
+
+Acute Oral Toxicity  
+ Causes severe pain, may lead to corrosion and perforation, nausea, vomiting, diarrhea; following a latent period of several weeks,  
+ may result in stenosis of the lower esophagus.  
+
+Acute Inhalation Toxicity  
+ Causes harm to mucous membranes.  
+
+Skin Corrosion/Irritation  
+ Causes severe burns and scarring.  
+
+Eye Damage/Eye Irritation  
+ Causes burns and corneal lesions.  
+
+Sensitization Potential to Respiratory Tract or Skin  
+ No data available  
+
+Mutagenicity  
+ Bacterial reverse mutation assay (Ames test): Negative result  
+
+Carcinogenicity  
+ No data available  
+
+Reproductive Toxicity  
+ No data available  
+
+Developmental Toxicity  
+ No data available  
+
+Specific Target Organ Toxicity – Single Exposure  
+ No data available  
+
+Specific Target Organ Toxicity – Repeated Exposure  
+ No data available  
+
+Hazard from Accidental Ingestion  
+           No data available  
+
+Additional Information  
+ Handle product with caution, as with other chemicals.  
+
+Sulfuric Acid 96%  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 9 of 11 
+ 
+SDS-AST-020 / RV.01 / Effective Date 20-09-24    
+Section 12: Ecological Information  
+
+12.1 Toxicity  
+        Toxicity to Daphnia magna                         EC₅₀ Daphnia magna: 29 mg/l/24h (calculated from pure substance)  
+        And other aquatic invertebrates  
+
+12.2 Persistence and Biodegradability  
+           No data available  
+
+12.3 Bioaccumulation Potential  
+        No data available  
+
+12.4 Mobility in Soil  
+        No data available  
+
+12.5 Results of PBT and vPvB Assessment  
+       The substance and mixtures do not contain components classified as Persistent, Bioaccumulative, and Toxic (PBT)  
+       or very Persistent and very Bioaccumulative (vPvB) at ≥0.1% level.  
+
+12.6 Other Ecological Effects  
+        Harmful to aquatic life due to pH alteration; toxic to fish and algae; corrosive even in dilute solutions;  
+        does not cause oxygen depletion in biological systems; harmful to drinking water sources if discharged  
+        into waterways, wastewater, or soil in large quantities; must be neutralized prior to discharge via wastewater treatment systems.  
+
+Section 13: Disposal Considerations  
+
+13.1 Disposal Methods  
+         Product  
+No EC regulation specifies disposal procedures for chemicals or chemical waste considered hazardous waste in individual member states.  
+EU member states have national legislation and regulations governing hazardous waste disposal. Contact authorized waste management operators  
+to consult and determine appropriate disposal methods, or incinerate in a chemical incinerator equipped with a afterburner and scrubber system;  
+however, special care must be taken regarding fire hazards due to high flammability, and authorization from relevant authorities is required.  
+
+         Contaminated Packaging  
+             Dispose according to governmental regulations. Contaminated chemical packaging shall be handled similarly to the chemical itself.  
+         Non-contaminated packaging may be disposed of as household waste or recycled/reused.  
+
+Sulfuric Acid 96%  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 10 of 11 
+ 
+SDS-AST-020 / RV.01 / Effective Date 20-09-24    
+Section 14: Transport Information  
+
+         Land Transport (ADR/RID)     
+        UN Number                                         1830  
+        Proper Shipping Name             SULPHURIC ACID  
+        Hazard Class (transport category) 8  
+        Packing Group    II  
+        Environmental Hazard             Not applicable  
+        Special Precautions for Users    Yes  
+
+       Sea Transport (IMDG) 
+        UN Number                                         1830  
+        Proper Shipping Name             SULPHURIC ACID  
+        Hazard Class (transport category) 8  
+        Packing Group    II  
+        Marine Pollution    Not applicable  
+        Special Precautions for Users   Yes  
+        EmS     F-A S-B  
+
+        Air Transport (IATA) 
+        UN Number                                         1830  
+        Proper Shipping Name             SULPHURIC ACID  
+        Hazard Class (transport category) 8  
+        Packing Group    II  
+        Environmental Hazard             Not applicable  
+        Special Precautions for Users   No  
+
+       Domestic Waterway Transport (AND/ADNR) 
+        (Not applicable)  
+
+Section 15: Regulatory Information  
+
+This safety data sheet has been prepared in accordance with the Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+
+15.1 Specific Safety, Health, and Environmental Regulations Applicable to the Substance or Mixture  
+          No data available  
+
+Sulfuric Acid 96%  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 11 of 11 
+ 
+SDS-AST-020 / RV.01 / Effective Date 20-09-24    
+15.2 Chemical Safety Assessment  
+        No chemical safety assessment has been conducted for this product.  
+
+Section 16: Other Information  
+
+Precautions  
+Observe labels and safety information before use.  
+
+References  
+Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+Labelling according to EC Directives 67/548 EEC and Regulation (EC) No 1272/2008.  
+Transportation information according to Recommendations on the Transport of Dangerous Goods, Model Regulations.  
+Twelfth revised edition. United Nations.  
+Institute for Occupational Safety and Health of the German Social Accident Insurance in Sankt Augustin/Germany,  
+Source: IFA for Databases on hazardous substances (GESTIS).  
+
+Additional Information  
+Contact RCI Labscan Co., Ltd.  
+
+Revision Date  
+20/09/2024  
+
+The safety data provided herein is compiled based on currently available information. This document is intended solely as guidance for safe handling, use, storage, transportation, and disposal practices. It does not constitute product quality certification. The information contained herein reflects only the specific characteristics of this substance and does not include any evaluation of its compatibility with other substances or processes beyond those described herein.

@@ -1,0 +1,314 @@
+Page : 1
+MATERIAL SAFETY DATA SHEET Revision nr : 2
+Date : 17 / 2 / 2014
+Supersedes : 8 / 6 / 2009
+RBS 35 CONCENTRATE RBS 35
+CONCENTRATE
+êXXi : Irritant
+Responsible for distribution
+SECTION 1.  Identification of the substance/mixture and of the company/undertaking
+1.1.  Product identifier
+Identification of the product : RBS 3 5 CONCENTRATE
+Type of product : Cleaning product.
+1.2.  Relevant identified uses of the substance or mixture and uses advised against
+Use : In d ustrial.
+For professional use only.
+1.3.  Details of the supplier of the safety data sheet
+Company identification : See  distributor.
+1.4.  Emergency telephone number
+SECTION 2  Hazards identification
+2.1.
+  Classification of the substance or mixture
+Classification EC 67/548  or EC 1999/45
+: Xi; R36/38
+Haza
+rd Class and Category Code Regulation EC 1272/2008 (CLP)
+• Health hazards : Ski n  irritation - Category 2 - Warning
+Eye irritation - Category 2A - Warning  (CLP : Eye Irrit. 2)
+2.2.  Label elements
+Labelling EC 67/548 or EC 1999/45
+• Symbol(s)
+êX
+: Irritant.
+• R Ph
+rase(s) : R36/38 : Irritating to eyes and skin.
+Manufacturer Name and address:
+CHEMICAL-PRODUCTS S.A.  : 
+Rue Bollinckx 271-273 B-1190 Brussels BELGIUM
+Tel : +32 23321566     Fax : +32 23320805     E-mail : rbs@rbs-cp.be    Site : www.rbs-cp.be”
+
+Page : 2
+MATERIAL SAFETY DATA SHEET Revision nr : 2
+Date : 17 / 2 / 2014
+Supersedes : 8 / 6 / 2009
+RBS 35 CONCENTRATE RBS 3 5
+CONCENTRATE
+SECTION 2  Hazards identification  (continued)
+• S Phrase(s) : S24 :  Avoid contact with skin.
+S26 : In case of contact with eyes, rinse immediately with plenty of water and seek
+medical advice.
+S35 : This material and its container must be disposed of in a safe way.
+S36/37 : Wear suitable protective clothing and gloves.
+S51 : Use only in well-ventilated areas.
+Labelling Regulation EC 1272/2008 (CLP)
+• Hazard pictograms
+MÄ
+• Hazard pictograms code : SGH07
+•
+Signal words : Warning
+• Hazard statements : H319 - Causes serious eye irritation.
+H315 - Causes skin irritation.
+• Pictograms (Precautionary
+8 ± ÷ êö
+statements)
+• Preca
+utionary statements
+ - Prevention : P264 - Wash thoroughly after handling.
+P280 - Wear protective gloves/protective clothing/eye protection/face protection.
+ - Response : P302+P352+P362+P332+P313+P321 - IF ON SKIN : Wash with plenty of soap and
+water. Take off contaminated clothing and wash before reuse. If skin irritation
+occurs : Get medical advice. Specific treatment.
+P305+P351+P338+P337+P313 - IF IN EYES : Rinse cautiously with water for
+several minutes. Remove contact lenses, if present and easy to do. Continue
+rinsing. If eye irritation persists : Get medical advice.
+ - Storage : P235 - Keep cool.
+ - Disposal considerations : P501A - Dispose of this material and its container to hazardous or special waste
+collection point.
+2.3.  Other hazards
+None under normal conditions.
+SECTION 3  Composition/information on ingredients
+-
+Substance name Value(s) CAS nr EINECS nr EC index Classification
+5 % 7320-34-5 230-785-7 ----- Xi; R36
+Sodium carbonate : 5 % 497-19-8 207-838-8 011-005-00-2 Xi; R36
+5 % 7681-52-9 231-668-3 017-011-00-1 R31
+C; R34
+Sodium hydroxide : 5 % 1310-73-2 215-185-5 011-002-00-6 C; R35
+5 % 69011-36-5 ----- ----- Xn; R22
+Xi; R41
+Poly(oxy-1.2-ethanediyl),alpha-tridecyl- :
+omega-hydroxy-, branched
+DI Water : 7732­18­5             ­­      77375 %       
+Potassium Pyrophosphate :
+Sodium Hypochlorite :
+
+Page : 3
+MATERIAL SAFETY DATA SHEET Revision nr : 2
+Date : 17 / 2 / 2014
+Supersedes : 8 / 6 / 2009
+RBS 35 CONCENTRATE R BS 35
+CONCENTRATE
+SECTION 4.  First aid measures
+4
+.1.  Description of first aid measures
+First aid
+- 
+Inhalation : Remove victim to fresh air. Allow the victim to rest. Seek medical advice.
+- Skin contact : Wash skin thoroughly with mild soap and water. Obtain medical attention if irritation
+persists. Remove contaminated clothing and shoes. Flush with plenty of water.
+- Eye contact : Rinse immediately with plenty of water. Contact ophthalmologist immediately.
+- Ingestion : Rinse mouth. If swallowed seek medical advice immediately and show this
+container or label.
+4.2.  Most important symptoms and effects, both acute and delayed
+4.3.  Indication of any immediate medical attention a nd special treatment needed
+SECTION 5.  Fire-fighting measures
+5.
+1.  Extinguishing media
+Extinguishing media : Al l extinguishing media can be used.
+5.2.  Special hazards arising from the substance or mixture
+5.3.  Advice for fire-fighters
+Flammable class : N ot combustible.
+Protection against fire : Wear proper protective equipment.
+Do not enter fire area without proper protective equipment, including respiratory
+protection.
+Special procedures : Exercise caution when fighting any chemical fire.
+SECTION 6.  Accidental release measures
+6
+.1.  Personal precautions, protective equipment and emergency procedures
+Personal precautions : Eq uip cleanup crew with proper protection. Spill should be handled by trained
+cleaning personnel properly equipped with respiratory and eye protection. Wear
+suitable protective clothing and gloves.
+6.2.  Environmental precautions
+Environmental precautions : Pr event entry to sewers and public waters.
+6.3.  Methods and material for containment and cleaning up
+After spillage and/or leakage : C lean up any spills as soon as possible, using an absorbent material to collect it.
+Use suitable disposal containers. Dilute residues and flush.
+6.4.  Reference to other sections
+SECTION 7.  Handling and storage
+7.
+1.  Precautions for safe handling
+General : Av oid all unnecessary exposure.
+Handling : Handle in accordance with good industrial hygiene and safety procedures. Ensure
+prompt removal from eyes, skin and clothing. Wash hands and other exposed
+areas with mild soap and water before eat, drink or smoke and when leaving work.
+7.2.  Conditions for safe storage, including any incompatibilities
+Storage : Do not store in corrodable metal. Keep container closed when not in use.
+
+Page : 4
+MATERIAL SAFETY DATA SHEET Revision nr : 2
+Date : 17 / 2 / 2014
+Supersedes : 8 / 6 / 2009
+RBS 35 CONCENTRATE R BS 35
+CONCENTRATE
+SECTION 7.  Handling and storage  (continued)
+7
+.3.  Specific end use(s)
+SECTION 8.  Exposure controls/personal protection
+8.
+1.  Control parameters
+Personal protection
+- 
+Respiratory protection : Approved dust or mist respirator should be used if airborne particles are generated
+when handling this material.
+Filter P2
+- Skin protection : Gloves.
+If skin contact or contamination of clothing is likely, protective clothing should be
+worn.
+- Eye protection : Chemical goggles or safety glasses.
+- Hand protection : Wear suitable gloves resistant to chemical penetration.
+Glove material : nitrile rubber.  Layer thickness : >= 0.11 mm. Breakthrough time : >
+480 min.
+- Ingestion : When using, do not eat, drink or smoke.
+Industrial hygiene : Local exhaust and general ventilation must be adequate to meet exposure
+standards. Emergency eye wash fountains should be available in the immediate
+vicinity of any potential exposure.
+8.2.  Occupational Exposure Limits
+SECTION 9.  Physical and chemical properties
+9.
+1.  Information on basic physical and chemical properties
+• Appearance
+Physical state : L iquid.
+Colour : White.
+• Odour
+Odour : C haracteristic.
+• Odour threshold
+• pH
+pH value : 1 3.3
+• Melting point / Freezing point
+• Initial boiling point - boiling range
+Initial boiling point [° C] : N o data available.
+Final boiling point [° C] : No data available.
+• Flash point
+Flash point [° C] : N o data available.
+• Evaporation rate
+• Flammability
+• Explosion limits (lower - upper)
+Explosion limits - lower [%] : No data available.
+Explosion limits - upper [%] : No data available.
+
+Page : 5
+MATERIAL SAFETY DATA SHEET Revision nr : 2
+Date : 17 / 2 / 2014
+Supersedes : 8 / 6 / 2009
+RBS 35 CONCENTRATE R BS 35
+CONCENTRATE
+SECTION 9.  Physical and chemical properties  (continued)
+• Vapour pressure
+Vapour pressure [hPa] : N o data available.
+Vapour pressure mm/Hg : No data available.
+• Vapour density
+• Relative density
+Density : 1 .07
+• Solubility
+Solubility in water : C omplete.
+• Partition coefficient : n-octanol / water
+Log P octanol / water at 20° C : N o data available.
+• Auto-ignition temperature
+Auto-ignition temperature [° C] : N o data available.
+• Thermal decomposition
+• Viscosity
+Viscosity at 20° C  [mPa.s] : 1 .70
+• Explosive Properties
+• Oxidising properties
+9.2.  Other information
+SECTION 10.  Stability and reactivity
+10
+.1.  Reactivity
+10.2.  Chemical stability
+10.3.  Possibility of hazardous reactions
+Hazardous reactions : R eacts with : Acids.
+Hazardous properties : Attacks metals
+10.4.  Conditions to avoid
+10.5.  Incompatible materials
+10.6.  Hazardous decomposition products
+Hazardous decomposition products : Ac cording to process conditions, hazardous decomposition products may be
+generated.
+SECTION 11.  Toxicological information
+1
+1.1.  Information on toxicological effects
+Rat oral LD50  [mg/kg] : N o data available.
+Rabbit dermal LD50  [mg/kg] : No data available.
+Rat inhalation LC50  [mg/l/4h] : No data available.
+Rat oral  [mg/kg/24 hours] : No data available.
+Rabbit-rat dermal   [mg/kg/24 hours] : No data available.
+Rat inhalation  [mg/l]  (6 hours / 24 : No data available.
+hours)
+
+Page : 6
+MATERIAL SAFETY DATA SHEET Revision nr : 2
+Date : 17 / 2 / 2014
+Supersedes : 8 / 6 / 2009
+RBS 35 CONCENTRATE R BS 35
+CONCENTRATE
+SECTION 12.  Ecological information
+1
+2.1.  Toxicity
+48 Hour-EC50 - Daphnia magna [mg/l] : N o data available.
+IC50 72h Algae [mg/l] : No data available.
+LC50-96 Hour - fish [mg/l] : No data available.
+12.2.  Persistence - degradability
+12.3.  Bioaccumulative potential
+BOD5-value [mg/l] : N o data available.
+COD-value [mg/l] : No data available.
+12.4.  Mobility in soil
+12.5.  Results of PBT and vPvB assessment
+12.6.  Other adverse effects
+SECTION 13.  Disposal considerations
+13
+.1.  Waste treatment methods
+Disposal : D ispose in a safe manner in accordance with local/national regulations.
+SECTION 14.  Transport information
+1
+4.1.  UN Number
+General information : N ot classified.
+14.2.  Proper shipping name
+14.3.  Transport Hazard Classification
+14.4.  Packing group
+14.5.  Environmental hazards
+14.6.  Special precautions for user
+14.7.  Bulk transport - annex II Marpol 73/78 - IBC
+SECTION 15.  Regulatory information
+15
+.1.  Safety, health and environmental regulations/legislation specific for the substance or mixture
+Ensure all national/local regulations are observed.
+15.2.  Chemical Safety Assessment
+SECTION 16.  Other information
+DATE : 17/02/2012
+Recommended uses and restrictions : R31 : Contact with acids liberates toxic gas.
+R34 : Causes burns.
+R35 : Causes severe burns.
+R36 : Irritating to eyes.
+R50 : Very toxic to aquatic organisms.
+EUH031 - Contact with acids liberates toxic gas.
+H314 - Causes severe skin burns and eye damage.
+H318 - Causes serious eye damage.
+
+Page : 7
+MATERIAL SAFETY DATA SHEET Revision nr : 2
+Date : 17 / 2 / 2014
+Supersedes : 8 / 6 / 2009
+RBS 35 CONCENTRATE R BS 35
+CONCENTRATE
+SECTION 16.  Other information  (continued)
+H319 - Causes serious eye irritation.
+H
+400 - Very toxic to aquatic life.
+The contents and format of this SDS are in accordance with REGULATION (EC) No 1907/2006 OF THE EUROPEAN
+PARLIAMENT AND OF THE COUNCIL
+DISCLAIMER OF LIABILITY  The information in this MSDS was obtained from sources which we believe are reliable.  However,
+the information is provided without any warranty, express or implied, regarding its correctness.  The conditions or methods of
+handling, storage, use or disposal of the product are beyond our control and may be beyond our knowledge.  For this and other
+reasons, we do not assume responsibility and expressly disclaim liability for loss, damage or expense arising out of or in any way
+connected with the handling, storage, use or disposal of the product.  This MSDS was prepared and is to be used only for this
+product.  If the product is used as a component in another product, this MSDS information may not be applicable.
+End of document

@@ -1,0 +1,45 @@
+<table><tr><td>MATERIAL SAFETY DATA SHEET</td><td></td></tr><tr><td></td><td>Page : 1 Revision nr : 2 Date : 17 / 2 / 2014 Supersedes : 8 / 6 / 2009</td></tr><tr><td>RBS 35 CONCENTRATE</td><td>RBS 35 CONCENTRATE</td></tr></table>
+
+Manufacturer Name and address:
+
+CHEMICAL PRODUCTS S.A.
+
+Rue Bollinckx 271-273 B-1190 Brussels BELGIUM
+
+Tel : +32 23321566 Fax : +32 23320805 E-mail : rbs@rbs-cp.be Site : www.rbs-cp.be"
+
+Responsible for distribution
+
+D O U YEE ENTERPRISES
+
+2304 Bedok Reservoir Road, Bedok Industrial Park C, Singapore 479223
+t: (65) 6444 2678 f: (65) 6743 7172 e: s1_marketing@douyee.com.sg
+Web: www.douyee.com
+
+SECTION 1. Identification of the substance/mixture and of the company/undertaking
+
+**1.1. Product identifier**
+Identification of the product : RBS 35 CONCENTRATE
+Type of product : Cleaning product.
+
+**1.2. Relevant identified uses of the substance or mixture and uses advised against**
+Use : Industrial.
+For professional use only.
+
+**1.3. Details of the supplier of the safety data sheet**
+Company identification : See distributor.
+
+**1.4. Emergency telephone number**
+
+SECTION 2 Hazards identification
+
+**2.1. Classification of the substance or mixture**
+Classification EC 67/548 or EC 1999/45 : Xi; R36/38
+Hazard Class and Category Code Regulation EC 1272/2008 (CLP)
+*   Health hazards : Skin irritation - Category 2 - Warning Eye irritation - Category 2A - Warning (CLP : Eye Irrit. 2)
+
+**2.2. Label elements**
+Labelling EC 67/548 or EC 1999/45
+*   Symbol(s): X
+    *   Irritant.
+    *   R36/38 : Irritating to eyes and skin.

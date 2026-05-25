@@ -1,0 +1,418 @@
+Safety Data Sheet  
+According to Globally Harmonized System of Classification and Labelling of Chemicals (GHS)  
+Revision Date: August 02, 2021  
+
+RCI LABSCAN CO., LTD.                                                                                                                                                                    Page 1 of 12  
+
+Section 1: Identification of the substance/mixture and of the company/undertaking  
+
+1.1 Product Identifier  
+Product Name: Ethanol 95% (ETHANOL 95%)  
+CAS Number: 64-17-5  
+Product Code: AR1409  
+
+1.2 Recommended use and restrictions  
+Intended Use: Chemical for analytical and manufacturing purposes  
+
+1.3 Supplier information  
+Company: RCI LABSCAN CO., LTD.  
+Address: 24 Phra Ram I Road, Rong Muang Subdistrict, Pathumwan District, Bangkok 10330, Thailand  
+Phone: (662) 613-7911-4  
+Fax: (662) 613-7915  
+
+1.4 Emergency telephone number  
+Emergency Contact: (662) 613-7911-4  
+
+Section 2: Hazard identification  
+
+2.1 Classification of the substance or mixture  
+Classification according to Regulation (EC) No 1272/2008:  
+Flammable liquid (Subcategory 2), H225  
+Acute toxicity – oral (Subcategory 3), H301  
+Acute toxicity – inhalation (Subcategory 3), H331  
+Acute toxicity – dermal (Subcategory 3), H311  
+Eye irritation (Subcategory 2), H319  
+Specific target organ toxicity – single exposure (Subcategory 1), eye, H370  
+For full text of hazard statements listed herein, refer to Section 16  
+
+Ethanol 95%  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                 Page 2 of 12  
+
+2.2 Label elements  
+Labeling in accordance with Regulation (EC) No 1272/2008  
+
+Hazard pictograms  
+                                                           
+
+Signal word: Danger  
+Hazard statements:  
+H225 Highly flammable liquid and vapour  
+H301 + H311 + H331 Toxic if swallowed, or if skin contact, or if inhaled  
+H319 Causes serious eye irritation  
+H370 Causes damage to organs (eye)  
+
+Precautionary statements:  
+P210 Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. Do not smoke.  
+P233 Keep container tightly closed.  
+P240 Ground and bond container and receiving equipment.  
+P242 Use explosion-proof tools and equipment.  
+P243 Take anti-static precautions.  
+P260 Do not breathe dust/fume/gas/mist/vapours/spray.  
+P264 Wash hands thoroughly after handling.  
+P270 Do not eat, drink or smoke when using this product.  
+P271 Use only outdoors or in well-ventilated areas.  
+P280 Wear protective gloves/protective clothing/eye protection/face protection.  
+P301 + P316 If swallowed: Immediately call a poison center or doctor/physician.  
+P302 + P352 If on skin: Wash with plenty of water.  
+P303 + P361 + P353 If on skin (or hair): Immediately remove contaminated clothing. Rinse skin with water [or shower].  
+P304 + P340 If inhaled: Move person to fresh air and ensure they are kept warm and at rest.  
+P305 + P351 + P338 If in eyes: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do so. Continue rinsing.  
+P308 + P316 If exposed or concerned: Immediately call a poison center or doctor/physician.  
+P330 Rinse mouth.  
+P337 + P317 If eye irritation persists: Get medical attention.  
+
+Ethanol 95%  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                 Page 3 of 12  
+
+P361 + P364 Immediately remove all contaminated clothing and wash before reuse.  
+P403 + P235 Store in a well-ventilated place. Store in a cool place.  
+P405 Store locked up.  
+
+2.3 Other hazards  
+No other hazards known.  
+
+Section 3: Composition/information on ingredients  
+
+3.1 Chemical substances  
+Not classified as a single substance.  
+
+3.2 Mixtures  
+Ethanol  
+Other names: Ethyl alcohol denatured, Denatured alcohol, Ethanol denatured  
+CAS Number: 64-17-5  
+EC Number: 200-578-6  
+EC Index Number: 603-002-00-5  
+Molecular formula: C₂H₅OH  
+Molecular weight: 46.07 g/mol  
+Concentration: 94–95% by volume  
+
+Hazardous components according to Regulation (EC) No 1272/2008:  
+
+Component | Concentration | Hazard classification  
+---|---|---  
+Ethanol | 94–95% | Flammable liquid (Subcategory 2), H225; Eye irritation (Subcategory 2), H319  
+
+3.3 Denaturing agents  
+Methanol  
+Other names: Methyl alcohol, Carbinol, Wood alcohol  
+CAS Number: 67-56-1  
+EC Number: 200-659-6  
+EC Index Number: 603-001-00-X  
+Molecular formula: CH₃OH  
+Molecular weight: 32.04 g/mol  
+Concentration: 5–6% by volume  
+
+Hazardous components according to Regulation (EC) No 1272/2008:  
+
+Component | Concentration | Hazard classification  
+---|---|---  
+Methanol | 5–6% | Flammable liquid (Subcategory 2), H225; Acute toxicity – oral (Subcategory 3), H301; Acute toxicity – inhalation (Subcategory 3), H331; Acute toxicity – dermal (Subcategory 3), H311; Specific target organ toxicity – single exposure (Subcategory 1), eye, H370  
+
+For full text of hazard statements listed herein, refer to Section 16  
+
+Ethanol 95%  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                 Page 4 of 12  
+
+Section 4: First aid measures  
+
+4.1 Description of first aid procedures  
+
+General recommendations: Provide this Safety Data Sheet to the attending physician.  
+If inhalation occurs: Move the affected person to fresh air. Keep the person warm at all times. If breathing is difficult or shallow, administer oxygen. Use mechanical ventilation only if the person is not breathing or under medical supervision. Mouth-to-mouth resuscitation or nasal insufflation must not be performed. Appropriate resuscitation devices may be used.  
+If skin contact occurs: Remove contaminated clothing immediately. Wash skin thoroughly with water and soap. If poisoning symptoms occur, manage similarly to inhalation exposure and seek medical attention promptly. Clean contaminated clothing before reuse. Contaminated clothing may ignite rapidly and burn intensely.  
+If eye contact occurs: Immediately flush eyes with clean water for at least 15 minutes. Seek medical attention without delay.  
+If ingestion occurs: Immediately rinse mouth with large amounts of clean water. Give water to drink immediately (two glasses). Do not induce vomiting. Keep the person warm at all times. If breathing is difficult or shallow, administer oxygen. Use mechanical ventilation only if the person is not breathing or under medical supervision. Mouth-to-mouth resuscitation or nasal insufflation must not be performed. Do not give anything by mouth to an unconscious person.  
+
+Ethanol 95%  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                 Page 5 of 12  
+
+4.2 Important signs and symptoms, both acute and delayed  
+Important signs and symptoms are described in Sections 2.2 and 11.  
+
+4.3 Immediate medical considerations and important first aid measures  
+Not specified.  
+
+Section 5: Firefighting measures  
+
+5.1 Extinguishing media  
+Suitable extinguishing agents: Carbon dioxide, dry chemical powder, foam, or water spray. Cool fire-affected areas using water spray.  
+
+5.2 Special hazards arising from the chemical  
+In case of fire, vapors may form explosive mixtures with air at ambient temperatures. Vapors are heavier than air and may accumulate near ground level, posing re-ignition risks.  
+
+5.3 Advice for firefighters  
+Wear flame-resistant protective clothing and self-contained breathing apparatus (SCBA).  
+
+5.4 Additional information  
+Follow standard procedures for firefighting involving chemicals. Prevent static electricity generation and avoid allowing firefighting water to enter drains, surface water, or groundwater.  
+
+Section 6: Accidental release measures  
+
+6.1 Personal precautions, protective equipment, and procedures in emergency situations  
+Evacuate personnel to a safe area located upwind from the spill site. Remove all combustible materials from the vicinity. Wear chemical protective clothing and respiratory protection. If no other hazards exist, close the leak source.  
+
+6.2 Environmental precautions  
+Contain or absorb spilled chemicals using sand or soil. Consult experts. Prevent entry into drainage systems. In case of spillage, consult relevant authorities for proper disposal.  
+
+6.3 Methods and materials for containment and cleanup  
+Spilled material may react with flammable substances, causing fire or explosion and producing toxic fumes. Prevent static electricity buildup (which could ignite organic vapors). Absorb using inert materials that do not react with the chemical, such as sand, silica gel, or chemical absorbent pads. Collect and transfer the absorbed material into sealed containers, label appropriately, and dispose of properly. Clean contaminated surfaces with water and detergent.
+
+Ethanol 95%  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                 Page 7 of 12  
+
+  
+6.4 Reference to other sections  
+       For waste disposal procedures, refer to Section 13.  
+
+  
+Section 7: Handling and Storage  
+
+7.1 Precautions for use  
+Store in tightly closed containers. Avoid actions that may generate sparks. Do not use compressed air to transfer the material. Store chemicals in well-ventilated areas. Prevent contact with skin and eyes, and avoid inhaling vapors. Always close containers securely after use.  
+
+7.2 Safe storage conditions, including incompatible materials  
+Store chemicals in tightly closed containers in a dry, cool, and well-ventilated area. Keep away from heat sources and ignition sources. Protect from direct sunlight and store separately from incompatible materials. Store in original containers. Electrical equipment must be appropriately explosion-proof according to applicable standards.  
+
+7.3 Specific uses  
+No additional specific uses beyond those described in Section 1.2.  
+
+  
+Section 8: Exposure Controls / Personal Protection  
+
+8.1 Chemical exposure limits  
+8.2 Exposure control measures  
+Engineering controls  
+Use the product in areas free from light and ignition sources. Perform operations within a fume hood and ensure exhaust fans are operational.  
+
+Personal protective equipment (PPE)  
+Eye/Face protection  
+Wear chemical splash goggles.  
+
+Skin protection  
+Wear appropriate chemical-resistant clothing and rubber or plastic boots.  
+
+Hand protection  
+- When direct contact with the chemical is required, wear butyl rubber gloves.  
+- When handling chemical mists or aerosols, wear nitrile rubber gloves.  
+Selection of gloves shall comply with EU Directive 89/686 EEC and standard EN 374.  
+
+Respiratory protection  
+Wear a chemical vapor filtering mask. In confined spaces, where chemical vapors or mists are present, use filter type A (EN 141 or EN 14387) for organic vapors.  
+
+Environmental risk control  
+Prevent spillage into water sources.  
+
+  
+Section 9: Physical and Chemical Properties  
+
+9.1 Physical and chemical property data  
+
+General appearance:  
+State: Liquid  
+Color: Colorless  
+Odor: Alcohol-like odor  
+Odor threshold: Not specified  
+pH value: 7.0 at 20°C  
+Melting point: Not specified  
+Boiling point: Not specified  
+Flash point: Not specified  
+Evaporation rate: Not specified  
+Flammability (solid/gas): Not specified  
+Explosive limits:  
+Lower explosive limit (LEL): Not specified  
+Upper explosive limit (UEL): Not specified  
+Vapor pressure: Not specified  
+Vapor density: Not specified  
+Density: 0.803 – 0.810 g/mL at 20°C  
+Water solubility: Miscible at 20°C  
+Octanol-water partition coefficient (log Pow): Not specified  
+Autoignition temperature: Not specified  
+Decomposition temperature: Not specified  
+Viscosity: Not specified  
+Explosive properties: Non-explosive  
+Oxidizing properties: Not an oxidizing agent  
+
+  
+Section 10: Stability and Reactivity  
+
+10.1 Reactivity  
+Reactive to heat / decomposition  
+
+10.2 Chemical stability  
+Stable under normal conditions when stored properly.  
+
+10.3 Hazardous reactions  
+May explode upon contact with chlorine, strong oxidizers, nitric acid, calcium hypochlorite, halogen oxides, disulfur difluoride, acetic anhydride + salt + acid, isocyanates, potassium metal, potassium dioxide, potassium permanganate/sulfuric acid, sodium metal, sodium hypochlorite, sodium peroxide, perchlorates, peracids, percloryl chloride, mercury nitrate, liquid oxygen, sulfuric acid + hydrogen peroxide, silver/nitric acid, silver nitrate, silver nitrate/ammonia, silver oxide/ammonia, nitrogen dioxide, concentrated hydrogen peroxide.  
+
+May pose hazards when reacting with alkali metals and alkaline earth metals, fluorine, reducing agents, acetylene bromide, acetylene chloride, barium perchlorate, bromine trifluoride, chromium trioxide, chromyl chloride, oxiran, iodine heptafluoride, potassium tert-butoxide, lithium hydride, phosphorus trioxide, platinum black, nitric acid/potassium permanganate, acid anhydrides, acids, uranium hexafluoride, zirconium(IV) chloride, zirconium(IV) iodide.  
+
+10.4 Conditions to avoid  
+Moisture, heat, flames, and sparks.  
+
+10.5 Incompatible materials  
+Alkali metals and alkaline earth metals, alkali oxides, strong oxidizers, halogen-halogen compounds, chromyl chloride, ethylene oxide, fluorine, perchlorates, potassium permanganate, sulfuric acid, perchloric acid, permanganic acid, phosphorus oxides, nitric acid, nitrogen dioxide, uranium hexafluoride, hydrogen peroxide, chromium(VI) trioxide.  
+Inappropriate materials for use include various plastics and rubbers.  
+
+10.6 Hazardous chemicals formed during decomposition  
+Upon combustion, produces carbon monoxide and carbon dioxide gases.  
+
+  
+Section 11: Toxicological Information  
+
+11.1 Toxicological effects data  
+Chemical mixture  
+Acute toxicity  
+
+No data available  
+Acute oral toxicity  
+
+Symptoms: Nausea, vomiting, headache, dizziness, intoxication, visual disturbances, blindness, irreversible damage to nervous system related to vision.  
+
+Acute inhalation toxicity  
+Causes irritation to respiratory tract and mucous membranes.  
+
+Skin corrosion/irritation  
+Mild irritation  
+
+Eye damage/eye irritation  
+Mild irritation, causes mucosal irritation  
+
+Sensitization potential to respiratory or skin systems  
+No data available  
+
+Mutagenicity  
+No data available  
+
+Carcinogenicity  
+No data available  
+
+Reproductive toxicity  
+No data available  
+
+Developmental toxicity  
+No data available  
+
+Specific target organ toxicity following single exposure  
+No data available  
+
+Specific target organ toxicity following repeated exposure  
+No data available  
+
+Hazard from aspiration  
+No data available  
+
+Additional information  
+High absorption may cause dizziness, intoxication, drowsiness, respiratory failure.  
+Handle with caution, as with any hazardous chemical.  
+
+  
+Section 12: Ecological Information  
+
+Chemical mixture  
+12.1 Toxicity  
+No data available  
+
+12.2 Persistence and biodegradability  
+Biodegradability: No data available  
+
+12.3 Bioaccumulation potential  
+Octanol-water partition coefficient (log Pow): No data available  
+
+12.4 Mobility in soil  
+No data available  
+
+12.5 Other adverse effects  
+Biologically harmful at high concentrations; poses risks to aquatic organisms. Does not pose significant hazard to wastewater treatment systems.  
+Do not dispose into waterways, sewage systems, or soil.  
+
+  
+Section 13: Disposal Considerations  
+
+13.1 Disposal methods  
+Product  
+There is no EC regulation specifying disposal procedures for chemicals or chemical waste classified as hazardous waste in individual member states. Each EC member state has its own national legislation governing hazardous waste disposal. Contact authorized waste disposal companies or responsible personnel to consult and determine appropriate disposal methods. Alternatively, incineration in a chemical waste incinerator equipped with a afterburner and scrubber system may be used, but special care must be taken regarding fire hazards due to high flammability. Authorization from relevant authorities is required.  
+
+Contaminated packaging  
+Dispose according to governmental regulations. Contaminated packaging shall be handled similarly to the chemical itself. Clean, uncontaminated packaging may be disposed of as household waste or recycled/reused.  
+
+  
+Section 14: Transport Information  
+
+Road transport (ADR/RID)  
+UN Number: 1993  
+Proper shipping name: FLAMMABLE LIQUID, N.O.S. (ETHANOL, METHANOL)  
+Hazard class: 3  
+Packaging group: II  
+Environmental hazard: No  
+Special precautions for users: Yes  
+
+Maritime transport (IMDG)  
+UN Number: 1993  
+Proper shipping name: FLAMMABLE LIQUID, N.O.S. (ETHANOL, METHANOL)  
+Hazard class: 3  
+Packaging group: II  
+Marine pollution: No  
+Special precautions for users: Yes  
+EmS: F-E S-E  
+
+Air transport (IATA)  
+UN Number: 1993  
+Proper shipping name: FLAMMABLE LIQUID, N.O.S. (ETHANOL, METHANOL)  
+Hazard class: 3  
+Packaging group: II  
+Environmental hazard: No  
+Special precautions for users: No  
+
+Domestic inland waterway transport (AND/ADNR)  
+Not applicable  
+
+  
+Section 15: Regulatory Information  
+
+This safety data sheet has been prepared in accordance with the Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+
+15.1 Specific safety, health, and environmental regulations for the substance or mixture  
+No data available  
+
+15.2 Chemical safety assessment  
+No chemical safety assessment has been conducted for this product.
+
+Ethanol 95%  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                 Page 12 of 12 
+ 
+Section 16: Other Information 
+ 
+Full text of hazard statements appearing in Sections 2 and 3:  
+H225   Highly flammable liquid and vapour  
+H301 + H311 + H331 Toxic if swallowed, or if skin contact occurs, or if inhaled  
+H302 Harmful if swallowed  
+H319 Causes serious eye irritation  
+H332 Harmful if inhaled  
+H370 Causes damage to organs (eyes)  
+
+Precautionary statements  
+Observe labels and chemical safety data before use. Avoid actions that may cause sparks.  
+
+References  
+Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+Labelling according to EC Directives 67/548 EEC and Regulation (EC) No 1272/2008.  
+Transport information according to Recommendations on the Transport of Dangerous Goods, Model Regulations. Twelfth revised edition. United Nations.  
+Institute for Occupational Safety and Health of the German Social Accident Insurance in Sankt Augustin/Germany, Source: IFA for Databases on hazardous substances (GESTIS).  
+
+Additional information  
+Contact RCI Labscan Co., Ltd.  
+
+Revision date  
+02/08/2021  
+
+Details used in preparing this safety data sheet were compiled from currently available information. This document is prepared for guidance purposes regarding safety in work activities, handling, storage, transportation, and disposal. This document does not constitute product quality certification. The information provided herein relates solely to the specific properties of this substance and does not include effects resulting from mixing with other substances or processes beyond those described herein.

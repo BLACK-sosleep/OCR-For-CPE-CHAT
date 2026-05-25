@@ -1,0 +1,407 @@
+3M™  Perfluoro(Propyl Vinyl Ether)      06/20/19
+ 
+ 
+__________________________________________________________________________________________
+                                                                                                                                                                           
+Page  1  of    9 
+Safety Data Sheet
+Copyright,2019,3M Company.
+All rights reserved. Copying and/or downloading of this information for the purpose of properly utilizing 3M products is 
+allowed provided that: (1) the information is copied in full with no changes unless prior written agreement is obtained from 
+3M, and (2) neither the copy nor the original is resold or otherwise distributed with the intention of earning a profit thereon.
+Document Group: 09-1553-8 Version Number: 11.01
+Issue Date: 06/20/19 Supercedes Date: 05/07/18
+SECTION 1: Identification
+1.1. Product identifier
+3M™  Perfluoro(Propyl Vinyl Ether)     
+      
+ 
+Product Identification Numbers
+97-5000-0445-8, 97-5000-1767-4, 97-5000-2383-9, UU-0015-0090-7
+7000059120, 4010016230, 7100034329, 7100090875
+1.2. Recommended use and restrictions on use
+Recommended use
+Comonomer for fluoropolymers
+1.3. Supplier’s details
+MANUFACTURER: 3M
+DIVISION: Advanced Materials Division
+ADDRESS: 3M Center, St. Paul, MN  55144-1000, USA
+Telephone: 1-888-3M HELPS (1-888-364-3577)
+1.4. Emergency telephone number
+1-800-364-3577 or (651) 737-6501 (24 hours)
+SECTION 2: Hazard identification
+2.1. Hazard classification
+Serious Eye Damage/Irritation: Category 2A.
+2.2. Label elements
+Signal word
+Warning
+Symbols
+Exclamation mark |
+Pictograms
+
+3M™  Perfluoro(Propyl Vinyl Ether)      06/20/19
+ 
+ 
+__________________________________________________________________________________________
+                                                                                                                                                                           
+Page  2  of    9 
+Hazard Statements
+Causes serious eye irritation. 
+Precautionary Statements
+Prevention:
+Wear eye/face protection. 
+Wash thoroughly after handling. 
+Response:
+IF IN EYES:  Rinse cautiously with water for several minutes.  Remove contact lenses, if present and easy to do.  
+Continue rinsing. 
+If eye irritation persists:  Get medical advice/attention. 
+Supplemental Information:
+May cause thermal burns.
+SECTION 3: Composition/information on ingredients
+Ingredient C.A.S. No. % by Wt
+Perfluoro(Propyl Vinyl Ether) 1623-05-8  100
+SECTION 4: First aid measures
+4.1. Description of first aid measures
+Inhalation:
+No need for first aid is anticipated.
+Skin Contact:
+Immediately flush skin with large amounts of cold water for at least 15 minutes. DO NOT ATTEMPT TO REMOVE 
+MOLTEN MATERIAL. Cover affected area with a clean dressing. Get immediate medical attention.
+Eye Contact:
+Immediately flush eyes with large amounts of water for at least 15 minutes. DO NOT ATTEMPT TO REMOVE MOLTEN 
+MATERIAL. Get immediate medical attention.
+If Swallowed:
+Rinse mouth.  If you feel unwell, get medical attention.
+4.2. Most important symptoms and effects, both acute and delayed
+See Section 11.1. Information on toxicological effects.
+4.3. Indication of any immediate medical attention and special treatment required
+Not applicable
+SECTION 5: Fire-fighting measures
+
+3M™  Perfluoro(Propyl Vinyl Ether)      06/20/19
+ 
+ 
+__________________________________________________________________________________________
+                                                                                                                                                                           
+Page  3  of    9 
+5.1. Suitable extinguishing media
+Use a fire fighting agent suitable for the surrounding fire.
+5.2. Special hazards arising from the substance or mixture
+Exposure to extreme heat can give rise to thermal decomposition. 
+5.3. Special protective actions for fire-fighters
+When fire fighting conditions are severe and total thermal decomposition of the product is possible, wear full protective 
+clothing, including helmet, self-contained, positive pressure or pressure demand breathing apparatus, bunker coat and pants, 
+bands around arms, waist and legs, face mask, and protective covering for exposed areas of the head.
+SECTION 6: Accidental release measures
+6.1. Personal precautions, protective equipment and emergency procedures
+Evacuate area.  Ventilate the area with fresh air.  For large spill, or spills in confined spaces, provide mechanical ventilation 
+to disperse or exhaust vapors, in accordance with good industrial hygiene practice.  Refer to other sections of this SDS for 
+information regarding physical and health hazards, respiratory protection, ventilation, and personal protective equipment.
+6.2. Environmental precautions
+Avoid release to the environment.  For larger spills, cover drains and build dikes to prevent entry into sewer systems or 
+bodies of water.
+6.3. Methods and material for containment and cleaning up
+Contain spill.  Working from around the edges of the spill inward, cover with bentonite, vermiculite, or commercially 
+available inorganic absorbent material.  Mix in sufficient absorbent until it appears dry.  Remember, adding an absorbent 
+material does not remove a physical, health, or environmental hazard.  Collect as much of the spilled material as possible.  
+Place in a closed container approved for transportation by appropriate authorities.  Clean up  residue with an appropriate 
+solvent selected by a qualified and authorized person.  Ventilate the area with fresh air. Read and follow safety precautions 
+on the solvent label and SDS.  Seal the container.  Dispose of collected material as soon as possible in accordance with 
+applicable local/regional/national/international regulations.
+SECTION 7: Handling and storage
+7.1. Precautions for safe handling
+Avoid eye contact.  Do not breathe thermal decomposition products.  Avoid skin contact with hot material.  For 
+industrial/occupational use only.  Not for consumer sale or use.  Do not eat, drink or smoke when using this product.  
+Wash thoroughly after handling.  Avoid release to the environment.
+7.2. Conditions for safe storage including any incompatibilities
+No special storage requirements.
+SECTION 8: Exposure controls/personal protection
+8.1. Control parameters
+Occupational exposure limits
+No occupational exposure limit values exist for any of the components listed in Section 3 of this SDS.
+8.2. Exposure controls
+8.2.1. Engineering controls
+Provide appropriate local exhaust when product is heated.  Use general dilution ventilation and/or local exhaust ventilation 
+to control airborne exposures to below relevant Exposure Limits and/or control dust/fume/gas/mist/vapors/spray. If 
+
+3M™  Perfluoro(Propyl Vinyl Ether)      06/20/19
+ 
+ 
+__________________________________________________________________________________________
+                                                                                                                                                                           
+Page  4  of    9 
+ventilation is not adequate, use respiratory protection equipment.  Provide ventilation adequate to maintain vapor 
+concentration below lower explosive concentration.
+8.2.2. Personal protective equipment (PPE)
+Eye/face protection
+Select and use eye/face protection to prevent contact based on the results of an exposure assessment.  The following eye/face 
+protection(s) are recommended:
+Full Face Shield
+Indirect Vented Goggles
+Skin/hand protection
+Select and use gloves and/or protective clothing approved to relevant local standards to prevent skin contact based on the 
+results of an exposure assessment. Selection should be based on use factors such as exposure levels, concentration of the 
+substance or mixture, frequency and duration, physical challenges such as temperature extremes, and other use conditions. 
+Consult with your glove and/or protective clothing manufacturer for selection of appropriate compatible gloves/protective 
+clothing.  No chemical protective gloves are required.
+Gloves made from the following material(s) are recommended: Neoprene
+If this product is used in a manner that presents a higher potential for exposure (eg. spraying, high splash potential etc.), then 
+use of protective coveralls may be necessary.  Select and use body protection to prevent contact based on the results of an 
+exposure assessment.  The following protective clothing material(s) are recommended: Apron -  Neoprene
+Respiratory protection
+During heating: 
+Use a positive pressure supplied-air respirator if there is a potential for over exposure from an uncontrolled release, 
+exposure levels are not known, or under any other circumstances where air-purifying respirators may not provide 
+adequate protection. 
+Thermal hazards
+ Wear heat insulating gloves when handling hot material to prevent thermal burns.
+SECTION 9: Physical and chemical properties
+9.1. Information on basic physical and chemical properties
+General Physical Form: Liquid 
+Odor, Color, Grade: Colorless, odorless.
+Odor threshold No Data Available
+pH Not Applicable
+Melting point Not Applicable
+Boiling Point 37 ºC
+Flash Point No flash point
+Evaporation rate No Data Available
+Flammability (solid, gas) Not Applicable
+Flammable Limits(LEL) Not Applicable
+Flammable Limits(UEL) Not Applicable
+Vapor Pressure <=600 mmHg [@ 68 ºF]
+Vapor Density No Data Available
+Density 1.55 g/ml
+Specific Gravity 1.55  [@ 20 ºC] [Ref Std:WATER=1]
+Solubility In Water 0.0018 mg/ml [@ 22 ºC]
+Solubility- non-water No Data Available
+Partition coefficient: n-octanol/ water 10,000  [Details:21.9°C]
+
+3M™  Perfluoro(Propyl Vinyl Ether)      06/20/19
+ 
+ 
+__________________________________________________________________________________________
+                                                                                                                                                                           
+Page  5  of    9 
+Autoignition temperature 640 ºC
+Decomposition temperature No Data Available
+Viscosity No Data Available
+Volatile Organic Compounds Approximately 100 % weight 
+Percent volatile Approximately 100 % 
+VOC Less H2O & Exempt Solvents Not Applicable
+SECTION 10: Stability and reactivity
+10.1. Reactivity
+This material is considered to be non reactive under normal use conditions.
+10.2. Chemical stability
+Stable.  
+  
+10.3. Possibility of hazardous reactions
+Hazardous polymerization will not occur.  
+10.4. Conditions to avoid
+None known.
+ 
+10.5. Incompatible materials
+None known.
+10.6. Hazardous decomposition products
+Substance Condition
+ Hexafluoropropylene  At Elevated Temperatures
+ Carbonyl Fluoride  At Elevated Temperatures
+ Carbon monoxide  At Elevated Temperatures
+ Carbon dioxide  At Elevated Temperatures
+ Hydrogen Fluoride  At Elevated Temperatures
+ Toxic Vapor, Gas, Particulate  At Elevated Temperatures
+If the product is exposed to extreme condition of heat from misuse or equipment failure, toxic decomposition products that 
+include hydrogen fluoride and perfluoroisobutylene can occur.  Extreme heat arising from situations such as misuse or 
+equipment failure can generate hydrogen fluoride as a decomposition product.
+SECTION 11: Toxicological information
+The information below may not be consistent with the material classification in Section 2 if specific ingredient 
+classifications are mandated by a competent authority.  In addition, toxicological data on ingredients may not be 
+reflected in the material classification and/or the signs and symptoms of exposure, because an ingredient may be 
+present below the threshold for labeling, an ingredient may not be available for exposure, or the data may not be 
+relevant to the material as a whole.
+11.1. Information on Toxicological effects
+Signs and Symptoms of Exposure
+Based on test data and/or information on the components, this material may produce the following health effects:
+Inhalation:
+
+3M™  Perfluoro(Propyl Vinyl Ether)      06/20/19
+ 
+ 
+__________________________________________________________________________________________
+                                                                                                                                                                           
+Page  6  of    9 
+No known health effects.
+Skin Contact:
+During heating: 
+Thermal Burns:  Signs/symptoms may include intense pain, redness and swelling, and tissue destruction.
+Contact with the skin during product use is not expected to result in significant irritation.
+Eye Contact:
+During heating: 
+Thermal Burns:  Signs/symptoms may include severe pain, redness and swelling, and tissue destruction.
+Severe Eye Irritation: Signs/symptoms may include significant redness, swelling, pain, tearing, cloudy appearance of the 
+cornea, and impaired vision.
+Ingestion:
+May be harmful if swallowed.
+  Gastrointestinal Irritation: Signs/symptoms may include abdominal pain, stomach upset, nausea, vomiting and diarrhea.
+Toxicological Data
+If a component is disclosed in section 3 but does not appear in a table below, either no data are available for that endpoint or 
+the data are not sufficient for classification.
+Acute Toxicity
+Name Route Species Value
+Overall product Ingestion No data available; calculated ATE2,000 - 5,000 mg/kg
+Perfluoro(Propyl Vinyl Ether) Dermal Rat LD50 > 2,000 mg/kg
+Perfluoro(Propyl Vinyl Ether) Inhalation-
+Vapor (4 
+hours)
+Rat LC50 > 58.7 mg/l
+Perfluoro(Propyl Vinyl Ether) Ingestion Rat LD50 > 2,000 mg/kg
+ATE = acute toxicity estimate
+Skin Corrosion/Irritation
+Name Species Value
+Perfluoro(Propyl Vinyl Ether) Rabbit No significant irritation
+Serious Eye Damage/Irritation
+Name Species Value
+Perfluoro(Propyl Vinyl Ether) Rabbit Severe irritant
+Skin Sensitization
+Name Species Value
+Perfluoro(Propyl Vinyl Ether) Mouse Not classified
+Respiratory Sensitization
+For the component/components, either no data are currently available or the data are not sufficient for classification.
+Germ Cell Mutagenicity
+Name Route Value
+Perfluoro(Propyl Vinyl Ether) In Vitro Not mutagenic
+Carcinogenicity
+For the component/components, either no data are currently available or the data are not sufficient for classification.
+
+3M™  Perfluoro(Propyl Vinyl Ether)      06/20/19
+ 
+ 
+__________________________________________________________________________________________
+                                                                                                                                                                           
+Page  7  of    9 
+Reproductive Toxicity
+Reproductive and/or Developmental Effects
+Name Route Value Species Test Result Exposure 
+Duration
+Perfluoro(Propyl Vinyl Ether) Inhalation Not classified for female reproduction Rat NOAEL 43.89 
+mg/l
+ premating 
+into lactation
+Perfluoro(Propyl Vinyl Ether) Inhalation Not classified for male reproduction Rat NOAEL 43.89 
+mg/l
+28 days
+Perfluoro(Propyl Vinyl Ether) Inhalation Not classified for development Rat NOAEL 43.89 
+mg/l
+ premating 
+into lactation
+Target Organ(s)
+Specific Target Organ Toxicity - single exposure
+For the component/components, either no data are currently available or the data are not sufficient for classification.
+Specific Target Organ Toxicity - repeated exposure
+Name Route Target Organ(s) Value Species Test Result Exposure 
+Duration
+Perfluoro(Propyl Vinyl 
+Ether)
+Inhalation kidney and/or 
+bladder | respiratory 
+system | auditory 
+system | heart | skin 
+| endocrine system | 
+gastrointestinal tract 
+| bone, teeth, nails, 
+and/or hair | 
+hematopoietic 
+system | liver | 
+immune system | 
+muscles | nervous 
+system | eyes | 
+vascular system
+Not classified Rat NOAEL 
+43.89 mg/l
+28 days
+Aspiration Hazard
+For the component/components, either no data are currently available or the data are not sufficient for classification.
+Please contact the address or phone number listed on the first page of the SDS for additional toxicological information 
+on this material and/or its components.
+SECTION 12: Ecological information
+Ecotoxicological information
+Please contact the address or phone number listed on the first page of the SDS for additional ecotoxicological information on this material 
+and/or its components.
+Chemical fate information
+Please contact the address or phone number listed on the first page of the SDS for additional chemical fate information on this material 
+and/or its components.
+ SECTION 13: Disposal considerations
+13.1. Disposal methods
+Dispose of contents/ container in accordance with the local/regional/national/international regulations.
+Dispose of waste product in a permitted industrial waste facility. As a disposal alternative, incinerate in a permitted waste 
+
+3M™  Perfluoro(Propyl Vinyl Ether)      06/20/19
+ 
+ 
+__________________________________________________________________________________________
+                                                                                                                                                                           
+Page  8  of    9 
+incineration facility. Proper destruction may require the use of additional fuel during incineration processes. Combustion 
+products will include HF.  Facility must be capable of handling halogenated materials. Empty drums/barrels/containers used 
+for transporting and handling hazardous chemicals (chemical substances/mixtures/preparations classified as Hazardous as per  
+applicable regulations) shall be considered, stored, treated & disposed of as hazardous wastes unless otherwise defined by 
+applicable waste regulations. Consult with the respective regulating authorities to determine the available treatment and 
+disposal facilities.
+EPA Hazardous Waste Number (RCRA): Not regulated
+SECTION 14: Transport Information
+ 
+For Transport Information, please visit http://3M.com/Transportinfo or call 1-800-364-3577 or 651-737-6501.
+SECTION 15: Regulatory information
+15.1. US Federal Regulations
+Contact 3M for more information.
+EPCRA 311/312 Hazard Classifications:
+Physical Hazards
+Not applicable
+Health Hazards
+Serious eye damage or eye irritation
+15.2. State Regulations
+ Contact 3M for more information.
+15.3. Chemical Inventories
+The components of this product are in compliance with the chemical notification requirements of TSCA. All required 
+components of this product are listed on the active portion of the TSCA Inventory.
+Contact 3M for more information.
+15.4. International Regulations
+ Contact 3M for more information.
+This SDS has been prepared to meet the U.S. OSHA Hazard Communication Standard, 29 CFR 1910.1200.
+SECTION 16: Other information
+NFPA Hazard Classification
+Health:  3  Flammability:  1  Instability:  0  Special Hazards:  None
+        
+National Fire Protection Association (NFPA) hazard ratings are designed for use by emergency response personnel to address 
+the hazards that are presented by short-term, acute exposure to a material under conditions of fire, spill, or similar 
+emergencies. Hazard ratings are primarily based on the inherent physical and toxic properties of the material but also include 
+the toxic properties of combustion or decomposition products that are known to be generated in significant quantities.
+  The NFPA Health code of 3 is due to emergency situations where the material may thermally decompose and release 
+Hydrogen Fluoride. During normal use conditions, please reference Section 2 and Section 11 of the SDS for additional health 
+
+3M™  Perfluoro(Propyl Vinyl Ether)      06/20/19
+ 
+ 
+__________________________________________________________________________________________
+                                                                                                                                                                           
+Page  9  of    9 
+hazard information.  
+HMIS Hazard Classification
+ Health: 2   Flammability: 1   Physical Hazard: 0   Personal Protection: X - See PPE section.   
+Hazardous Material Identification System (HMIS® IV) hazard ratings are designed to inform employees of chemical hazards 
+in the workplace. These ratings are based on the inherent properties of the material under expected conditions of normal use 
+and are not intended for use in emergency situations. HMIS® IV ratings are to be used with a fully implemented HMIS® IV 
+program. HMIS® is a registered mark of the American Coatings Association (ACA).
+Document Group: 09-1553-8 Version Number: 11.01
+Issue Date: 06/20/19 Supercedes Date: 05/07/18
+DISCLAIMER: The information in this Safety Data Sheet (SDS) is believed to be correct as of the date issued.3MMAKES 
+NO WARRANTIES, EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, ANY IMPLIED WARRANTY 
+OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE OR COURSE OF PERFORMANCE OR 
+USAGE OF TRADE.User is responsible for determining whether the3Mproduct is fit for a particular purpose and suitable for 
+user's method of use or application.Given the variety of factors that can affect the use and application of a3Mproduct, some of 
+which are uniquely within the user's knowledge and control,it is essential that the user evaluate the3Mproduct to determine 
+whether it is fit for a particular purpose and suitable for user's method of use or application.
+3Mprovides information in electronic form as a service to its customers.  Due to the remote possibility that electronic 
+transfer may have resulted in errors, omissions or alterations in this information,3Mmakes no representations as to its 
+completeness or accuracy.  In addition, information obtained from a database may not be as current as the information in the 
+SDS available directly from3M
+3M USA SDSs are available at www.3M.com

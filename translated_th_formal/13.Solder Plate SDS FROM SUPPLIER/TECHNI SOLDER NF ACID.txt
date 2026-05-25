@@ -1,0 +1,38 @@
+Chemical/Product Consultation Response Form – Preliminary
+
+Department of Industrial Works  
+Computerized Signal Submission System for Chemical/Product Consultation  
+Connected to the Department of Industrial Works Computer Network  
+December 15, 2022  
+
+Reference No.: 48453/2565  
+Name: Infineon Technologies (Thailand) Co., Ltd.  
+Membership Number: N0047985  
+Chemical/Product Name: TECHNI SOLDER NF ACID  
+Category: Republic of Singapore  
+Manufacturer Name: TECHNIC ASIA PACIFIC PTE LTD  
+Purpose of Use: Industrial applications  
+Conditions: Electronics  
+
+With the following component details: 2 items, liquid state  
+
+<table><tr><td></td><td>Chemical Name</td><td>CAS NUMBER</td><td>% Composition</td><td>Controlled Substance?</td><td>% Controlled</td><td>Responsible Authority</td></tr><tr><td>Methanesulfonic acid</td><td>75-75-2</td><td>70</td><td>No</td><td>-</td><td>-</td><td>-</td></tr><tr><td>Water</td><td>7732-18-5</td><td>30</td><td>No</td><td>-</td><td>-</td><td>-</td></tr></table>
+
+Inspection Result: Not classified as hazardous substance under Schedule 5.1 (only the above components listed).
+
+Recommendations:  
+1. In case the product contains isocyanates or resins as components, or if there is suspicion that it may be a hazardous substance under Group 5.4 or 5.5 of the control list, please consult the Department of Industrial Works.  
+2. Please verify properties according to Schedule 5.6.  
+3. Import or export of hazardous substances listed under Schedule 5.6 shall be exempted from submitting factual information using Form WO/OX.6.  
+4. Hazardous substances under Schedule 5.6 must be reported using Form WO/OX.20 within 60 days, provided annual production or import volume exceeds 1,000 kilograms.
+
+I hereby certify that the information provided is accurate, complete, truthful, and does not mislead others or omit essential details required to be disclosed. Furthermore, I confirm that the chemical/product composition data has been successfully transmitted via computer signal to the Department of Industrial Works computer network system. I affix my signature hereunder as evidence of my responsibility for this certification.
+
+Signature  
+(Nr. Somasakda Phanthu)  
+Applicant for Consultation Certificate  
+Typed Name  
+Date: December 15, 2022  
+
+haz3.div.go.th/hazv/k/servlet/VerifyServlet?action=VERCOMPS  
+<page_number>1/1</page_number>

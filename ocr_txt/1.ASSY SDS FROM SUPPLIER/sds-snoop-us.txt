@@ -1,0 +1,257 @@
+Snoop 
+Safety Data Sheet 
+According to 29 CFR  § 1910.1200, Hazard Communication Standard (HCS) 
+Created On: 05/09/2025 EN (English US) Page 1 
+SECTION 1: Identification of the substance/mixture and of the company/undertaking 
+1.1. Product identifier 
+Product form : Mixture 
+Product name : Snoop 
+1.2. Relevant identified uses of the substance or mixture and uses advised against 
+Use of the substance/mixture : Snoop® is a liquid leak detector. 
+1.3. Details of the supplier of the safety data sheet 
+Swagelok 
+29495 F.A. Lennon Drive 
+Solon, OH 44139 - United States 
+T 440-349-5600 - F 440-519-3304 
+Supplier: 
+ Distributor, add your contact information 
+www.swagelok.com 
+1.4. Emergency telephone number 
+Emergency number : Infotrac: North America: 1-800-535-5053  International: 1-352-323-3500 
+SECTION 2: Hazards identification 
+2.1. Classification of the substance or mixture 
+GHS US classification 
+Not classified- Non Hazardous 
+2.2. Label elements 
+GHS US labeling 
+No labeling applicable 
+2.3. Other hazards 
+Other hazards not contributing to the 
+classification 
+: Exposure may aggravate pre-existing eye, skin, or respiratory conditions. 
+2.4. Unknown acute toxicity (GHS US) 
+Not applicable 
+SECTION 3: Composition/Information on ingredients 
+3.1. Substances 
+Not applicable 
+3.2. Mixtures 
+Non- Hazardous 
+Full text of H-phrases: see section 16
+SECTION 4: First aid measures 
+4.1. Description of first aid measures 
+First-aid measures general : Never give anything by mouth to an unconscious person. If you feel unwell, seek medical 
+advice (show the label where possible). 
+First-aid measures after inhalation : Allow affected person to breathe fresh air. Allow the victim to rest. 
+First-aid measures after skin contact : Remove affected clothing and wash all exposed skin area with mild soap and water, followed 
+by warm water rinse. 
+First-aid measures after eye contact : Rinse immediately with plenty of water. Obtain medical attention if pain, blinking or redness 
+persists. 
+First-aid measures after ingestion : Rinse mouth. Do NOT induce vomiting. Obtain emergency medical attention. 
+4.2. Most important symptoms and effects, both acute and delayed 
+Symptoms/effects : Not expected to present a significant hazard under anticipated conditions of normal use. 
+Symptoms/effects after inhalation : Prolonged exposure may cause irritation. 
+Symptoms/effects after skin contact : Prolonged exposure may cause skin irritation. 
+
+
+Snoop 
+Safety Data Sheet 
+according to Federal Register / Vol. 77, No. 58 / Monday, March 26, 2012 / Rules and Regulations
+Created on: 05/0/2025 EN (English US) 2/5 
+Symptoms/effects after eye contact : May cause slight irritation. 
+Symptoms/effects after ingestion : Ingestion may cause adverse effects. 
+4.3. Indication of any immediate medical attention and special treatment needed 
+If exposed or concerned, get medical advice and attention. If medical advice is needed, have product container and SDS at hand. 
+SECTION 5: Firefighting measures 
+5.1. Extinguishing media 
+Suitable extinguishing media : Foam. Dry powder. Carbon dioxide. Water spray. Sand. 
+Unsuitable extinguishing media : Do not use a heavy water stream. 
+5.2. Special hazards arising from the substance or mixture 
+Fire hazard : Not considered flammable but may burn at high temperatures. 
+Explosion hazard : Product is not explosive. 
+Reactivity : Hazardous reactions will not occur under normal conditions. 
+5.3. Advice for firefighters 
+Firefighting instructions : Use water spray or fog for cooling exposed containers. Exercise caution when fighting any 
+chemical fire. Prevent fire-fighting water from entering environment. 
+Protection during firefighting : Do not enter fire area without proper protective equipment, including respiratory protection. 
+Other information : Oxides of carbon and sulfur formed if burned. 
+SECTION 6: Accidental release measures 
+6.1. Personal precautions, protective equipment and emergency procedures 
+General measures : Use appropriate personal protection equipment (PPE). 
+6.1.1. For non-emergency personnel 
+Emergency procedures : Evacuate unnecessary personnel. 
+6.1.2. For emergency responders 
+Protective equipment : Equip cleanup crew with proper protection. 
+Emergency procedures : Ventilate area. 
+6.2. Environmental precautions 
+Prevent entry to sewers and public waters. Notify authorities if liquid enters sewers or public waters. 
+6.3. Methods and material for containment and cleaning up 
+For containment : Contain any spills with dikes or absorbents to prevent migration and entry into sewers or 
+streams. 
+Methods for cleaning up : Soak up spills with inert solids, such as clay or diatomaceous earth as soon as possible. Collect 
+spillage. Store away from other materials. 
+Other information : Clean up spills immediately and dispose of waste safely. Transfer spilled material to a suitable 
+container for disposal. Contact competent authorities after a spill. 
+6.4. Reference to other sections 
+See Heading 8. Exposure controls and personal protection. 
+SECTION 7: Handling and storage 
+7.1. Precautions for safe handling 
+Additional hazards when processed : Handle in accordance with standard industrial practices and ensure appropriate usage. Practice 
+good housekeeping - spillage can be slippery on smooth surface either wet or dry. 
+Precautions for safe handling : Wash hands and other exposed areas with mild soap and water before eating, drinking or 
+smoking and when leaving work. Provide good ventilation in process area to prevent formation 
+of vapor. 
+Hygiene measures : Do not eat, drink or smoke when using this product. 
+7.2. Conditions for safe storage, including any incompatibilities 
+Storage conditions : Keep only in the original container in a cool, well ventilated place away from: children. Keep 
+container closed when not in use. 
+Incompatible products : Strong acids, strong bases, strong oxidizers, water-reactive materials. 
+Incompatible materials : Sources of ignition. Direct sunlight. 
+Storage area : Keep from freezing and extreme heat to protect quality of the product. Store in a dry, cool and 
+well-ventilated place. 
+
+Snoop 
+Safety Data Sheet 
+according to Federal Register / Vol. 77, No. 58 / Monday, March 26, 2012 / Rules and Regulations
+Created on: 05/0/2025 EN (English US) 3/5 
+7.3. Specific end use(s) 
+No additional information available 
+SECTION 8: Exposure controls/personal protection 
+8.1. Control parameters 
+Snoop 
+ACGIH Not applicable 
+OSHA Not applicable 
+8.2. Exposure controls 
+Appropriate engineering controls : Emergency eye wash fountains and safety showers should be available in the immediate 
+vicinity of any potential exposure. Ensure good ventilation of the workstation. General industrial 
+hygiene practice. 
+Personal protective equipment : 
+Avoid all unnecessary exposure. 
+Hand protection : Wear protective gloves. 
+Eye protection : Chemical goggles or safety glasses. 
+Skin and body protection : Chemical resistant safety shoes. Impervious clothing. 
+Respiratory protection : If exposure limits are exceeded or irritation is experienced, approved respiratory protection 
+should be worn. In case of inadequate ventilation, oxygen deficient atmosphere, or where 
+exposure levels are not known wear approved respiratory protection. 
+Environmental exposure controls : Avoid release to the environment. 
+Other information : Do not eat, drink or smoke during use. 
+SECTION 9: Physical and chemical properties 
+9.1. Information on basic physical and chemical properties 
+Physical state : Liquid 
+Color : No data available 
+Odor : Characteristic 
+Odor threshold : No data available 
+pH : No data available 
+Relative evaporation rate (butyl acetate=1) : No data available 
+Melting point : No data available 
+Freezing point : No data available 
+Boiling point : No data available 
+Flash point : No data available 
+Auto-ignition temperature : No data available 
+Decomposition temperature : No data available 
+Flammability (solid, gas) : No data available 
+Vapor pressure : No data available 
+Relative vapor density at 20 °C : No data available 
+Relative density : No data available 
+Solubility : No data available 
+Log Pow : No data available 
+Log Kow : No data available 
+Viscosity, kinematic : No data available 
+Viscosity, dynamic : No data available 
+Explosive properties : No data available 
+Oxidizing properties : No data available 
+Explosion limits : No data available 
+9.2. Other information 
+No additional information available 
+
+Snoop 
+Safety Data Sheet 
+according to Federal Register / Vol. 77, No. 58 / Monday, March 26, 2012 / Rules and Regulations
+Created on: 05/0/2025 EN (English US) 4/5 
+SECTION 10: Stability and reactivity 
+10.1. Reactivity 
+Hazardous reactions will not occur under normal conditions. 
+10.2. Chemical stability 
+Stable under normal conditions. 
+10.3. Possibility of hazardous reactions 
+Hazardous polymerization will not occur. 
+10.4. Conditions to avoid 
+Direct sunlight. Extremely high or low temperatures. 
+10.5. Incompatible materials 
+Strong acids, strong bases, strong oxidizers, water-reactive materials. 
+10.6. Hazardous decomposition products 
+Hazardous fumes. Carbon monoxide. Carbon dioxide. 
+SECTION 11: Toxicological information 
+11.1. Information on toxicological effects 
+Acute toxicity : Not classified 
+Skin corrosion/irritation : Not classified 
+Serious eye damage/irritation : Not classified 
+Respiratory or skin sensitization : Not classified 
+Germ cell mutagenicity : Not classified 
+Carcinogenicity : Not classified 
+Reproductive toxicity : Not classified 
+Specific target organ toxicity – single exposure : Not classified 
+Specific target organ toxicity – repeated 
+exposure 
+: Not classified 
+Aspiration hazard : Not classified 
+Potential Adverse human health effects and 
+symptoms 
+: Based on available data, the classification criteria are not met. 
+Symptoms/effects after inhalation : Prolonged exposure may cause irritation. 
+Symptoms/effects after skin contact : Prolonged exposure may cause skin irritation. 
+Symptoms/effects after eye contact : May cause slight irritation. 
+Symptoms/effects after ingestion : Ingestion may cause adverse effects. 
+SECTION 12: Ecological information 
+12.1. Toxicity 
+No additional information available 
+12.2. Persistence and degradability 
+Snoop 
+Persistence and degradability Not established. 
+12.3. Bioaccumulative potential 
+Snoop 
+Bioaccumulative potential Not established. 
+12.4. Mobility in soil 
+No additional information available 
+12.5. Other adverse effects 
+Effect on ozone layer : No additional information available 
+Effect on the global warming : No known effects from this product. 
+
+Snoop 
+Safety Data Sheet 
+according to Federal Register / Vol. 77, No. 58 / Monday, March 26, 2012 / Rules and Regulations
+Created on: 05/0/2025 EN (English US) 5/5 
+Other information : Avoid release to the environment. 
+SECTION 13: Disposal considerations 
+13.1. Waste treatment methods 
+Product/Packaging disposal recommendations : Dispose in a safe manner in accordance with local/national regulations. 
+Ecology - waste materials : Avoid release to the environment. 
+SECTION 14: Transport information 
+In accordance with DOT 
+Not regulated for transport 
+Additional information 
+Other information : No supplementary information available. 
+ADR 
+No additional information available 
+Transport by sea 
+No additional information available 
+Air transport 
+No additional information available 
+SECTION 15: Regulatory information 
+15.1. US Federal regulations 
+No additional information available 
+15.2. International regulations 
+CANADA 
+No additional information available 
+EU-Regulations 
+No additional information available 
+Classification according to Regulation (EC) No. 1272/2008 [CLP] 
+Classification according to Directive 67/548/EEC [DSD] or 1999/45/EC [DPD] 
+Not classified 
+15.2.2. National regulations 
+\ 
+15.3. US State regulations 
+SECTION 16: Other information 
+Other information : None. 
+GHS US SDS 
+This information is based on our current knowledge and is intended to describe the product for the purposes of health, safety and environmental requirements only. It should not therefore be construed as 
+guaranteeing any specific property of the product.

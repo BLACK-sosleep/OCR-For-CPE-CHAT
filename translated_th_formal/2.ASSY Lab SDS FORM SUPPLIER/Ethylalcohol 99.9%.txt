@@ -1,0 +1,468 @@
+Safety Data Sheet  
+According to Globally Harmonized System of Classification and Labelling of Chemicals (GHS)  
+Revision Date Apr 01, 2021  
+RCI Labscan Co., Ltd.                                                                                                                                                                    Page 1 of 12 
+
+SDS-ST-030 / RV.00 / Eff. date 01-04-21  
+
+Section 1: Identification of the substance/mixture and of the company/undertaking  
+
+1.1 Product Identifier  
+Product Name: Ethanol (ETHANOL)  
+CAS Number: 64-17-5  
+Product Code: AR1380, BP1380, GP1380, RP1380  
+
+1.2 Recommended use and restrictions  
+Intended Use: Chemical for analytical and manufacturing applications  
+
+1.3 Supplier information  
+Company: RCI Labscan Co., Ltd.  
+Address: 24 Phra Ram I Road, Rong Muang Subdistrict, Pathumwan District, Bangkok 10330, Thailand  
+Phone: (662) 613-7911-4  
+Fax: (662) 613-7915  
+
+1.4 Emergency telephone number  
+Emergency Contact: (662) 613-7911-4  
+
+Section 2: Hazard identification  
+
+2.1 Classification of the substance or mixture  
+Classification according to Regulation (EC) No 1272/2008  
+Flammable liquid (Category 2), H225  
+Eye irritation (Category 2), H319  
+For full text of hazard statements listed in this section, refer to Section 16  
+
+2.2 Label elements  
+Labeling in accordance with Regulation (EC) No 1272/2008  
+
+Hazard pictogram(s)  
+                                                           
+
+Signal word: Danger  
+
+Ethanol  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 2 of 12  
+
+SDS-ST-030 / RV.00 / Eff. date 01-04-21  
+
+Hazard statement(s)  
+H225 High flammability of liquid and vapour  
+H319 Severe eye irritation  
+
+Precautionary statement(s)  
+P210 Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking.  
+P233 Keep container tightly closed.  
+P240 Ground and bond container and receiving equipment.  
+P242 Use explosion-proof tools.  
+P243 Take anti-static precautions.  
+P264 Wash hands thoroughly after handling.  
+P280 Wear protective gloves/protective clothing/eye protection/face protection.  
+P303 + P361 + P353 IF ON SKIN (or hair): Remove/Take off immediately all contaminated clothing. Rinse skin with water/shower.  
+P305 + P351 + P338 IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses if present and easy to do. Continue rinsing.  
+P337 + P317 If eye irritation persists: Get medical advice/attention.  
+P403 + P235 Store in a well-ventilated place. Store in a cool place.  
+
+2.3 Other hazards  
+No other hazards known  
+
+Section 3: Composition/information on ingredients  
+
+3.1 Chemical  
+Other names: Ethyl alcohol Denatured, Denatured alcohol, Ethanol Denatured  
+CAS Number: 64-17-5  
+EC Number: 200-578-6  
+EC Index Number: 603-002-00-5  
+Molecular Formula: C₂H₅OH  
+Molecular Weight: 46.07 g/mol  
+Concentration: >99%  
+
+Hazardous components classified under Regulation (EC) No 1272/2008  
+
+Component: Ethanol  
+CAS Number: 64-17-5  
+EC Number: 200-578-6  
+EC Index Number: 603-002-00-5  
+Concentration: >99%  
+Classification: Flammable liquid (Category 2), H225  
+Eye irritation (Category 2), H319  
+
+Ethanol  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 3 of 12  
+
+SDS-ST-030 / RV.00 / Eff. date 01-04-21  
+
+For full text of hazard statements listed in this section, refer to Section 16  
+
+3.2 Additive for denaturing  
+Denatonium benzoate  
+Other name: N,N-diethyl-N-[2-(2,6-dimethylphenylamino)-2-oxoethyl]-Benzylammonium benzoate  
+CAS Number: 3734-33-6  
+EC Number: 223-095-2  
+EC Index Number: –  
+Molecular Formula: C₂₈H₃₄N₂O₃  
+Molecular Weight: 446.5 g/mol  
+Concentration: <1%  
+
+Hazardous components classified under Regulation (EC) No 1272/2008  
+
+Component: Denatonium benzoate  
+CAS Number: 3734-33-6  
+EC Number: 223-095-2  
+EC Index Number: –  
+Concentration: <1%  
+Acute toxicity, oral (Category 4), H302  
+Acute toxicity, inhalation (Category 4), H332  
+
+tert-Butyl alcohol  
+Other name: 2-Methyl-2-propanol, Trimethyl carbinol, tert-Butanol  
+CAS Number: 75-65-0  
+EC Number: 200-889-7  
+EC Index Number: 603-005-00-1  
+Molecular Formula: C₄H₁₀O  
+Molecular Weight: 74.12 g/mol  
+Concentration: 0.15%  
+
+Hazardous components classified under Regulation (EC) No 1272/2008  
+
+Component: tert-Butyl alcohol  
+CAS Number: 75-65-0  
+EC Number: 200-889-7  
+EC Index Number: 603-005-00-1  
+Concentration: 0.15%  
+Flammable liquid (Category 2), H225  
+Acute toxicity, inhalation (Category 4), H332  
+Eye irritation (Category 2), H319  
+Specific target organ toxicity – single exposure (Category 3), respiratory system, H335  
+
+For full text of hazard statements listed in this section, refer to Section 16  
+
+Ethanol  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 4 of 12  
+
+SDS-ST-030 / RV.00 / Eff. date 01-04-21  
+
+Section 4: First aid measures  
+
+4.1 Description of first aid procedures  
+
+General recommendations: Provide this Safety Data Sheet to the attending physician.  
+If inhaled: Move victim to fresh air. Keep the victim warm at all times. Administer oxygen if breathing is difficult or shallow. Use mechanical ventilation only if the victim is not breathing or under medical supervision. Do not perform mouth-to-mouth resuscitation or nasal insufflation. Appropriate resuscitation devices may be used.  
+If skin contact: Remove contaminated clothing immediately. Wash skin thoroughly with water and soap. If signs of poisoning occur, manage as for inhalation exposure and seek medical attention promptly. Clean contaminated clothing before reuse. Contaminated clothing may ignite and burn rapidly and intensely.  
+If eye contact: Immediately flush eyes with clean water for at least 15 minutes. Seek medical attention immediately.  
+If swallowed: Immediately rinse mouth with large amounts of clean water. Give water to drink immediately (2 glasses). Do not induce vomiting. Keep the victim warm at all times. If breathing is difficult or shallow, administer oxygen. Use mechanical ventilation only if the victim is not breathing or under medical supervision. Do not perform mouth-to-mouth resuscitation or nasal insufflation. Appropriate resuscitation devices may be used. Do not give anything by mouth to an unconscious person.  
+
+4.2 Important symptoms and effects, both acute and delayed  
+Important symptoms and effects described in Section 2.2 and Section 11  
+
+4.3 Immediate medical attention and special treatment required  
+Not specified  
+
+Section 5: Firefighting measures  
+
+5.1 Extinguishing media  
+Suitable extinguishing agents: Carbon dioxide, dry chemical powder, foam, or water spray. Cool the area affected by fire using water spray.  
+
+5.2 Specific hazards arising from the chemical  
+In case of fire, vapours may form explosive mixtures with air at ambient temperatures. Vapours are heavier than air and may accumulate near ground level, posing re-ignition risks.  
+
+Ethanol  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 5 of 12  
+
+SDS-ST-030 / RV.00 / Eff. date 01-04-21  
+
+5.3 Advice for firefighters  
+Wear flame-resistant protective clothing and self-contained breathing apparatus (SCBA).  
+
+5.4 Additional information  
+Follow standard procedures for fires involving chemicals. Prevent static electricity generation and prevent firefighting water runoff from entering surface or groundwater systems.  
+
+Section 6: Accidental release measures  
+
+6.1 Personal precautions, protective equipment, and emergency procedures  
+Evacuate personnel to a safe location upwind of the spill area. Remove all combustible materials from the vicinity. Wear chemical protective clothing and self-contained breathing apparatus (SCBA). If no other hazards exist, close the leak source.  
+
+6.2 Environmental precautions  
+Contain or absorb spilled chemicals using sand or soil. Consult experts. Prevent entry into drainage systems. In case of spillage, consult relevant authorities for proper disposal.  
+
+6.3 Methods and materials for containment and cleaning up  
+Spilled material may react with flammable substances, causing fire or explosion and producing toxic smoke. Prevent static electricity (which could ignite organic vapours). Absorb using inert materials that do not react with the chemical, such as sand, silica gel, or chemical absorbent pads. Collect and transfer the absorbed material into sealed containers. Label securely and dispose of appropriately. Clean contaminated areas with water and detergent.  
+
+6.4 Reference to other sections  
+For waste disposal instructions, refer to Section 13  
+
+Section 7: Handling and storage  
+
+7.1 Precautions for safe handling  
+Store in tightly closed containers. Avoid actions that may generate sparks. Do not use compressed air for transferring. Store in a well-ventilated area. Avoid skin, eye contact, and inhalation of vapours. Always close containers tightly after use.  
+
+7.2 Safe storage conditions, including incompatible materials  
+Store chemicals in tightly closed containers in a dry, cool, and well-ventilated area. Keep away from heat and sources of ignition. Protect from direct sunlight. Store away from incompatible materials. Store in original containers. Electrical equipment must comply with appropriate safety standards.
+
+Ethanol  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 7 of 12 
+ 
+ SDS-ST-030 / RV.00 / Effective Date 01-04-21   
+ 7.3 Specific Uses  
+       In addition to the uses mentioned in Section 1.2, no other specific uses are identified.  
+
+ 
+Section 8: Exposure Controls / Personal Protection  
+
+8.1 Chemical Exposure Limits  
+       Derived No Effect Level (DNEL)  
+   Application Area     Health Effects             Exposure    Value  
+        Worker   Acute Local Effects  Inhalation 1900 mg/m³  
+  Worker  Long-term Systemic Effects Inhalation 950 mg/m³  
+  Worker  Long-term Systemic Effects Skin Contact 343 mg/kg body weight  
+  Consumer Acute Local Effects  Inhalation 950 mg/m³  
+  Consumer Long-term Systemic Effects Ingestion 87 mg/kg body weight  
+  Consumer Long-term Systemic Effects Inhalation 114 mg/m³  
+  Consumer Long-term Systemic Effects Skin Contact 206 mg/kg body weight  
+
+ Predicted No Effect Concentration (PNEC)  
+ Compartment  Value  
+ Aquatic Intermittent Release 2.75 mg/l  
+ Fresh Water   0.96 mg/l  
+ Fresh Water Sediment  3.6 mg/kg  
+ Marine Water   0.79 mg/l  
+       Oral    720 mg/kg  
+ Sewage Treatment Plant  580 mg/l  
+ Soil    0.63 mg/kg  
+
+8.2 Exposure Control Measures  
+     Engineering Controls  
+         Product should be used in areas free from light and ignition sources. Work must be conducted in fume hoods with exhaust fans operating.  
+
+     Personal Protective Equipment (PPE)  
+       Eye/Face Protection  
+     Wear chemical splash goggles.  
+
+       Skin Protection  
+         Appropriate chemical-resistant clothing and rubber or plastic footwear should be worn.  
+
+         Hand Protection  
+- For direct chemical contact, use butyl rubber gloves.  
+- For exposure to chemical mists, use nitrile rubber gloves.  
+         Glove selection shall comply with EU Directive 89/686 EEC and EN 374 standards.  
+
+       Respiratory Protection  
+      Wear a chemical vapor filtering mask. In confined spaces with high vapor or mist concentrations, use filter type A (EN 141 or EN 14387) for organic vapors.  
+
+        Environmental Risk Control  
+        Prevent spillage into waterways.  
+
+ 
+Section 9: Physical and Chemical Properties  
+
+9.1 Physical and Chemical Property Data  
+
+General Appearance : State   Liquid  
+: Color   Clear – colorless  
+Odor   Alcohol-like odor  
+Odor Threshold Value   Not specified  
+pH Value   7.0 at 20°C  
+Melting Point   -114.5 °C  
+Boiling Point   78.3 °C at 1013 hPa  
+Flash Point   12 °C (closed cup)  
+Evaporation Rate   Not specified  
+Flammability (solid, gas)   Not specified  
+Explosive Limits: Minimum   3.5 % (V)  
+                              Maximum    15 % (V)  
+ Vapor Pressure   59 hPa at 20°C  
+ Vapor Density   1.6  
+ Density   0.790 g/ml at 20°C  
+ Water Solubility   Miscible at 20°C  
+ Octanol-Water Partition Coefficient (log Pow)   -0.32  
+ Autoignition Temperature   425 °C  
+ Decomposition Temperature   Not specified  
+ Viscosity   1.2 mPa·s at 20°C  
+ Explosiveness   Non-explosive  
+ Oxidizing Properties   Not an oxidizing agent  
+
+Ethanol  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 8 of 12 
+ 
+ SDS-ST-030 / RV.00 / Effective Date 01-04-21   
+Section 10: Stability and Reactivity  
+
+10.1 Reactivity  
+        Reactive to heat  
+
+10.2 Chemical Stability  
+           Stable under normal conditions when stored properly.  
+
+10.3 Hazardous Reactions  
+  May explode upon contact with chlorine, strong oxidizers, nitric acid, calcium hypochlorite, halogen oxides, disulfur difluoride, acetic anhydride + salt + acid, isocyanates, potassium metal, potassium dioxide, potassium permanganate/sulfuric acid, sodium metal, sodium hypochlorite, sodium peroxide, perchlorates, peracids, percloryl chloride, mercury nitrate, liquid oxygen, sulfuric acid + hydrogen peroxide, silver/nitric acid, silver nitrate, silver nitrate/ammonia, silver oxide/ammonia, nitrogen dioxide, concentrated hydrogen peroxide.  
+
+  May pose hazards when reacting with alkali metals and alkaline earth metals, fluorine, reducing agents, acetylene bromide, acetylene chloride, barium perchlorate, bromine trifluoride, chromium trioxide, chromyl chloride, oxirane, iodine heptafluoride, potassium tert-butoxide, lithium hydride, phosphorus trioxide, platinum black, nitric acid/potassium permanganate, acid anhydrides, acids, uranium hexafluoride, zirconium(IV) chloride, zirconium(IV) iodide.  
+
+10.4 Conditions to Avoid  
+           Moisture, heat, flames, and sparks  
+
+10.5 Incompatible Materials  
+  Alkali metals and alkaline earth metals, alkali oxides, strong oxidizers, halogen-halogen compounds, chromyl chloride, ethylene oxide, fluorine, perchlorates, potassium permanganate, sulfuric acid, perchloric acid, permanganic acid, phosphorus oxides, nitric acid, nitrogen dioxide, uranium hexafluoride, hydrogen peroxide, chromium(VI) trioxide.  
+  Unsuitable materials include various plastics and rubbers.  
+
+10.6 Hazardous Chemicals Generated by Decomposition  
+           Upon combustion, produces carbon monoxide (CO) and carbon dioxide (CO₂) gases.  
+
+Ethanol  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 9 of 12 
+ 
+ SDS-ST-030 / RV.00 / Effective Date 01-04-21   
+Section 11: Toxicological Information  
+
+11.1 Toxicological Effects Data  
+  Acute Toxicity  
+          LC₅₀ (inhalation, rat): > 95.6 mg/l / 4h  
+            LD₅₀ (oral, rat): 6200 mg/kg  
+
+ Acute Oral Toxicity  
+ Symptoms: Nausea, vomiting  
+
+ Acute Inhalation Toxicity  
+         Mucosal irritation  
+
+ Skin Corrosion/Irritation  
+  Mild irritation  
+
+ Eye Damage/Eye Irritation  
+            Mild irritation  
+
+ Sensitization Potential (Respiratory or Skin)  
+  Magnusson and Kligman tests yielded negative results  
+
+ Mutagenicity (Genotoxicity)  
+  Negative result in Ames test using *Salmonella typhimurium*  
+
+ Carcinogenicity  
+  No data available  
+
+ Reproductive Toxicity  
+  No data available  
+
+ Developmental Toxicity (Fetal Development)  
+  No data available  
+
+ Target Organ Toxicity (Single Exposure)  
+  No data available  
+
+ Target Organ Toxicity (Repeated Exposure)  
+   No data available  
+
+Ethanol  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 10 of 12 
+ 
+ SDS-ST-030 / RV.00 / Effective Date 01-04-21   
+  Hazard from Accidental Exposure  
+           No data available  
+
+ Additional Information  
+   High systemic absorption may cause dizziness, intoxication, drowsiness, and respiratory failure.  
+            Exercise caution when handling, similar to other chemicals.  
+
+ 
+Section 12: Ecological Information  
+
+12.1 Toxicity  
+            Fish Toxicity   LC₅₀ (*L. idus*): 8140 mg/l / 48h  
+            Daphnia Magna Toxicity                         EC₅₀: 9268–14221 mg/l / 48h  
+            And other aquatic invertebrates  
+           Algal Toxicity                        IC₅₀ (*Scenedesmus quadricauda*): 5000 mg/l / 7d  
+         Bacterial Toxicity                                  EC₅₀ (*Pseudomonas putida*): 6500 mg/l / 16d  
+
+12.2 Persistence and Biodegradability  
+           Biodegradability Capacity   94% readily biodegradable  
+
+12.3 Bioaccumulation Potential  
+        Octanol-Water Partition Coefficient (log Pow): -0.32 (experimental)  
+              Does not bioaccumulate (log P o/w < 1)  
+
+12.4 Mobility in Soil  
+        No data available  
+
+12.5 Other Effects  
+       Biological effects observed at high concentrations; harmful to aquatic organisms. No adverse effect on wastewater treatment systems.  
+        Do not dispose into water bodies, sewage, or soil.  
+
+ 
+Section 13: Disposal Considerations  
+
+13.1 Disposal Methods  
+         Product  
+No EC regulation specifies disposal procedures for chemicals or chemical waste classified as hazardous waste within individual member states. Each EC member state has its own national legislation governing hazardous waste disposal. Consult authorized waste management authorities or licensed waste disposal companies for appropriate disposal methods. Alternatively, incineration in a chemical waste incinerator equipped with an afterburner (for complete carbon destruction) and scrubber system may be used, but special care must be taken regarding fire risk due to high flammability. Authorization from relevant authorities is required.  
+
+         Contaminated Packaging  
+             Dispose according to governmental regulations. Contaminated packaging must be handled similarly to the chemical itself. Clean, uncontaminated packaging may be disposed of as household waste or recycled/reused.  
+
+ 
+Section 14: Transport Information  
+
+        Road Transport (ADR/RID)  
+       UN Number                                         1170  
+       Proper Shipping Name             ETHANOL  
+       Hazard Class (transport)  3  
+       Packing Group    II  
+       Environmental Hazard             No  
+       Special Precautions for Users    Yes  
+
+      Sea Transport (IMDG)  
+       UN Number                                         1170  
+       Proper Shipping Name             ETHANOL  
+       Hazard Class (transport)  3  
+       Packing Group    II  
+       Marine Pollution Hazard    No  
+       Special Precautions for Users   Yes  
+       EmS     F-E S-D  
+
+       Air Transport (IATA)  
+       UN Number                                         1170  
+       Proper Shipping Name             ETHANOL  
+       Hazard Class (transport)  3  
+       Packing Group    II  
+       Environmental Hazard             No  
+       Special Precautions for Users   No  
+
+      Domestic Waterway Transport (AND/ADNR)  
+       (Not applicable)
+
+เอทานอล  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                หน้า 12 ของ 12 
+ 
+ SDS-ST-030 / RV.00 / วันที่มีผลใช้บังคับ 01-04-21   
+ส่วนที่ 15: ข้อมูลเกี่ยวกับกฎข้อบังคับ (Regulatory information) 
+ 
+ข้อมูลความปลอดภัยฉบับนี้จัดทำขึ้นตามข้อกำหนดในการจำแนกประเภทและการติดฉลากสารเคมีตามระบบเดียวกันทั่วโลก (GHS)  
+
+15.1 ข้อบังคับ/กฎหมายเกี่ยวกับความปลอดภัย/สุขภาพและสิ่งแวดล้อมที่เฉพาะเจาะจงสำหรับสารหรือของผสม  
+        ไม่มีข้อมูล  
+
+15.2 การประเมินความปลอดภัยของสารเคมี  
+        สำหรับสินค้านี้ไม่ได้มีการดำเนินการประเมินความปลอดภัยสารเคมี  
+
+ส่วนที่ 16: ข้อมูลอื่น (Other information)  
+
+ข้อความแบบเต็มของข้อความแสดงความอันตรายที่แสดงไว้ในส่วนที่ 2 และ 3  
+      H225   ของเหลวและไอระเหยไวไฟสูง  
+     H302   เป็นอันตรายเมื่อกลืนกิน  
+     H319   ระคายเคืองต่อดวงตาอย่างรุนแรง  
+     H332   เป็นอันตรายเมื่อหายใจเข้าไป  
+     H335   อาจระคายเคืองต่อทางการหายใจ  
+
+ข้อควรระวัง  
+สังเกตฉลากและข้อมูลความปลอดภัยของสารเคมีก่อนใช้งาน หลีกเลี่ยงการกระทำที่ทำให้เกิดประกายไฟ  
+
+เอกสารอ้างอิง  
+Globally Harmonized System of Classification and Labelling of Chemicals (GHS)  
+การติดฉลากตามคำสั่งของสหภาพยุโรป (EC Directives) 67/548 EEC และข้อบังคับ (EC) No 1272/2008  
+ข้อมูลการขนส่งตามคำแนะนำเกี่ยวกับการขนส่งสินค้าอันตราย ข้อกำหนดแบบจำลอง ฉบับที่ 12 แก้ไขเพิ่มเติม องค์การสหประชาชาติ  
+สถาบันด้านความปลอดภัยและสุขภาพในการทำงานของสมาคมประกันอุบัติเหตุแรงงานแห่งเยอรมนี ที่เซนต์ออเกสติน/เยอรมนี  
+แหล่งข้อมูล: IFA ฐานข้อมูลสารอันตราย (GESTIS)  
+
+ข้อมูลเพิ่มเติม  
+ติดต่อ บริษัท อาร์ซีไอ แล็บสแกน จำกัด  
+
+วันที่ปรับปรุง  
+01/04/2021  
+
+รายละเอียดที่ใช้ในการจัดทำข้อมูลความปลอดภัยฉบับนี้จัดทำจากข้อมูลปัจจุบันที่มีอยู่ เอกสารฉบับนี้จัดทำขึ้นเพื่อใช้เป็นข้อแนะนำในการจัดการด้านความปลอดภัยในการทำงาน การใช้งาน การจัดเก็บ การขนส่ง การกำจัด และเอกสารฉบับนี้ไม่ได้รวมถึงการรับรองคุณภาพของสินค้า ข้อมูลในเอกสารนี้เป็นคุณสมบัติเฉพาะของสารนี้เท่านั้น ไม่รวมถึงการนำไปผสมกับสารอื่นหรือกระบวนการอื่นใดนอกจากที่กล่าวไว้ในเอกสารนี้

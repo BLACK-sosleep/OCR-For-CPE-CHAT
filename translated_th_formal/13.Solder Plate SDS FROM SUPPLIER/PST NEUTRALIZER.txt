@@ -1,0 +1,42 @@
+Chemical/Product Consultation Response – Preliminary
+
+Department of Industrial Works  
+Computerized Chemical/Product Consultation Response System  
+Connected to the Department of Industrial Works Computer Network  
+December 15, 2020
+
+Reference No.: 48428/2565  
+Name: Infineon Technologies (Thailand) Co., Ltd.  
+Membership Number: N0047985  
+Chemical/Product Name: PST NEUTRALIZER  
+Manufacturer Name: TECHNIC INC.
+
+Country of Origin: United States  
+Tax Identification Number: 0105527025317
+
+Purpose of Use: Industrial applications  
+Condition: Electronic  
+
+Composition Details: 1 item, solid state
+
+<table><tr><td></td><td>Chemical Name</td><td>CAS NUMBER</td><td>% Composition</td><td>Controlled Substance?</td><td>% Controlled</td><td>Responsible Authority</td></tr><tr><td></td><td>tri-Potassium phosphate</td><td>7778-53-2</td><td>100</td><td>No</td><td>-</td><td>-</td></tr></table>
+
+Inspection Result: Not classified as hazardous substance under Schedule 5.1 (only the above component listed).
+
+Recommendations:  
+1. In case the product contains isocyanates or resins as components, or if there is suspicion that it may be a controlled substance under Schedules 5.4 or 5.5, please consult the Department of Industrial Works.  
+2. Please verify the properties according to Schedule 5.6.  
+3. Importation or exportation of hazardous substances listed under Schedule 5.6 is exempt from submitting factual information using Form WO/OX.6.  
+4. Hazardous substances under Schedule 5.6 must be reported using Form WO/OX.20 within 60 days, provided annual production or import volume exceeds 1,000 kilograms.
+
+I hereby certify that the information provided is accurate, complete, truthful, and does not mislead others or omit essential details requiring disclosure. Furthermore, I confirm that the chemical composition data of the chemical/product has been successfully submitted via computer signal to the Department of Industrial Works’ computer network system. I affix my signature hereunder as evidence of my responsibility for this certification.
+
+(Som Sakda Chantee)  
+Signature  
+Applicant for Consultation Response  
+(Nalinan Sidthi)  
+Typed Name  
+Date: 15 / Dec. / 65
+
+haz3.div.go.th/hazvk/servlet/VerifyServlet?action=VERCOMPS  
+<page_number>1/1</page_number>

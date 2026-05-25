@@ -165,8 +165,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Translate English .txt files to formal Thai with Typhoon LLM.")
     parser.add_argument(
         "--root",
-        default="translated_en",
-        help="Root folder to scan for English .txt files (default: translated_en).",
+        default="ocr_txt",
+        help="Root folder to scan for English .txt files (default: ocr_txt).",
     )
     parser.add_argument(
         "--out-dir",

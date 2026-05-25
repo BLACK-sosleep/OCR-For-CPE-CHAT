@@ -1,0 +1,40 @@
+Chemical/Product Consultation Response – Preliminary
+
+Department of Industrial Works  
+Computerized Signal Consultation Response for Chemicals/Products Connected to the Department of Industrial Works Computer Network System  
+December 26, 2022  
+
+Reference No.: 49903/2565  
+Name: Infineon Technologies (Thailand) Co., Ltd.  
+Membership Number: N0047985  
+Chemical/Product Name: TECHNISTAN EP ADDITIVE  
+Manufacturer Name: TECHNIC INC.
+
+Origin: United States of America  
+Purpose of Use: Industrial applications  
+Conditions: Electronics  
+
+Compositional Details: 3 components, liquid state  
+
+<table><tr><td>Name (Chemical)</td><td>CAS NUMBER</td><td>% Composition</td><td>Controlled Substance?</td><td>% Controlled</td><td>Responsible Authority</td></tr><tr><td>Methanesulfonic acid</td><td>75-75-2</td><td>2</td><td>No</td><td>-</td><td>-</td></tr><tr><td>Sodium 2-hydroxyethane sulfonate</td><td>1562-00-1</td><td>37</td><td>No</td><td>-</td><td>-</td></tr><tr><td>Water</td><td>7732-18-5</td><td>61</td><td>No</td><td>-</td><td>-</td></tr></table>
+
+Inspection Result: Not classified as hazardous substance under Schedule 5.1 (only the above-listed components).
+
+Recommendations:  
+1. In case the product contains isocyanates or resins as components, or if there is suspicion that it may fall under controlled substances listed in Schedules 5.4 or 5.5, please consult the Department of Industrial Works.  
+2. Please verify properties according to Schedule 5.6.  
+3. Importation or exportation of hazardous substances under Schedule 5.6 is exempt from submitting factual information using Form WO/OX.6.  
+4. Hazardous substances under Schedule 5.6 must be reported using Form WO/OX.20 within 60 days, provided annual production or import volume exceeds 1,000 kilograms.
+
+I hereby certify that the information provided is accurate, complete, truthful, and does not mislead others or omit essential details required to be disclosed. Furthermore, I confirm that the compositional data of the chemical/product has been successfully transmitted via computer signal to the Department of Industrial Works’ computer network system. I affix my handwritten signature hereunder as evidence of my responsibility for this certification.
+
+(Handwritten signature)
+
+Signed by:  
+(Nr. Somasakda Jampaa)  
+Applicant for Consultation Certificate  
+Typed name  
+Date: December 26, 2022
+
+haz3.diw.go.th/hazvk/servlets/VerifyServlet?action=VERCOMPS  
+<page_number>1/1</page_number>

@@ -1,0 +1,323 @@
+เอกสารข้อมูลความปลอดภัย  
+ตามระบบสากลที่จัดทำขึ้นเพื่อการจำแนกและติดฉลากสารเคมี (Globally Harmonized System of Classification and Labelling of Chemicals: GHS)  
+วันที่ปรับปรุง 1 กันยายน 2564  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                    หน้า 1 ของ 10 
+
+          SDS-PT-038 / RV.00 / วันที่มีผลบังคับใช้ 01-09-21   
+
+ส่วนที่ 1: ข้อมูลเกี่ยวกับสารเคมีและชื่อผู้ผลิตและผู้แทนจำหน่าย (Identification of the substance/mixture and of the company/undertaking)
+
+1.1 การบ่งชี้ผลิตภัณฑ์  
+ชื่อผลิตภัณฑ์: เมทิล ออเรนจ์ (METHYL ORANGE)  
+หมายเลข CAS: 547-58-0  
+รหัสผลิตภัณฑ์: AR1253  
+
+1.2 คำแนะนำการใช้สารหรือของผสม และข้อจำกัดการใช้งาน  
+การระบุการใช้งาน: สารเคมีสำหรับงานวิเคราะห์และงานการผลิต  
+
+1.3 รายละเอียดของผู้จัดจำหน่าย  
+บริษัท: อาร์ซีไอ แล็บสแกน จำกัด  
+24 ถนนพระราม 1 แขวงรองเมือง เขตปทุมวัน กรุงเทพฯ 10330 ประเทศไทย  
+โทรศัพท์: (662) 613-7911-4  
+โทรสาร: (662) 613-7915  
+
+1.4 โทรศัพท์กรณีฉุกเฉิน  
+เบอร์โทรศัพท์ฉุกเฉิน: (662) 613-7911-4  
+
+ส่วนที่ 2: ข้อมูลบ่งชี้ความเป็นอันตราย (Hazards identification)
+
+2.1 การจัดประเภทสารเดี่ยวหรือสารผสม  
+การจัดประเภทตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+ความเป็นพิษเฉียบพลันทางปาก (ประเภทย่อย 3), H301  
+สำหรับข้อความแบบเต็มของข้อความแสดงความอันตรายที่แสดงไว้ในส่วนนี้ โปรดดูส่วนที่ 16  
+
+2.2 องค์ประกอบของฉลาก  
+การติดฉลากตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+รูปสัญลักษณ์แสดงความเป็นอันตราย  
+
+                                                          
+
+ค่าสัญญาณ: อันตราย  
+
+ข้อความแสดงความอันตราย  
+H301: เป็นพิษเมื่อกลืนกิน  
+
+เมทิล ออเรนจ์  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                 หน้า 2 ของ 10  
+
+SDS-PT-038 / RV.00 / วันที่มีผลบังคับใช้ 01-09-21  
+ข้อความแสดงข้อควรระวัง  
+P264: ล้างมือให้สะอาดหลังจากใช้งาน  
+P270: ห้ามกิน ดื่ม หรือสูบบุหรี่เมื่อใช้ผลิตภัณฑ์นี้  
+P301 + P316: ถ้ากลืนกินเข้าไป: ให้ขอความช่วยเหลือทางการแพทย์ฉุกเฉินทันที  
+P330: บ้วนปาก  
+P405: จัดเก็บปิดล็อกไว้  
+
+2.3 อันตรายอื่น ๆ: ไม่มีข้อมูล  
+
+ส่วนที่ 3: องค์ประกอบ / ข้อมูลเกี่ยวกับส่วนผสม (Composition/information on ingredients)
+
+3.1 สารเคมี  
+ชื่ออื่น: 4-Dimethylaminoazobenzene-4’–sulfonic acid sodium salt, Gold orange, Helianthine,  
+4-(4-(Dimethylamino)phenylazo)benzenesulfonic acid sodium salt, Orange III, Acid Orange 52  
+หมายเลข CAS: 547-58-0  
+หมายเลข EC: 208-925-3  
+หมายเลข EC-Index: -  
+สูตรโมเลกุล: C₁₄H₁₄N₃NaO₃S  
+น้ำหนักโมเลกุล: 327.34 กรัม/โมล  
+ปริมาณร้อยละ: -  
+
+ส่วนผสมที่เป็นอันตรายตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+
+องค์ประกอบ: ความเข้มข้น  
+เมทิล ออเรนจ์  
+หมายเลข CAS: 547-58-0  
+หมายเลข EC: 208-925-3  
+หมายเลข EC-Index: -  
+- ความเป็นพิษเฉียบพลันทางปาก (ประเภทย่อย 3), H301  
+
+สำหรับข้อความแบบเต็มของข้อความแสดงความอันตรายที่แสดงไว้ในส่วนนี้ โปรดดูส่วนที่ 16  
+
+ส่วนที่ 4: มาตรการการปฐมพยาบาล (First aid measures)
+
+4.1 คำอธิบายของมาตรการการปฐมพยาบาล  
+
+คำแนะนำทั่วไป: แสดงเอกสารข้อมูลความปลอดภัยนี้ให้แพทย์ทราบ  
+เมื่อเข้าสู่ระบบทางเดินหายใจ: ย้ายผู้ป่วยไปยังพื้นที่ที่มีอากาศบริสุทธิ์  
+เมื่อสัมผัสผิวหนัง: ถอดเสื้อผ้าที่ปนเปื้อนสารเคมีออก ล้างผิวหนังด้วยสบู่และน้ำ  
+เมื่อเข้าตา: ล้างตาทันทีด้วยน้ำสะอาดอย่างน้อย 15 นาที แล้วรีบไปพบแพทย์  
+เมื่อเข้าสู่ระบบทางเดินอาหาร: บ้วนปากทันทีด้วยน้ำสะอาดในปริมาณมาก ให้ผู้ป่วยดื่มน้ำปริมาณมาก (อย่างน้อย 2 แก้ว) แล้วรีบไปพบแพทย์  
+
+เมทิล ออเรนจ์  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                 หน้า 3 ของ 10  
+
+SDS-PT-038 / RV.00 / วันที่มีผลบังคับใช้ 01-09-21  
+4.2 อาการและผลกระทบที่สำคัญทั้งที่เกิดแบบเฉียบพลันและที่เกิดภายหลัง  
+อาการและผลกระทบที่สำคัญอธิบายไว้ในหัวข้อ 2.2 และหัวข้อ 11  
+
+4.3 ข้อควรพิจารณาทางการแพทย์ที่ต้องทำทันที และการดูแลรักษาเฉพาะที่ที่ควรดำเนินการ  
+พยายามทำให้ผู้ป่วยอาเจียน (กรณีที่ผู้ป่วยรู้สึกตัว) ให้รับประทานถ่านกัมมันต์ 20–40 กรัม ผสมในน้ำ 200–400 มิลลิลิตร  
+
+ส่วนที่ 5: มาตรการในการดับเพลิง (Firefighting measures)
+
+5.1 สารดับเพลิง  
+สารดับเพลิงที่เหมาะสม: คาร์บอนไดออกไซด์, ผงเคมีแห้ง, โฟมดับเพลิง หรือ ละอองน้ำ  
+
+5.2 ความเป็นอันตรายเฉพาะที่เกิดจากสารเคมี  
+ติดไฟได้ ไฟที่เกิดขึ้นอาจทำให้เกิดก๊าซหรือไอระเหยที่เป็นอันตราย ในกรณีที่เกิดเพลิงไหม้อาจทำให้เกิดคาร์บอนออกไซด์, ไนโตรเจนออกไซด์, ก๊าซไนตรัส, ซัลเฟอร์ออกไซด์, โซเดียมออกไซด์  
+
+5.3 คำแนะนำสำหรับนักดับเพลิง  
+ห้ามอยู่ในเขตพื้นที่อันตรายโดยปราศจากหน้ากากช่วยหายใจ หลีกเลี่ยงการสัมผัสผิวหนัง สวมชุดป้องกันสารเคมีที่เหมาะสม  
+
+5.4 ข้อมูลเพิ่มเติม  
+ใช้น้ำฉีดเพื่อกำจัดไอระเหยที่เกิดขึ้น ป้องกันไม่ให้น้ำที่ใช้ดับเพลิงแล้วไหลลงสู่แหล่งน้ำบนดินหรือใต้ดิน  
+
+ส่วนที่ 6: มาตรการจัดการเมื่อมีการหกรั่วไหล (Accidental release measures)
+
+6.1 ข้อควรระวังส่วนบุคคล อุปกรณ์ป้องกัน และวิธีการปฏิบัติงานกรณีเหตุฉุกเฉิน  
+ป้องกันการเกิดฝุ่น: ห้ามหายใจเอาฝุ่นละอองเข้าไป หลีกเลี่ยงการสัมผัสสารเคมีโดยตรง ควรมีระบบระบายอากาศที่ดี ย้ายคนไปอยู่ในพื้นที่ปลอดภัย สำหรับอุปกรณ์ป้องกันภัยส่วนบุคคล โปรดดูในส่วนที่ 8  
+
+6.2 ข้อควรระวังด้านสิ่งแวดล้อม  
+ป้องกันไม่ให้สารเคมีที่หกรั่วไหลไหลลงสู่ท่อระบายน้ำ แม่น้ำ และแหล่งน้ำอื่น ๆ  
+
+6.3 วิธีและวัสดุสำหรับการกักเก็บและทำความสะอาด  
+เก็บกวาดอย่างระมัดระวัง หลีกเลี่ยงการเกิดฝุ่นละออง เก็บในภาชนะที่เหมาะสมเพื่อนำไปกำจัด ทำความสะอาดพื้นที่  
+
+6.4 อ้างอิงไปยังส่วนอื่น  
+สำหรับการกำจัดของเสีย โปรดดูในส่วนที่ 13  
+
+เมทิล ออเรนจ์  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                 หน้า 4 ของ 10  
+
+SDS-PT-038 / RV.00 / วันที่มีผลบังคับใช้ 01-09-21  
+ส่วนที่ 7: การใช้และการเก็บรักษา (Handling and storage)
+
+7.1 ข้อควรระวังในการใช้งาน  
+ในพื้นที่ทำงาน ควรมีการระบายอากาศที่ดี อย่าเปิดภาชนะทิ้งไว้ หลีกเลี่ยงการหกรั่วไหล หลีกเลี่ยงการเกิดฝุ่นละออง  
+
+7.2 สภาวะในการจัดเก็บที่ปลอดภัย รวมถึงวัสดุที่เข้ากันไม่ได้  
+เก็บสารเคมีในภาชนะที่ปิดสนิท ในที่แห้ง เย็น และมีอากาศถ่ายเทสะดวก เก็บให้พ้นจากการถูกแสงแดดโดยตรง ความร้อน ความชื้น และวัสดุที่เข้ากันไม่ได้  
+
+7.3 การใช้งานที่เฉพาะเจาะจง  
+นอกจากการใช้งานที่กล่าวถึงในส่วนที่ 1.2 แล้ว ไม่มีการใช้งานที่เฉพาะเจาะจงเพิ่มเติม  
+
+ส่วนที่ 8: การควบคุมการรับสัมผัส และการป้องกันภัยอันตรายส่วนบุคคล (Exposure controls/personal protection)
+
+8.1 ขีดจำกัดในการสัมผัสสารเคมี  
+ไม่มีข้อมูล  
+
+8.2 การควบคุมการสัมผัส  
+มาตรการควบคุมทางวิศวกรรม  
+ควรปฏิบัติงานในตู้ควันและเปิดพัดลมดูดอากาศ  
+
+มาตรการป้องกันส่วนบุคคล (อุปกรณ์ป้องกันภัยส่วนบุคคล, PPE)  
+การป้องกันตา/ใบหน้า  
+สวมแว่นตาแบบก๊อกเกิล ป้องกันสารเคมี  
+
+การป้องกันผิวหนัง  
+ควรสวมชุดป้องกันสารเคมีที่เหมาะสม รองเท้าบูทที่ทำจากยางหรือพลาสติก  
+
+การป้องกันมือ  
+- กรณีที่ต้องสัมผัสสารเคมีโดยตรง ควรสวมถุงมือที่ทำจากยาง ไนไตรล์  
+- กรณีที่ต้องสัมผัสละอองของสารเคมี ควรสวมถุงมือที่ทำจากยาง ไนไตรล์  
+การเลือกใช้ถุงมือเป็นไปตามข้อกำหนดของ EU Directive 89/686 EEC และมาตรฐาน EN 374  
+
+การป้องกันระบบทางเดินหายใจ  
+สวมหน้ากากป้องกันสารเคมี ในกรณีที่ต้องทำงานในพื้นที่อับอากาศ มีฝุ่นละอองสารเคมี ให้ใช้ตัวกรองชนิด P2 (EN 143) หรือสวมอุปกรณ์ป้องกันการหายใจที่ได้รับการทดสอบและรับรองโดยองค์กรที่ได้รับการรับรอง เช่น NIOSH (USA) หรือ CEN (EU)  
+
+การควบคุมความเสี่ยงด้านสิ่งแวดล้อม  
+ป้องกันการไหลลงท่อระบายน้ำ  
+
+เมทิล ออเรนจ์  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                 หน้า 5 ของ 10  
+
+SDS-PT-038 / RV.00 / วันที่มีผลบังคับใช้ 01-09-21  
+ส่วนที่ 9: สมบัติทางกายภาพและทางเคมี (Physical and chemical properties)
+
+9.1 ข้อมูลเกี่ยวกับคุณสมบัติทางกายภาพและทางเคมี  
+
+ลักษณะทั่วไป:  
+- สถานะ: ของแข็ง  
+- สี: สีส้ม  
+- กลิ่น: มีกลิ่นเฉพาะตัวอ่อน ๆ  
+- ค่าขีดจำกัดของกลิ่นที่ได้รับ: ไม่ระบุ  
+- ค่าความเป็นกรด-ด่าง: ~6.5 ที่ 5 g/l น้ำ ที่ 20°C  
+- จุดหลอมเหลว: >300 °C  
+- จุดเดือด: ไม่ระบุ  
+- จุดวาบไฟ: ไม่ระบุ  
+- อัตราการระเหย: ไม่ระบุ  
+- ความสามารถในการลุกติดไฟ (ของแข็ง, ก๊าซ): ไม่ระบุ  
+- ขีดจำกัดการระเบิด: ต่ำสุด – ไม่ระบุ, สูงสุด – ไม่ระบุ  
+- ความดันไอ: ไม่ระบุ  
+- ความหนาแน่นไอสัมพัทธ์: ไม่ระบุ  
+- ความหนาแน่น: ไม่ระบุ  
+- ความหนาแน่นรวม (bulk density): ~200–400 กก./ม³  
+- ความสามารถในการละลายน้ำ: ~5 กรัม/ลิตร ที่ 20 °C  
+- สัมประสิทธิ์การแบ่งชั้น (n-octanol/water): log Pow: -0.66  
+- อุณหภูมิที่สามารถติดไฟได้เอง: ไม่ระบุ  
+- อุณหภูมิที่สลายตัว: ไม่ระบุ  
+- ความหนืด: ไม่ระบุ  
+- คุณสมบัติทางการระเบิด: ไม่ระเบิด  
+-
+
+Methyl Orange  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                 Page 7 of 10  
+
+SDS-PT-038 / RV.00 / Effective Date 01-09-21  
+
+Reproductive Toxicity  
+No data available  
+
+Developmental Toxicity (teratogenic effects)  
+No data available  
+
+Specific Target Organ Toxicity After Single Exposure  
+No data available  
+
+Specific Target Organ Toxicity After Repeated Exposure  
+No data available  
+
+Hazard Potential Upon Accidental Ingestion  
+No data available  
+
+Additional Information  
+Handle product with caution, as with any other chemical substance.
+
+Section 12: Ecological Information  
+
+12.1 Toxicity  
+No data available  
+
+12.2 Persistence and Biodegradability  
+Biodegradability assessment: Biological degradation testing methods are not applicable to inorganic substances.  
+
+12.3 Bioaccumulation Potential  
+Octanol-water partition coefficient (log Pow): -0.66  
+Not expected to bioaccumulate (log P o/w < 1)  
+
+12.4 Mobility in Soil  
+No data available  
+
+12.5 Other Ecological Effects  
+Do not dispose into waterways, wastewater systems, or soil.
+
+Methyl Orange  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                 Page 8 of 10  
+
+SDS-PT-038 / RV.00 / Effective Date 01-09-21  
+
+Section 13: Disposal Considerations  
+
+13.1 Disposal Methods  
+Product  
+There is no specific EC regulation governing the disposal of chemicals or chemical waste classified as hazardous waste under national legislation. Each EC member state has its own national regulations for hazardous waste disposal. Contact authorized waste management authorities or licensed waste disposal companies to consult and determine appropriate disposal methods. Alternatively, incineration may be carried out in a chemical incinerator equipped with a carbon destruction afterburner and scrubber system; however, special care must be taken regarding fire hazards due to the high flammability of this substance. Appropriate authorization from relevant authorities must be obtained prior to incineration.  
+
+Contaminated Packaging  
+Dispose of contaminated packaging in accordance with local regulations. Packaging contaminated with chemicals shall be handled similarly to the chemical itself. Non-contaminated packaging may be disposed of as household waste or recycled/reused as appropriate.  
+
+Section 14: Transport Information  
+
+Road Transport (ADR/RID)  
+UN Number: 3143  
+Proper Shipping Name: DYE, SOLID, TOXIC, N.O.S. (METHYL ORANGE)  
+Hazard Class: 6.1  
+Packing Group: III  
+Environmental Hazard: No  
+Special Handling Precautions for Users: Yes  
+
+Marine Transport (IMDG)  
+UN Number: 3143  
+Proper Shipping Name: DYE, SOLID, TOXIC, N.O.S. (METHYL ORANGE)  
+Hazard Class: 6.1  
+Packing Group: III  
+Marine Pollution: No  
+Special Handling Precautions for Users: Yes  
+EmS: F-A S-A  
+
+Air Transport (IATA)  
+UN Number: 3143  
+Proper Shipping Name: DYE, SOLID, TOXIC, N.O.S. (METHYL ORANGE)  
+Hazard Class: 6.1  
+Packing Group: III  
+Environmental Hazard: No  
+Special Handling Precautions for Users: No  
+
+Domestic Waterway Transport (AND/ADNR)  
+Not applicable  
+
+Section 15: Regulatory Information  
+
+This safety data sheet has been prepared in accordance with the Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+
+15.1 Specific Safety, Health, and Environmental Regulations for the Substance or Mixture  
+No data available  
+
+15.2 Chemical Safety Assessment  
+No chemical safety assessment has been conducted for this product.  
+
+Section 16: Other Information  
+
+Full text of hazard statements presented in Sections 2 and 3:  
+H301: Toxic if swallowed  
+
+Precautionary Statements  
+Observe labels and chemical safety information before use.  
+
+References  
+Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+Labelling according to EC Directives 67/548 EEC and Regulation (EC) No 1272/2008.  
+Transport information according to Recommendations on the Transport of Dangerous Goods, Model Regulations. Twelfth revised edition. United Nations.  
+Institute for Occupational Safety and Health of the German Social Accident Insurance in Sankt Augustin/Germany, Source: IFA for Databases on hazardous substances (GESTIS).  
+
+Additional Information  
+Contact RCI Labscan Co., Ltd.
+
+Methyl Orange  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                 Page 9 of 10  
+
+SDS-PT-038 / RV.00 / Effective Date 01-09-21  
+
+Revision Date  
+01/09/2021  
+
+The information provided in this safety data sheet is based on current available data. This document is intended solely as guidance for safe handling, use, storage, transportation, and disposal of the material. It does not constitute product quality certification. The information contained herein reflects only the inherent properties of this substance and does not include implications related to mixing with other substances or processes beyond those described in this document.

@@ -1,0 +1,286 @@
+เอกสารข้อมูลความปลอดภัย  
+ตามระบบสากลที่จัดหมวดหมู่และติดฉลากสารเคมี (Globally Harmonized System of Classification and Labelling of Chemicals: GHS)  
+วันที่ปรับปรุง 1 กันยายน 2564  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                      หน้า 1 ของ 8 
+
+  
+ส่วนที่ 1: ข้อมูลเกี่ยวกับสารเคมีและชื่อผู้ผลิตและผู้แทนจำหน่าย (Identification of the substance/mixture and of the company/undertaking)
+
+1.1 การบ่งชี้ผลิตภัณฑ์  
+ชื่อผลิตภัณฑ์: เมทิล เรด (METHYL RED)  
+หมายเลข CAS: 493-52-7  
+รหัสผลิตภัณฑ์: AR1254  
+
+1.2 ข้อแนะนำการใช้สารหรือของผสม และข้อจำกัดการใช้งาน  
+การระบุการใช้งาน: สารเคมีสำหรับงานวิเคราะห์และงานการผลิต  
+
+1.3 รายละเอียดของผู้จัดจำหน่าย  
+บริษัท: อาร์ซีไอ แล็บสแกน จำกัด  
+ที่อยู่: 24 ถนนพระราม 1 แขวงรองเมือง เขตปทุมวัน กรุงเทพฯ 10330 ประเทศไทย  
+โทรศัพท์: (662) 613-7911-4  
+โทรสาร: (662) 613-7915  
+
+1.4 โทรศัพท์กรณีฉุกเฉิน  
+เบอร์โทรศัพท์ฉุกเฉิน: (662) 613-7911-4  
+
+ส่วนที่ 2: ข้อมูลบ่งชี้ความเป็นอันตราย (Hazards identification)
+
+2.1 การจำแนกสารเดี่ยวหรือสารผสม  
+สารนี้ไม่ถือเป็นอันตรายตามข้อกำหนดของ EC ฉบับที่ 1272/2008 และคำสั่ง 67/548/EEC  
+
+2.2 องค์ประกอบของฉลาก  
+การติดฉลากตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+สารนี้ไม่จำเป็นต้องมีการติดฉลากตามข้อกำหนดของ EC ฉบับที่ 1272/2008  
+
+2.3 อันตรายอื่น ๆ  
+ไม่มีข้อมูล  
+
+ส่วนที่ 3: องค์ประกอบ / ข้อมูลเกี่ยวกับส่วนผสม (Composition/information on ingredients)
+
+3.1 สารเคมี  
+ชื่ออื่น: Acid Red 2, 2-(4-Dimethylaminophenylazo)benzoic acid, 4-Dimethylaminoazobenzene-2′-carboxylic acid  
+หมายเลข CAS: 493-52-7  
+หมายเลข EC: 207-776-1  
+หมายเลข EC-Index: -  
+สูตรโมเลกุล: C₁₅H₁₅N₃O₂  
+น้ำหนักโมเลกุล: 269.31 กรัม/โมล  
+ปริมาณร้อยละ: -  
+
+เมทิล เรด  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                    หน้า 2 ของ 8  
+
+สารผสมที่เป็นอันตรายตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+สารนี้ไม่ใช่สารผสมที่เป็นอันตรายตามข้อกำหนดของ EC ฉบับที่ 1272/2008  
+
+ส่วนที่ 4: มาตรการการปฐมพยาบาล (First aid measures)
+
+4.1 คำอธิบายของมาตรการการปฐมพยาบาล  
+
+ข้อแนะนำทั่วไป: แสดงเอกสารข้อมูลความปลอดภัยนี้ให้แพทย์ทราบเมื่อเกิดเหตุ  
+เมื่อเข้าสู่ระบบทางเดินหายใจ: ย้ายผู้ป่วยไปยังพื้นที่ที่มีอากาศบริสุทธิ์  
+เมื่อสัมผัสผิวหนัง: ถอดเสื้อผ้าที่ปนเปื้อนสารเคมีออกทันที ล้างผิวด้วยสบู่และน้ำ  
+เมื่อเข้าตา: ล้างตาทันทีด้วยน้ำสะอาดอย่างน้อย 15 นาที แล้วรีบพบแพทย์  
+เมื่อเข้าสู่ระบบทางเดินอาหาร: ล้างปากทันทีด้วยน้ำสะอาดจำนวนมาก ให้ผู้ป่วยดื่มน้ำปริมาณมาก (อย่างน้อย 2 แก้ว) แล้วรีบพบแพทย์  
+
+4.2 อาการและผลกระทบที่สำคัญทั้งที่เกิดแบบเฉียบพลันและที่เกิดภายหลัง  
+อาการและผลกระทบที่สำคัญอธิบายไว้ในหัวข้อ 2.2 และหัวข้อ 11  
+
+4.3 ข้อควรพิจารณาทางการแพทย์ที่ต้องทำทันที และการดูแลรักษาเฉพาะที่ที่ควรดำเนินการ  
+ไม่ระบุ  
+
+ส่วนที่ 5: มาตรการในการดับเพลิง (Firefighting measures)
+
+5.1 สารดับเพลิง  
+สารดับเพลิงที่เหมาะสม: คาร์บอนไดออกไซด์, ผงเคมีแห้ง, โฟมดับเพลิง หรือละอองน้ำ  
+
+5.2 ความเป็นอันตรายเฉพาะที่เกิดจากสารเคมี  
+ติดไฟได้; ไฟที่เกิดขึ้นอาจก่อให้เกิดก๊าซหรือไอระเหยที่เป็นอันตราย หากเกิดเพลิงไหม้ อาจก่อให้เกิดคาร์บอนออกไซด์, ไนโตรเจนออกไซด์ และก๊าซไนตรัส  
+
+5.3 คำแนะนำสำหรับนักดับเพลิง  
+ห้ามเข้าไปในพื้นที่อันตรายโดยไม่มีหน้ากากช่วยหายใจ หลีกเลี่ยงการสัมผัสผิวหนัง ควรสวมชุดป้องกันสารเคมีที่เหมาะสม  
+
+5.4 ข้อมูลเพิ่มเติม  
+ใช้น้ำฉีดเพื่อกักเก็บไอระเหยที่เกิดขึ้น ป้องกันไม่ให้น้ำที่ใช้ดับเพลิงไหลลงสู่แหล่งน้ำในดินหรือใต้ดิน  
+
+เมทิล เรด  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                    หน้า 3 ของ 8  
+
+ส่วนที่ 6: มาตรการจัดการเมื่อมีการหกรั่วไหล (Accidental release measures)
+
+6.1 ข้อควรระวังส่วนบุคคล อุปกรณ์ป้องกัน และวิธีการปฏิบัติงานกรณีเหตุฉุกเฉิน  
+ป้องกันการเกิดฝุ่น: ห้ามหายใจเอาฝุ่นละอองเข้าไป หลีกเลี่ยงการสัมผัสสารเคมีโดยตรง ควรใช้ระบบระบายอากาศที่ดี ย้ายบุคคลไปยังพื้นที่ปลอดภัย สำหรับอุปกรณ์ป้องกันส่วนบุคคล โปรดดูในส่วนที่ 8  
+
+6.2 ข้อควรระวังด้านสิ่งแวดล้อม  
+ป้องกันไม่ให้สารเคมีที่หกรั่วไหลไหลลงสู่ท่อระบายน้ำ แม่น้ำ และแหล่งน้ำอื่น ๆ  
+
+6.3 วิธีและวัสดุสำหรับการกักเก็บและทำความสะอาด  
+เก็บกวาดอย่างระมัดระวัง หลีกเลี่ยงการก่อให้เกิดฝุ่นละออง เก็บในภาชนะที่เหมาะสมเพื่อนำไปกำจัด แล้วทำความสะอาดพื้นที่  
+
+6.4 อ้างอิงไปยังส่วนอื่น  
+สำหรับการกำจัดของเสีย โปรดดูในส่วนที่ 13  
+
+ส่วนที่ 7: การใช้และการเก็บรักษา (Handling and storage)
+
+7.1 ข้อควรระวังในการใช้งาน  
+ในพื้นที่ทำงาน ควรมีการระบายอากาศที่ดี อย่าเปิดภาชนะทิ้งไว้ หลีกเลี่ยงการหกรั่วไหล และหลีกเลี่ยงการก่อให้เกิดฝุ่นละออง  
+
+7.2 สภาวะในการจัดเก็บที่ปลอดภัย รวมถึงวัสดุที่เข้ากันไม่ได้  
+เก็บสารเคมีในภาชนะที่ปิดสนิท ในที่แห้ง เย็น และมีอากาศถ่ายเทได้สะดวก เก็บให้พ้นจากแสงแดดโดยตรง ความร้อน แหล่งกำเนิดไฟ น้ำ ความชื้น และวัสดุที่เข้ากันไม่ได้  
+
+7.3 การใช้งานที่เฉพาะเจาะจง  
+นอกจากการใช้งานที่กล่าวถึงในหัวข้อ 1.2 แล้ว ไม่มีการใช้งานเฉพาะเจาะจงเพิ่มเติม  
+
+ส่วนที่ 8: การควบคุมการรับสัมผัส และการป้องกันภัยอันตรายส่วนบุคคล (Exposure controls/personal protection)
+
+8.1 ขีดจำกัดในการสัมผัสสารเคมี  
+ไม่ระบุ  
+
+8.2 การควบคุมการสัมผัส  
+มาตรการควบคุมทางวิศวกรรม  
+ควรปฏิบัติงานในตู้ควัน และเปิดพัดลมดูดอากาศ  
+
+มาตรการป้องกันส่วนบุคคล (อุปกรณ์ป้องกันภัยส่วนบุคคล, PPE)  
+การป้องกันตา/ใบหน้า  
+สวมแว่นตาแบบก๊อกเกิลที่ป้องกันสารเคมี  
+
+การป้องกันผิวหนัง  
+ควรสวมชุดป้องกันสารเคมีที่เหมาะสม รองเท้าบูทที่ทำจากยางหรือพลาสติก  
+
+การป้องกันมือ  
+- กรณีที่ต้องสัมผัสสารเคมีโดยตรง ควรสวมถุงมือที่ทำจากยางไนไตรล์  
+- กรณีที่ต้องสัมผัสละอองของสารเคมี ควรสวมถุงมือที่ทำจากยางไนไตรล์  
+การเลือกใช้ถุงมือเป็นไปตามข้อกำหนดของ EU Directive 89/686 EEC และมาตรฐาน EN 374  
+
+การป้องกันระบบทางเดินหายใจ  
+สวมหน้ากากป้องกันสารเคมี ในกรณีที่ต้องทำงานในพื้นที่อับอากาศ หรือมีฝุ่นละอองสารเคมี ให้ใช้ตัวกรองชนิด P1 (EN 143) หรือสวมอุปกรณ์ป้องกันการหายใจที่ได้รับการทดสอบและรับรองโดยองค์กรที่ได้รับการรับรอง เช่น NIOSH (USA) หรือ CEN (EU)  
+
+การควบคุมความเสี่ยงด้านสิ่งแวดล้อม  
+ป้องกันการไหลลงสู่ท่อระบายน้ำ  
+
+เมทิล เรด  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                    หน้า 4 ของ 8  
+
+ส่วนที่ 9: สมบัติทางกายภาพและทางเคมี (Physical and chemical properties)
+
+9.1 ข้อมูลเกี่ยวกับคุณสมบัติทางกายภาพและทางเคมี  
+
+ลักษณะทั่วไป:  
+สถานะ: ของแข็ง  
+สี: สีแดง – ม่วง  
+กลิ่น: มีกลิ่นอ่อน ๆ  
+ค่าขีดจำกัดของกลิ่นที่ได้รับ: ไม่ระบุ  
+ค่าความเป็นกรด-ด่าง: ไม่ระบุ  
+จุดหลอมเหลว: 181 – 182 °C  
+จุดเดือด: ไม่ระบุ  
+จุดวาบไฟ: ไม่ระบุ  
+อัตราการระเหย: ไม่ระบุ  
+ความสามารถในการลุกติดไฟ (ของแข็ง, ก๊าซ): ไม่ระบุ  
+ขีดจำกัดการระเบิด: ต่ำสุด — ไม่ระบุ, สูงสุด — ไม่ระบุ  
+ความดันไอ: ไม่ระบุ  
+ความหนาแน่นไอสัมพัทธ์: ไม่ระบุ  
+ความหนาแน่น: ไม่ระบุ  
+ความหนาแน่นรวม (bulk density): ~300–500 กก./ม³  
+ความสามารถในการละลายน้ำ: ละลายได้เล็กน้อย ที่ 20 °C  
+สัมประสิทธิ์การแบ่งชั้น (n-octanol/water): log Pow: 3.83  
+
+อุณหภูมิที่สามารถติดไฟได้เอง: ไม่ระบุ  
+อุณหภูมิที่สลายตัว: ไม่ระบุ  
+ความหนืด: ไม่ระบุ  
+คุณสมบัติทางการระเบิด: ไม่ระเบิด  
+คุณสมบัติในการออกซิไดซ์: ไม่เป็นสารออกซิไดซ์  
+
+เมทิล เรด  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                    หน้า 5 ของ 8  
+
+ส่วนที่ 10: ความคงตัวและความไวต่อปฏิกิริยา (Stability and reactivity)
+
+10.1 ความไวต่อปฏิกิริยา  
+ไม่มีข้อมูล  
+
+10.2 ความคงตัวทางเคมี  
+มีความคงตัวภายใต้สภาวะปกติ ภายใต้การจัดเก็บที่ถูกต้อง  
+
+10.3 ปฏิกิริยาที่มีความอันตรายที่สามารถเกิดขึ้นได้  
+อาจเกิดการระเบิดเมื่อสัมผัสกับสารออกซิไดซ์รุนแรง  
+
+10.4 สภาวะที่ควรหลีกเลี่ยง  
+ความร้อนสูง  
+
+10.5 สารที่เข้ากันไม่ได้  
+สารออกซิไดซ์รุนแรง  
+
+10.6 สารเคมีอันตรายที่เกิดจากการสลายตัว  
+เมื่อติดไฟจะก่อให้เกิดคาร์บอนออกไซด์, ไนโตรเจนออกไซด์ และก๊าซไนตรัส  
+
+ส่วนที่ 11: ข้อมูลด้านพิษวิทยา (Toxicological information)
+
+11.1 ข้อมูลเกี่ยวกับผลกระทบทางพิษวิทยา  
+ความเป็นพิษเฉียบพลัน  
+ไม่มีข้อมูล  
+
+ความเป็นพิษทางปากเฉียบพลัน  
+ไม่มีข้อมูล  
+
+ความเป็นพิษเฉียบพลันเมื่อสูดดม  
+ไม่มีข้อมูล  
+
+การกัดกร่อน/การระคายเคืองต่อผิวหนัง  
+ไม่มีข้อมูล  
+
+การเป็นอันตรายต่อดวงตา/การระคายเคืองต่อดวงตา  
+ไม่มีข้อมูล  
+
+การเป็นอันตรายต่อการกระตุ้นอาการแพ้ต่อระบบทางเดินหายใจหรือผิวหนัง  
+ไม่มีข้อมูล  
+
+การกลายพันธุ์ของเซลล์สืบพันธุ์  
+ไม่มีข้อมูล  
+
+การเป็นสารก่อมะเร็ง  
+ไม่มีข้อมูล  
+
+ความเป็นพิษต่อระบบสืบพันธุ์  
+ไม่มีข้อมูล  
+
+การเป็นอันตรายต่อการพัฒนาการทางร่างกายของทารกในครรภ์  
+ไม่มีข้อมูล  
+
+ความเป็นพิษต่ออวัยวะเป้าหมายอย
+
+Methyl Red  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                    Page 7 of 8  
+
+12.3 Bioaccumulation Potential  
+Partition coefficient (n-octanol/water), log Pow: 3.83  
+Indicates potential for bioaccumulation (log P o/w > 3).  
+
+12.4 Mobility in Soil  
+No available data.  
+
+12.5 Other Environmental Effects  
+Do not dispose into water systems, wastewater, or soil.  
+
+Section 13: Disposal Considerations  
+
+13.1 Disposal Methods  
+Product  
+There is no specific EC regulation governing the disposal of chemicals or chemical waste classified as hazardous waste under individual EC member states. Each EC member state has its own national legislation and regulations regarding hazardous waste disposal. Contact the responsible authority or an authorized waste disposal company to consult and determine appropriate disposal methods. Alternatively, incineration may be carried out in a chemical waste incinerator equipped with a carbon destruction afterburner and scrubber system; however, special caution must be exercised due to the high flammability of this substance. Prior authorization from relevant authorities is required.  
+
+Contaminated Packaging  
+Dispose in accordance with governmental regulations. Packaging contaminated with chemicals shall be handled in the same manner as the chemical itself. Non-contaminated packaging may be disposed of as household general waste or recycled/reused.  
+
+Section 14: Transport Information  
+
+No transport regulations apply.  
+
+Section 15: Regulatory Information  
+
+This safety data sheet has been prepared in accordance with the Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+
+15.1 Specific Safety, Health, and Environmental Regulations for the Substance or Mixture  
+No available information.  
+
+15.2 Chemical Safety Assessment  
+A chemical safety assessment has not been conducted for this product.  
+
+Methyl Red  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                    Page 8 of 8  
+
+Section 16: Other Information  
+
+Precautions  
+Observe labels and safety information before use.  
+
+References  
+Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+Labelling according to EC Directives 67/548 EEC and Regulation (EC) No 1272/2008.  
+Transport information according to Recommendations on the Transport of Dangerous Goods, Model Regulations. Twelfth revised edition. United Nations.  
+Institute for Occupational Safety and Health of the German Social Accident Insurance in Sankt Augustin/Germany, Source: IFA for Databases on hazardous substances (GESTIS).  
+
+Additional Information  
+Contact RCI Labscan Co., Ltd.  
+
+Revision Date  
+01/09/2021  
+
+The information provided in this safety data sheet is based on currently available data. This document is intended solely as guidance for safe handling, use, storage, transportation, and disposal practices. It does not constitute product quality certification. The information herein reflects only the inherent properties of this substance and does not include any information regarding compatibility with other substances or processes beyond those described in this document.

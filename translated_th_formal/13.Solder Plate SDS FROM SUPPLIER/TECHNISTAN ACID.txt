@@ -1,0 +1,38 @@
+Chemical/Product Consultation Response – Preliminary
+
+Department of Industrial Works  
+Computerized Signal Consultation Response for Chemicals/Products Connected to the Department of Industrial Works Computer Network System  
+December 26, 2022  
+
+Reference No.: 49908/2565  
+Name: Infineon Technologies (Thailand) Co., Ltd.  
+Membership Number: N0047985  
+Chemical/Product Name: TECHNISTAN ACID  
+Category: United States  
+Manufacturer Name: TECHNIC INC.
+
+Tax ID: 0105527025317  
+Purpose of Use: Industrial use  
+Condition: Electronic  
+
+Composition Details: 2 items, liquid state  
+
+<table><tr><td>Chemical Name</td><td>CAS NUMBER</td><td>% Composition</td><td>Type</td><td>% Control</td><td>Responsible Authority</td></tr><tr><td>Sulfuric acid</td><td>7664-93-9</td><td>40</td><td>3</td><td>&gt;50</td><td>Department of Industrial Works</td></tr><tr><td>Water</td><td>7732-18-5</td><td>60</td><td>Not applicable</td><td>-</td><td>-</td></tr></table>
+
+Inspection Result: Not classified as hazardous substance under Schedule 5.1 (only the above-listed components).  
+Recommendations:  
+1. If isocyanate compounds or resins are present as components, or if there is suspicion that the substance may fall under controlled substances listed in Schedules 5.4 or 5.5, please consult the Department of Industrial Works.  
+2. Please verify properties according to Schedule 5.6.  
+3. Import or export of hazardous substances under Schedule 5.6 is exempt from submitting factual information using Form WO/OX.6.  
+4. Hazardous substances under Schedule 5.6 must be reported using Form WO/OX.20 within 60 days, provided annual production or import quantities exceed 1,000 kilograms.
+
+I hereby certify that the information provided is accurate, complete, truthful, and does not mislead others or omit essential details required to be disclosed. Furthermore, I have successfully transmitted the product composition data via computer signal into the Department of Industrial Works’ computer network system. I affix my signature hereunder as evidence of my responsibility for this certification.
+
+Signature  
+(Mr. Manasata Banro)  
+Applicant for Consultation Response  
+Typed Name  
+Date: December 26, 2022  
+
+haz3.diw.go.th/hazvk/servletVerifyServlet?action=VERCOMPS  
+<page_number>1/1</page_number>

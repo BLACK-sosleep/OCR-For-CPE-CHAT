@@ -1,0 +1,308 @@
+Safety Data Sheet  
+According to Globally Harmonized System of Classification and Labelling of Chemicals (GHS)  
+Revision Date: June 20, 2021  
+
+RCI LABSCAN CO., LTD.                                                                                                                                                                      Page 1 of 8  
+
+Section 1: Identification of the substance/mixture and of the company/undertaking  
+
+1.1 Product identifier  
+Product name: Buffer Solution pH 7.0  
+CAS Number: –  
+Product Code: GN1020  
+
+1.2 Purpose of use and restrictions  
+Intended use: Chemical for analytical and manufacturing applications  
+
+1.3 Supplier details  
+Company: RCI LABSCAN CO., LTD.  
+24 Phra Ram I Road, Rajdamnoen Nuea Subdistrict, Pathumwan District, Bangkok 10330, Thailand  
+Telephone: (662) 613-7911–4  
+Fax: (662) 613-7915  
+
+1.4 Emergency telephone number  
+Emergency contact number: (662) 613-7911–4  
+
+Section 2: Hazard identification  
+
+2.1 Classification of the substance or mixture  
+This product is not classified as hazardous under Regulation (EC) No 1272/2008 and Directive 67/548/EEC.  
+
+2.2 Label elements  
+Labeling according to Regulation (EC) No 1272/2008  
+This product does not require labeling under Regulation (EC) No 1272/2008.  
+
+2.3 Other hazards  
+No other hazards identified.  
+
+Section 3: Composition/information on ingredients  
+
+3.1 Chemical substances  
+Not classified as a single substance.  
+
+Buffer Solution pH 7.0  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                   Page 2 of 8  
+
+3.2 Mixtures  
+Ingredient | CAS Number | Molecular Formula | Percentage (%) | Hazard classification  
+---|---|---|---|---  
+Water | 7732-18-5 | H₂O | 98–99 | –  
+Disodium hydrogen phosphate dihydrate | 10028-24-7 | Na₂HPO₄·2H₂O | 0.5–1.0 | –  
+Dipotassium hydrogen orthophosphate anhydrous | 7778-77-0 | H₂KO₄P | 0.1–0.5 | –  
+
+For full text of hazard statements appearing in this section, refer to Section 16.  
+
+Section 4: First aid measures  
+
+4.1 Description of first aid measures  
+
+General recommendations: Provide this Safety Data Sheet to the attending physician.  
+If inhaled: Move the affected person to fresh air. Keep the individual warm and dry. Administer oxygen if breathing is difficult or rapid. Use mechanical ventilation only if the person is not breathing or under medical supervision. Mouth-to-mouth resuscitation or nose-to-mouth respiration must not be performed; appropriate resuscitation devices may be used.  
+If skin contact occurs: Remove contaminated clothing immediately. Wash skin thoroughly with water and soap. Seek medical attention promptly.  
+If eye contact occurs: Immediately flush eyes with clean water for at least 15 minutes. Seek medical attention without delay.  
+If swallowed: Rinse mouth immediately with large amounts of clean water. If ingestion has occurred, have the person drink water (2 glasses). Seek immediate medical attention. Do not attempt to neutralize the substance.  
+
+4.2 Important symptoms and effects, both acute and delayed  
+Important symptoms and effects are described in Sections 2.2 and 11.  
+
+4.3 Immediate medical procedures and important special treatments  
+No specific information available.  
+
+Section 5: Firefighting measures  
+
+5.1 Extinguishing media  
+Suitable extinguishing agents: Select extinguishing agents appropriate for the surrounding materials.  
+
+Buffer Solution pH 7.0  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                   Page 3 of 8  
+
+5.2 Specific hazards arising from the chemical  
+Non-flammable. Nearby fire may produce hazardous vapors.  
+
+5.3 Advice for firefighters  
+Do not enter hazardous areas without respiratory protection. Maintain a safe distance and wear appropriate protective equipment to avoid direct skin contact.  
+
+5.4 Additional information  
+Use water to suppress vapors and prevent runoff from entering surface or groundwater sources.  
+
+Section 6: Accidental release measures  
+
+6.1 Personal precautions, protective equipment, and emergency procedures  
+Evacuate personnel to a safe area upwind from the spill site. Remove all flammable materials from the vicinity. Wear chemical protective clothing and self-contained breathing apparatus. If no other hazards exist, close off the leak source.  
+
+6.2 Environmental precautions  
+Contain or absorb spilled chemicals using sand or soil. Consult experts. Prevent entry into drainage systems. In case of spillage, consult relevant authorities for proper disposal.  
+
+6.3 Methods and materials for containment and cleaning up  
+In case of spillage, absorb using non-flammable materials such as sand, silica gel, or chemical absorbent pads. Prevent runoff into water bodies. Collect debris into sealed containers, label appropriately, and dispose of properly. Clean contaminated surfaces with water and detergent.  
+
+6.4 Reference to other sections  
+For waste disposal instructions, refer to Section 13.  
+
+Section 7: Handling and storage  
+
+7.1 Precautions for safe handling  
+Ensure adequate ventilation in work areas. Do not leave containers open. Avoid spills.  
+
+7.2 Safe storage conditions, including incompatible materials  
+Store in tightly closed containers in a cool, dry, well-ventilated area, protected from direct sunlight and heat. Keep away from moisture and incompatible materials.  
+
+7.3 Specific handling requirements  
+No additional specific handling requirements beyond those stated in Section 1.2.  
+
+Buffer Solution pH 7.0  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                   Page 4 of 8  
+
+Section 8: Exposure controls/personal protection  
+
+8.1 Exposure limits  
+Not specified.  
+
+8.2 Control measures  
+
+Engineering controls:  
+Use the product in a dark environment, free from ignition sources. Perform operations within a fume hood with exhaust fans activated.  
+
+Personal protective equipment (PPE):  
+
+Eye/Face protection:  
+Wear chemical splash goggles.  
+
+Skin protection:  
+Wear appropriate chemical-resistant clothing and rubber or plastic boots.  
+
+Hand protection:  
+- For direct contact with chemicals, wear nitrile rubber gloves.  
+- For exposure to chemical mists, wear nitrile rubber gloves.  
+Glove selection shall comply with EU Directive 89/686/EEC and EN 374 standards.  
+
+Respiratory protection:  
+Wear a chemical vapor filtering mask. In confined spaces, areas with poor ventilation, or where chemical vapors or mists are present, use filter type ABEK (EN 141 or EN 14387).  
+
+Environmental risk control:  
+Prevent discharge into drainage systems.  
+
+Section 9: Physical and chemical properties  
+
+9.1 Physical and chemical properties  
+
+General appearance:  
+State: Liquid  
+Color: Colorless and transparent  
+Odor: Odorless  
+Odor threshold: Not specified  
+pH: 7.00 ± 0.02 at 25°C  
+Melting point: Not specified  
+Boiling point: Not specified  
+Flash point: Not specified  
+Evaporation rate: Not specified  
+
+Flammability (solid/gas): Not specified  
+Explosive limits:  
+Lower: Not specified  
+Upper: Not specified  
+Vapor pressure: Not specified  
+Relative vapor density: Not specified  
+Density: Not specified  
+Water solubility: Soluble at 20°C  
+Octanol/water partition coefficient (log P): Not specified  
+Autoignition temperature: Not specified  
+Decomposition temperature: Not specified  
+Viscosity: Not specified  
+Explosive properties: Non-explosive  
+Oxidizing properties: Not an oxidizing agent  
+
+Buffer Solution pH 7.0  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                   Page 5 of 8  
+
+Section 10: Stability and reactivity  
+
+10.1 Reactivity  
+No data available.  
+
+10.2 Chemical stability  
+Stable under normal conditions when stored properly.  
+
+10.3 Dangerous reactions  
+No dangerous reactions known.  
+
+10.4 Conditions to avoid  
+No specific conditions to avoid.  
+
+10.5 Incompatible materials  
+May react with water.  
+
+10.6 Hazardous decomposition products  
+No hazardous decomposition products identified.  
+
+Section 11: Toxicological information  
+
+11.1 Toxicological information  
+
+Acute toxicity:  
+No data available  
+
+Oral acute toxicity:  
+No data available  
+
+Inhalation acute toxicity:  
+No data available  
+
+Skin corrosion/irritation:  
+No data available  
+
+Eye damage/eye irritation:  
+No data available  
+
+Sensitization (respiratory or dermal):  
+No data available  
+
+Mutagenicity:  
+No data available  
+
+Carcinogenicity:  
+No data available  
+
+Reproductive toxicity:  
+No data available  
+
+Developmental toxicity:  
+No data available  
+
+Specific target organ toxicity (single exposure):  
+No data available  
+
+Specific target organ toxicity (repeated exposure):  
+No data available  
+
+Hazardous to aquatic life:  
+No data available  
+
+Additional information:  
+Handle the product with caution, as with any chemical substance.
+
+pH 7.0 Buffer Solution  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                   Page  7 of  8 
+
+Section 12: Ecological Information  
+
+Chemical Mixture  
+12.1 Toxicity  
+            No data available  
+
+12.2 Persistence and Biodegradability  
+            Biodegradability – No data available  
+
+12.3 Bioaccumulation Potential  
+        Octanol-water partition coefficient (log P) – No data available  
+
+12.4 Mobility in Soil  
+        No data available  
+
+12.5 Other Ecological Effects  
+       Do not dispose into water systems, wastewater, or soil  
+
+Section 13: Disposal Considerations  
+
+13.1 Disposal Methods  
+         Product  
+No EC regulation specifies disposal requirements for chemicals or chemical waste classified as hazardous waste under national legislation. Member States of the EC have their own national laws and regulations governing hazardous waste disposal. Contact authorized waste management authorities or licensed waste disposal companies for consultation and appropriate disposal methods. Alternatively, incineration may be carried out in a chemical incinerator equipped with a carbon destruction afterburner and scrubber system; however, special caution must be exercised regarding fire hazards due to the product’s high flammability. Incineration requires prior authorization from relevant authorities.  
+
+         Contaminated Packaging  
+             Dispose in accordance with local regulations. Packaging contaminated with chemicals shall be handled similarly to the chemical itself. Non-contaminated packaging may be disposed of as household general waste or recycled/reused where applicable.  
+
+Section 14: Transport Information  
+
+No transport regulations apply  
+
+pH 7.0 Buffer Solution  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                   Page  8 of  8 
+
+Section 15: Regulatory Information  
+
+This safety data sheet has been prepared in accordance with the Globally Harmonized System of Classification and Labelling of Chemicals (GHS) criteria.  
+
+15.1 Specific Safety, Health, and Environmental Regulations Applicable to the Substance or Mixture  
+        No data available  
+
+15.2 Chemical Safety Assessment  
+        No chemical safety assessment has been conducted for this product  
+
+Section 16: Other Information  
+
+Precautions  
+Observe labels and safety information before use. Avoid actions that may generate sparks.  
+
+References  
+Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+Labelling according to EC Directives 67/548 EEC and Regulation (EC) No 1272/2008.  
+Transport information according to Recommendations on the Transport of Dangerous Goods, Model Regulations. Twelfth revised edition. United Nations.  
+Institute for Occupational Safety and Health of the German Social Accident Insurance in Sankt Augustin/Germany, Source: IFA for Databases on hazardous substances (GESTIS).  
+
+Additional Information  
+Contact RCI Labscan Co., Ltd.  
+
+Revision Date  
+20/06/2021  
+
+The information provided in this safety data sheet is based on currently available data. This document is intended solely as a guide for safe handling, use, storage, transportation, and disposal practices. It does not constitute product quality certification. The information herein reflects only the specific properties of this substance and does not include any implications arising from mixing with other substances or processes beyond those described in this document.

@@ -1,0 +1,387 @@
+Safety Data Sheet  
+According to Globally Harmonized System of Classification and Labelling of Chemicals (GHS)  
+Revision Date: August 02, 2021  
+
+RCI LABSCAN CO., LTD.                                                                                                                                                                    Page 1 of 12  
+
+Section 1: Identification of the substance/mixture and of the company/undertaking  
+
+1.1 Product Identifier  
+Product Name: Ethanol 95% (ETHANOL 95%)  
+CAS Number: 64-17-5  
+Product Code: AR1409  
+
+1.2 Recommended use and restrictions  
+Intended Use: Chemical for analytical and manufacturing purposes  
+
+1.3 Supplier information  
+Company: RCI LABSCAN CO., LTD.  
+Address: 24 Phra Ram I Road, Rajdamnoen Nuea Subdistrict, Pathumwan District, Bangkok 10330, Thailand  
+Phone: (662) 613-7911-4  
+Fax: (662) 613-7915  
+
+1.4 Emergency telephone number  
+Emergency Contact: (662) 613-7911-4  
+
+Section 2: Hazard identification  
+
+2.1 Classification of the substance or mixture  
+Classification according to Regulation (EC) No 1272/2008:  
+Flammable liquid (Subcategory 2), H225  
+Acute toxicity - oral (Subcategory 3), H301  
+Acute toxicity - inhalation (Subcategory 3), H331  
+Acute toxicity - dermal (Subcategory 3), H311  
+Eye irritation (Subcategory 2), H319  
+Specific target organ toxicity – single exposure (Subcategory 1), eye, H370  
+For full text of hazard statements listed herein, refer to Section 16.  
+
+Ethanol 95%  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                 Page 2 of 12  
+
+2.2 Label elements  
+Labeling in accordance with Regulation (EC) No 1272/2008  
+
+Hazard pictograms  
+                                                          
+
+Signal word: Danger  
+Hazard statements:  
+H225 Highly flammable liquid and vapour  
+H301 + H311 + H331 Toxic if swallowed, or if skin contact, or if inhaled  
+H319 Causes serious eye irritation  
+H370 Causes damage to organs (eye)  
+
+Precautionary statements:  
+P210 Keep away from heat, hot surfaces, sparks, open flames and other ignition sources. No smoking.  
+P233 Keep container tightly closed.  
+P240 Ground and bond containers and receiving equipment.  
+P242 Use explosion-proof tools and equipment.  
+P243 Take anti-static precautions.  
+P260 Do not breathe dust/fume/gas/mist/vapours/spray.  
+P264 Wash hands thoroughly after handling.  
+P270 Do not eat, drink or smoke when using this product.  
+P271 Use only outdoors or in well-ventilated areas.  
+P280 Wear protective gloves/protective clothing/eye protection/face protection.  
+P301 + P316 If swallowed: Immediately call a poison center or doctor/physician.  
+P302 + P352 If on skin: Wash with plenty of water.  
+P303 + P361 + P353 If on skin (or hair): Immediately remove all contaminated clothing. Rinse skin with water [or shower].  
+P304 + P340 If inhaled: Remove person to fresh air and ensure they are kept warm and at rest.  
+P305 + P351 + P338 If in eyes: Rinse cautiously with water for several minutes. If wearing contact lenses, remove them if easily possible and continue rinsing.  
+P308 + P316 If exposed or concerned: Immediately call a poison center or doctor/physician.  
+P330 Rinse mouth.  
+P337 + P317 If eye irritation persists: Get medical attention.  
+
+Ethanol 95%  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                 Page 3 of 12  
+
+P361 + P364 Immediately remove all contaminated clothing and wash before reuse.  
+P403 + P235 Store in a well-ventilated place. Store in a cool place.  
+P405 Store locked up.  
+
+2.3 Other hazards  
+No additional hazards known.  
+
+Section 3: Composition/information on ingredients  
+
+3.1 Chemical substances  
+Not classified as a single substance.  
+
+3.2 Mixtures  
+Ethanol  
+Other names: Ethyl alcohol denatured, Denatured alcohol, Ethanol denatured  
+CAS Number: 64-17-5  
+EC Number: 200-578-6  
+EC Index Number: 603-002-00-5  
+Molecular Formula: C₂H₅OH  
+Molecular Weight: 46.07 g/mol  
+Concentration: 94–95% by volume  
+
+Hazardous components according to Regulation (EC) No 1272/2008:  
+
+Component | Concentration | Hazard classification  
+---|---|---  
+Ethanol | 94–95% | Flammable liquid (Subcategory 2), H225  
+| | Eye irritation (Subcategory 2), H319  
+
+3.3 Denaturing agents  
+Methanol  
+Other names: Methyl alcohol, Carbinol, Wood alcohol  
+CAS Number: 67-56-1  
+EC Number: 200-659-6  
+EC Index Number: 603-001-00-X  
+Molecular Formula: CH₃OH  
+Molecular Weight: 32.04 g/mol  
+Concentration: 5–6% by volume  
+
+Hazardous components according to Regulation (EC) No 1272/2008:  
+
+Component | Concentration | Hazard classification  
+---|---|---  
+Methanol | 5–6% | Flammable liquid (Subcategory 2), H225  
+| | Acute toxicity - oral (Subcategory 3), H301  
+| | Acute toxicity - inhalation (Subcategory 3), H331  
+| | Acute toxicity - dermal (Subcategory 3), H311  
+| | Specific target organ toxicity – single exposure (Subcategory 1), eye, H370  
+
+For full text of hazard statements listed herein, refer to Section 16.  
+
+Ethanol 95%  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                 Page 4 of 12  
+
+Section 4: First aid measures  
+
+4.1 Description of first aid procedures  
+
+General recommendations: Provide this Safety Data Sheet to the attending physician.  
+If inhalation occurs: Move the affected person to fresh air. Maintain body warmth at all times. If breathing is difficult or shallow, administer oxygen. Use mechanical ventilation only if the patient is not breathing or under medical supervision. Mouth-to-mouth resuscitation or nasal insufflation is prohibited. Appropriate resuscitation devices may be used.  
+If skin contact occurs: Remove contaminated clothing immediately. Wash skin thoroughly with water and soap. If poisoning symptoms occur, manage similarly to inhalation exposure and seek medical attention promptly. Clean contaminated clothing before reuse. Contaminated clothing may ignite rapidly and burn intensely.  
+If eye contact occurs: Immediately flush eyes with clean water for at least 15 minutes. Seek medical attention without delay.  
+If ingestion occurs: Immediately rinse mouth thoroughly with large amounts of clean water. Drink water immediately (2 glasses). Do not induce vomiting. Maintain body warmth at all times. If breathing is difficult or shallow, administer oxygen. Use mechanical ventilation only if the patient is not breathing or under medical supervision. Mouth-to-mouth resuscitation or nasal insufflation is prohibited. Do not give anything orally to an unconscious person.  
+
+Ethanol 95%  
+RCI LABSCAN CO., LTD.                                                                                                                                                                                                                 Page 5 of 12  
+
+4.2 Important signs and symptoms, both acute and delayed  
+Important signs and symptoms are described in Sections 2.2 and 11.  
+
+4.3 Immediate medical considerations and important first aid measures  
+Not specified.  
+
+Section 5: Firefighting measures  
+
+5.1 Extinguishing media  
+Suitable extinguishing agents: Carbon dioxide, dry chemical powder, foam, or water spray. Cool burning materials with water spray.  
+
+5.2 Special hazards arising from the chemical  
+In case of fire, vapors may form explosive mixtures with air at ambient temperatures. Vapors are heavier than air and may accumulate near ground level, potentially leading to flashback.  
+
+5.3 Advice for firefighters  
+Wear flame-resistant protective clothing and self-contained breathing apparatus (SCBA).  
+
+5.4 Additional information  
+Follow standard procedures for fires involving chemicals. Prevent static electricity generation and avoid allowing firefighting water to enter drains, surface water, or groundwater.  
+
+Section 6: Accidental release measures  
+
+6.1 Personal precautions, protective equipment, and procedures in emergency situations  
+Evacuate personnel to a safe area located upwind from the spill site. Remove all combustible materials from the vicinity. Wear chemical protective clothing and respiratory protection. If no other risks exist, close the leak source.  
+
+6.2 Environmental precautions  
+Contain or absorb spilled chemicals using sand or soil. Consult experts. Prevent entry into drainage systems. In case of spillage, consult relevant authorities for proper disposal.  
+
+6.3 Methods and materials for containment and cleaning up  
+Spilled material may react with flammable substances, causing fire or explosion and producing toxic smoke. Prevent static electricity buildup (which could ignite organic vapors). Absorb using inert, non-reactive materials such as sand, silica gel, or chemical absorbent pads. Collect and transfer the absorbed material into sealed, labeled containers for disposal. Clean contaminated surfaces with water and detergent.
+
+เอทานอล 95%  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                 หน้า 6 ของ 12  
+
+6.4 อ้างอิงไปยังส่วนอื่น  
+สำหรับการกำจัดของเสียให้ดูในส่วนที่ 13  
+
+ส่วนที่ 7: การใช้และการเก็บรักษา (Handling and storage)  
+
+7.1 ข้อควรระวังในการใช้งาน  
+เก็บในภาชนะบรรจุที่ปิดสนิท หลีกเลี่ยงการกระทบกระเทือนที่ก่อให้เกิดประกายไฟ ห้ามใช้แรงดันอากาศช่วยในการสูบถ่าย จัดเก็บสารเคมีในพื้นที่ที่มีอากาศถ่ายเทสะดวก อย่าให้สารเคมีสัมผัสผิวหนัง เข้าตา และอย่าสูดดมไอระเหยของสารเคมี ปิดภาชนะให้แน่นเรียบร้อยทุกครั้งหลังจากใช้งาน  
+
+7.2 สภาวะในการจัดเก็บที่ปลอดภัย รวมทั้งวัสดุที่เข้ากันไม่ได้  
+เก็บสารเคมีในภาชนะที่ปิดสนิท ในที่แห้ง เย็น และมีอากาศถ่ายเทสะดวก เก็บให้ห่างจากความร้อนและแหล่งกำเนิดประกายไฟ เก็บให้พ้นจากการถูกแสงแดดโดยตรง และอยู่ห่างจากวัสดุที่เข้ากันไม่ได้ เก็บในภาชนะเดิม อุปกรณ์ไฟฟ้าควรมีการป้องกันตามมาตรฐานที่เหมาะสม  
+
+7.3 การใช้งานที่เฉพาะเจาะจง  
+นอกเหนือจากการใช้งานที่กล่าวถึงในส่วนที่ 1.2 ไม่มีการใช้งานที่เฉพาะเจาะจงอื่นๆ เพิ่มเติม  
+
+ส่วนที่ 8: การควบคุมการรับสัมผัส และ การป้องกันภัยอันตรายส่วนบุคคล (Exposure controls/personal protection)  
+
+8.1 ขีดจำกัดในการสัมผัสสารเคมี  
+8.2 การควบคุมการสัมผัส  
+มาตรการควบคุมทางวิศวกรรม  
+ควรใช้ผลิตภัณฑ์ในพื้นที่ซึ่งไม่มีแสงและแหล่งกำเนิดไฟต่างๆ ให้ปฏิบัติงานในตู้ควันและเปิดพัดลมดูดอากาศ  
+
+มาตรการป้องกันส่วนบุคคล (อุปกรณ์ป้องกันภัยส่วนบุคคล, PPE)  
+การป้องกันตา/ใบหน้า  
+สวมแว่นตาแบบก๊อกเกิล ป้องกันสารเคมี  
+
+การป้องกันผิวหนัง  
+ควรสวมชุดป้องกันสารเคมีที่เหมาะสม รองเท้าบู้ทที่ทำจากยางหรือพลาสติก  
+
+การป้องกันมือ  
+- กรณีที่ต้องมีการสัมผัสสารเคมีโดยตรง ควรสวมถุงมือที่ทำจากยางบิวทิล  
+- กรณีที่ต้องมีการสัมผัสละอองของสารเคมี ควรสวมถุงมือที่ทำจากยางไนไตรล์  
+การเลือกใช้ถุงมือเป็นไปตามข้อกำหนดของ EU Directive 89/686 EEC และมาตรฐาน EN 374  
+
+การป้องกันระบบทางเดินหายใจ  
+สวมหน้ากากกรองไอสารเคมี ในกรณีที่ต้องทำงานในพื้นที่อับอากาศ มีไอระเหยหรือละอองสารเคมี ให้ใช้ตัวกรองชนิด  
+
+เอทานอล 95%  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                 หน้า 7 ของ 12  
+
+A (EN 141 หรือ EN 14387) สำหรับไอระเหยของสารประกอบอินทรีย์  
+
+การควบคุมความเสี่ยงด้านสิ่งแวดล้อม  
+ป้องกันการไหลลงสู่แหล่งน้ำ  
+
+ส่วนที่ 9: สมบัติทางกายภาพและทางเคมี (Physical and chemical properties)  
+
+9.1 ข้อมูลเกี่ยวกับคุณสมบัติทางกายภาพและทางเคมี  
+
+ลักษณะทั่วไป : สถานะ ของเหลว  
+: สี ใส – ไม่มีสี  
+กลิ่น มีกลิ่นคล้ายแอลกอฮอล์  
+ค่าขีดจำกัดของกลิ่นที่ได้รับ ไม่ระบุ  
+ค่าความเป็นกรด-ด่าง 7.0 ที่ 20ºC  
+จุดหลอมเหลว ไม่ระบุ  
+จุดเดือด ไม่ระบุ  
+จุดวาบไฟ ไม่ระบุ  
+อัตราการระเหย ไม่ระบุ  
+ความสามารถในการลุกติดไฟ (ของแข็ง, ก๊าซ) ไม่ระบุ  
+ขีดจำกัดการระเบิด: ต่ำสุด ไม่ระบุ  
+สูงสุด ไม่ระบุ  
+ความดันไอ ไม่ระบุ  
+ความหนาแน่นไอ ไม่ระบุ  
+ความหนาแน่น 0.803 – 0.810 g/ml ที่ 20ºC  
+ความสามารถในการละลายน้ำ ละลายได้ ที่ 20ºC  
+สัมประสิทธิ์การแบ่งชั้น (n-octanol/water) ไม่ระบุ  
+อุณหภูมิที่สามารถติดไฟได้เอง ไม่ระบุ  
+อุณหภูมิที่สลายตัว ไม่ระบุ  
+ความหนืด ไม่ระบุ  
+คุณสมบัติทางการระเบิด ไม่ระเบิด  
+คุณสมบัติในการออกซิไดซ์ ไม่เป็นสารออกซิไดซ์  
+
+ส่วนที่ 10: ความคงตัวและความว่องไวต่อปฏิกิริยา (Stability and reactivity)  
+
+10.1 ความว่องไวต่อปฏิกิริยา  
+ว่องไวต่อความร้อน / สลายตัว  
+
+เอทานอล 95%  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                 หน้า 8 ของ 12  
+
+10.2 ความคงตัวทางเคมี  
+มีความคงตัวที่สภาวะปกติภายใต้การจัดเก็บที่ถูกต้อง  
+
+10.3 ปฏิกิริยาที่มีความอันตรายที่สามารถเกิดขึ้นได้  
+อาจเกิดการระเบิดเมื่อสัมผัสกับ คลอรีน, สารออกซิไดซ์รุนแรง, กรดไนตริก, แคลเซียมไฮโปคลอไรท์, ฮาโลเจนออกไซด์, ไดซัลเฟอร์ไดฟลูออไรด์, อะซิติกแอนไฮไดรด์ + เกลือ + กรด, ไอโซไซยาเนต, โลหะโพแทสเซียม, โพแทสเซียมไดออกไซด์, โพแทสเซียมเปอร์แมงกาเนต/กรดซัลฟูริก, โลหะโซเดียม, โซเดียมไฮโปคลอไรด์, โซเดียมเปอร์ออกไซด์, เปอร์คลอเรต, เปอร์เอซิด, เปอร์คลอโรไนไตรล์, เมอร์คิวรีไนเตรต, ออกซิเจนเหลว, กรดซัลฟูริก + ไฮโดรเจนเปอร์ออกไซด์, เงิน/กรดไนตริก, ซิลเวอร์ไนเตรต, ซิลเวอร์ไนเตรต/แอมโมเนีย, ซิลเวอร์ออกไซด์/แอมโมเนีย, ไนโตรเจนไดออกไซด์, ไฮโดรเจนเปอร์ออกไซด์เข้มข้น  
+
+อาจเกิดอันตรายเมื่อทำปฏิกิริยากับ โลหะอัลคาไลและอัลคาไลน์เอิร์ธ, ฟลูออรีน, สารรีดิวซ์, อะเซทิลีนโบรไมด์, อะเซทิลีนคลอไรด์, แบเรียมเปอร์คลอเรต, โบรมีนไตรฟลูออไรด์, โครเมียมไตรออกไซด์, โครมิลคลอไรด์, ออกซิราน, ไอโอดีนเฮพตะฟลูออไรด์, โพแทสเซียม เติร์ต-บิวทอกไซด์, ลิเทียมไฮไดรด์, ฟอสฟอรัสไตรออกไซด์, เพลตินัม เบล็ค, กรดไนตริก/โพแทสเซียมเปอร์แมงกาเนต, เอซิดแอนไฮไดรด์, กรด, ยูเรเนียมเฮกซะฟลูออไรด์, เซอร์โคเนียม(IV)คลอไรด์, เซอร์โคเนียม(IV)ไอโอไดด์  
+
+10.4 สภาวะที่ควรหลีกเลี่ยง  
+ความชื้น, ความร้อน, เปลวไฟ และประกายไฟ  
+
+10.5 สารที่เข้ากันไม่ได้  
+โลหะอัลคาไลและอัลคาไลน์เอิร์ธ, อัลคาไลออกไซด์, สารออกซิไดซ์รุนแรง, สารประกอบฮาโลเจน-ฮาโลเจน, โครมิลคลอไรด์, เอทิลีนออกไซด์, ฟลูออรีน, เปอร์คลอเรต, โพแทสเซียมเปอร์แมงกาเนต, กรดซัลฟูริก, กรดเปอร์คลอริก, กรดเปอร์แมงกานิก, ออกไซด์ของฟอสฟอรัส, กรดไนตริก, ไนโตรเจนไดออกไซด์, ยูเรเนียมเฮกซะฟลูออไรด์, ไฮโดรเจนเปอร์ออกไซด์, โครเมียม(VI)ไตรออกไซด์  
+วัสดุที่ไม่เหมาะสมในการใช้งานด้วยได้แก่ พลาสติกชนิดต่างๆ, ยาง  
+
+10.6 สารเคมีอันตรายที่เกิดจากการสลายตัว  
+เมื่อติดไฟจะทำให้เกิดก๊าซคาร์บอนมอนอกไซด์ และก๊าซคาร์บอนไดออกไซด์  
+
+ส่วนที่ 11: ข้อมูลด้านพิษวิทยา (Toxicological information)  
+
+11.1 ข้อมูลเกี่ยวกับผลกระทบทางพิษวิทยา  
+สารผสม  
+ความเป็นพิษเฉียบพลัน  
+
+ไม่มีข้อมูล  
+ความเป็นพิษทางปากเฉียบพลัน  
+
+เอทานอล 95%  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                 หน้า 9 ของ 12  
+
+อาการ: คลื่นไส้, อาเจียน, ปวดศีรษะ, เวียนศีรษะ, มึนเมา การมองเห็นผิดปกติ, ทำให้ตาบอด, ทำอันตรายต่อระบบประสาทที่เกี่ยวข้องกับการมองเห็นโดยไม่สามารถแก้ไขได้  
+
+ความเป็นพิษเฉียบพลันเมื่อสูดดม  
+ทำให้มีอาการระคายเคืองต่อระบบทางเดินหายใจ ระคายเคืองต่อเยื่อเมือก  
+
+การกัดกร่อน/การระคายเคืองต่อผิวหนัง  
+ระคายเคืองเล็กน้อย  
+
+การทำอันตรายดวงตา/การระคายเคืองต่อดวงตา  
+ระคายเคืองเล็กน้อย มีอาการระคายเคืองต่อเยื่อเมือก  
+
+การทำให้ไวต่อการกระตุ้นอาการแพ้ต่อระบบทางเดินหายใจหรือผิวหนัง  
+ไม่มีข้อมูล  
+
+การกลายพันธุ์ของเซลล์สืบพันธุ์  
+ไม่มีข้อมูล  
+
+การเป็นสารก่อมะเร็ง  
+ไม่มีข้อมูล  
+
+ความเป็นพิษต่อระบบสืบพันธุ์  
+ไม่มีข้อมูล  
+
+การทำให้เกิดความผิดปกติของการพัฒนาการร่างกายทารกในครรภ์  
+ไม่มีข้อมูล  
+
+ความเป็นพิษต่ออวัยวะเป้าหมายอย่างเฉพาะเจาะจง จากการสัมผัสเพียงครั้งเดียว  
+ไม่มีข้อมูล  
+
+ความเป็นพิษต่ออวัยวะเป้าหมายอย่างเฉพาะเจาะจง จากการสัมผัสซ้ำหลายครั้ง  
+ไม่มีข้อมูล  
+
+ความเป็นอันตรายจากการสัลัก  
+ไม่มีข้อมูล  
+
+ข้อมูลเพิ่มเติม  
+เมื่อร่างกายดูดซึมในปริมาณมาก จะทำให้เกิดอาการเวียนศีรษะ, มึนเมา, ง่วงซึม, ระบบหายใจล้มเหลว  
+ควรใช้ผลิตภัณฑ์ด้วยความระมัดระวัง เช่นเดียวกับเมื่อทำงานกับสารเคมี  
+
+เอทานอล 95%  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                 หน้า 10 ของ 12  
+
+ส่วนที่ 12: ข้อมูลด้านนิเวศวิทยา (Ecological information)  
+
+สารผสม  
+12.1 ความเป็นพิษ  
+ไม่มีข้อมูล  
+
+12.2 การตกค้างและความสามารถในการย่อยสลาย  
+ความสามารถในการย่อยสลายทางชีวภาพ ไม่มีข้อมูล  
+
+12.3 ความสามารถในการสะสมทางชีวภาพ  
+สัมประสิทธิ์การกระจายตัว (n-octanol/water) ไม่มีข้อมูล  
+
+12.4 ความสามารถในการเคลื่อนที่ในดิน  
+ไม่มีข้อมูล  
+
+12.5 ผลกระทบอื่นๆ ที่เกิดขึ้น  
+มีผลกระทบทางชีวภาพ เมื่อมีความเข้มข้นสูง ส่งผลให้ทำอันตรายต่อสิ่งมีชีวิตที่อาศัยในน้ำ ไม่ส่งผลอันตรายต่อระบบบำบัดน้ำ  
+ห้ามทิ้งลงสู่ระบบน้ำ น้ำเสีย หรือดิน  
+
+ส่วนที่ 13: ข้อพิจารณาในการกำจัดหรือทำลาย (Disposal considerations)  
+
+13.1 วิธีการกำจัด  
+ผลิตภัณฑ์  
+ไม่มีกฎข้อบังคับของ EC ว่าด้วยการกำจัดสารเคมีหรือกากเคมีซึ่งถือว่าเป็นของเสียเฉพาะประเทศนั้น สมาชิก EC มีกฎหมายและข้อบังคับในการกำจัดของเสียเฉพาะประเทศอยู่ ให้ดำเนินการติดต่อผู้รับผิดชอบหรือบริษัทที่ดำเนินการรับกำจัดของเสียที่ได้รับอนุญาตเพื่อปรึกษาและหาวิธีกำจัดที่เหมาะสม หรือดำเนินการเผาในเตาเผาสารเคมีซึ่งติดตั้งเครื่องเผาทำลายสารคาร์บอน (Afterburner) และเครื่องฟอก (Scrubber) แต่ต้องระมัดระวังเรื่องการจุดไฟติดเป็นพิเศษ เพราะสารนี้ไวไฟสูง โดยต้องได้รับอนุญาตจากเจ้าหน้าที่ที่เกี่ยวข้อง  
+
+บรรจุภัณฑ์ที่ปนเปื้อน  
+กำจัดโดยยึดตามระเบียบราชการ บรรจุภัณฑ์ที่ปนเป
+
+เอทานอล 95%  
+บริษัท อาร์ซีไอ แล็บสแกน จํากัด                                                                                                                                                                                                                 หน้า 12 ของ 12 
+ 
+  
+ส่วนที่ 16: ข้อมูลอื่น (Other information) 
+ 
+ข้อความแบบเต็มของข้อความแสดงความอันตรายที่แสดงไว้ในส่วนที่ 2 และ 3  
+      H225   ของเหลวและไอระเหยไวไฟสูง  
+     H301 + H311 + H331 เป็นพิษเมื่อกลืนกิน หรือสัมผัสผิวหนัง หรือหายใจเข้าไป  
+     H302   เป็นอันตรายเมื่อกลืนกิน  
+     H319   ระคายเคืองต่อดวงตาอย่างรุนแรง  
+     H332   เป็นอันตรายเมื่อหายใจเข้าไป  
+     H370   ทำอันตรายต่ออวัยวะ (ตา)  
+  
+ข้อควรระวัง  
+สังเกตฉลากและข้อมูลความปลอดภัยของสารเคมีก่อนใช้งาน หลีกเลี่ยงการกระทำที่ทำให้เกิดประกายไฟ  
+  
+เอกสารอ้างอิง  
+Globally Harmonized System of Classification and Labelling of Chemicals (GHS)  
+การติดฉลากตามคำสั่งของสหภาพยุโรป 67/548 EEC และข้อบังคับ (EC) No 1272/2008  
+ข้อมูลการขนส่งตามคำแนะนำเกี่ยวกับการขนส่งสินค้าอันตราย ข้อกำหนดแบบจำลอง ฉบับที่ 12 แก้ไขเพิ่มเติม องค์การสหประชาชาติ  
+สถาบันด้านความปลอดภัยในการทำงานของสมาคมประกันอุบัติเหตุทางสังคมเยอรมนี ที่ Sankt Augustin/เยอรมนี  
+แหล่งข้อมูล: IFA สำหรับฐานข้อมูลสารอันตราย (GESTIS)  
+  
+ข้อมูลเพิ่มเติม  
+ติดต่อ บริษัท อาร์ซีไอ แล็บสแกน จำกัด  
+  
+วันที่ปรับปรุง  
+02/08/2021  
+  
+รายละเอียดที่ใช้ในการจัดทำข้อมูลความปลอดภัยฉบับนี้ จัดทำจากข้อมูลปัจจุบันที่มีอยู่ เอกสารฉบับนี้จัดทำขึ้นเพื่อใช้เป็นข้อแนะนำในการจัดการด้านความปลอดภัยในการทำงาน การใช้งาน การจัดเก็บ การขนส่ง การกำจัด และเอกสารฉบับนี้ไม่ได้รวมถึงการรับรองคุณภาพของสินค้า ข้อมูลในเอกสารนี้เป็นคุณสมบัติเฉพาะของสารนี้เท่านั้น ไม่รวมถึงการนำไปผสมกับสารอื่นหรือกระบวนการอื่นใดนอกจากที่กล่าวไว้ในเอกสารนี้

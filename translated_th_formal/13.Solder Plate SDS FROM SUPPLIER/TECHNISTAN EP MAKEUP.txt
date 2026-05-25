@@ -1,0 +1,44 @@
+Chemical/Product Consultation Response / City Tan
+
+Department of Industrial Works  
+Computerized Signal System Chemical/Product Consultation Response  
+Connected to the Department of Industrial Works Computer Network  
+
+December 15, 2022  
+
+Reference No.: 48422/2565  
+Name: Infineon Technologies (Thailand) Co., Ltd.  
+Membership Number: N0047985  
+Chemical/Product Name: TECHNICIAN EP MAKEUP  
+Manufacturer Name: TECHNIC INC.  
+
+Tax ID: 0105527025317  
+Country: United States of America  
+
+Purpose of Use: Industrial use  
+Conditions: Electronics  
+
+Compositional Details: 3 components, liquid state  
+
+<table><tr><td></td><td>Chemical Name</td><td>CAS NUMBER</td><td>% Composition</td><td>Controlled Substance?</td><td>% Controlled</td><td>Responsible Authority</td></tr><tr><td>Isopropanol</td><td></td><td>67-63-0</td><td>8</td><td>No</td><td>-</td><td>-</td></tr><tr><td>Methyl polyoxirane</td><td></td><td>9003-11-6</td><td>2</td><td>No</td><td>-</td><td>-</td></tr><tr><td>Water</td><td></td><td>7732-18-5</td><td>90</td><td>No</td><td>-</td><td>-</td></tr></table>
+
+Inspection Result: Not classified as hazardous substance under Schedule 5.1 (limited to the above listed components only).  
+
+Recommendations:  
+1. In case the product contains isocyanate or resin components, or if there is suspicion that it may be a hazardous substance under Group Control Schedules 5.4 or 5.5, please consult the Department of Industrial Works.  
+2. Please verify properties according to Schedule 5.6.  
+3. Import or export of hazardous substances listed under Schedule 5.6 is exempt from submitting factual information using Form WO/OX.6.  
+4. Hazardous substances under Schedule 5.6 must be reported using Form WO/OX.20 within 60 days, provided annual production or import volume exceeds 1,000 kilograms.  
+
+I hereby certify that the information provided is accurate, complete, truthful, and does not mislead others or omit essential details required to be disclosed. Furthermore, I have successfully submitted the chemical/product composition data via computer signal system connected to the Department of Industrial Works’ computer network. I affix my handwritten signature herewith as evidence of my responsibility for this certification.  
+
+(Handwritten signature)  
+
+Signature:  
+(Na Ay Samphon Sutthasit)  
+Applicant for Consultation Response  
+Typed Name  
+Date: 15, 0, 65  
+
+haz3.diw.go.th/hazvk/servletVerifyServlet?action=VERCOMPS  
+<page_number>1/1</page_number>

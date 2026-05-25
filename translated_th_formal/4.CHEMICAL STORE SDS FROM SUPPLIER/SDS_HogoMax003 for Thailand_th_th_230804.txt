@@ -1,0 +1,40 @@
+DISCO
+
+Product Safety Data Sheet for HogoMax003  
+This Safety Data Sheet complies with the Globally Harmonized System of Classification and Labelling of Chemicals (GHS), Revision 3 (2009).  
+Issue Date: 08/04/2023
+
+**Section 1: Product Identification**
+
+1.1 GHS Product Identifier  
+Product Name: HogoMax003
+
+1.2 Chemical Use Guidance and Usage Restrictions:  
+*   **Recommended Use:** Industrial use; water-soluble adhesive for bonding films  
+*   **Usage Restrictions:** Use strictly in accordance with manufacturer’s instructions
+
+1.3 Supplier Information:  
+*   **Manufacturer:** DISCO Corporation  
+*   **Address:** 13-11 Omori-Kita 2-chome, Ota-ku, Tokyo 143-8580, Japan  
+*   **Department:** Environment Department  
+*   **Phone:** +81-3-4590-1083  
+*   **Email:** env@disco.co.jp
+
+1.4 Emergency Contact Number:  
++81-3-4590-1083 (Available Monday to Friday, 09:00–17:00 Japan Standard Time)
+
+**Section 2: Hazard Identification**
+
+2.1 Classification of Substance or Mixture  
+This product is not classified as hazardous; therefore, classification under Ministry of Economy, Trade and Industry Notification, Table 2, does not apply.  
+Safety Data Sheets are not prepared for non-hazardous products; however, this information is provided to our customers as a precautionary notice.
+
+2.2 Label Elements According to GHS Requirements, Including Precautionary Statements:  
+*   **Hazard Pictograms:** None  
+*   **Signal Word:** None  
+*   **Hazard Statements:** None  
+*   **Precautionary Statements:** None
+
+2.3 Other Hazards Not Covered by Classification  
+Unspecified acute toxicity – Skin exposure: 6.41% of the mixture consists of at least one component classified as having unspecified acute toxicity via dermal exposure.  
+Unspecified acute toxicity – Inhalation (vapour): 6.41% of the mixture consists of at least one component classified as having unspecified acute toxicity via inhalation (vapour).

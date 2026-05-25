@@ -1,0 +1,397 @@
+เอกสารข้อมูลความปลอดภัย  
+ตามระบบสากลที่จัดทำขึ้นเพื่อการจำแนกและติดฉลากสารเคมี (Globally Harmonized System of Classification and Labelling of Chemicals: GHS)  
+วันที่ปรับปรุง 1 เมษายน 2564  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                    หน้า 1 ของ 12  
+
+  
+
+ส่วนที่ 1: ข้อมูลเกี่ยวกับสารเคมีและชื่อผู้ผลิตและผู้แทนจำหน่าย (Identification of the substance/mixture and of the company/undertaking)
+
+1.1 การบ่งชี้ผลิตภัณฑ์  
+ชื่อผลิตภัณฑ์: เอทิล อะซิเตต (Ethyl acetate)  
+หมายเลข CAS: 141-78-6  
+รหัสผลิตภัณฑ์: AH1071, AH1315, AR1070, GP1070, IR1070, LC1070, LV1070, PC1070, PS1070, RP1070  
+
+1.2 ข้อแนะนำการใช้สารหรือของผสม และข้อจำกัดการใช้งาน  
+การระบุการใช้งาน: สารเคมีสำหรับงานวิเคราะห์และงานการผลิต  
+
+1.3 รายละเอียดของผู้จัดจำหน่าย  
+บริษัท: อาร์ซีไอ แล็บสแกน จำกัด  
+24 ถนนพระราม 1 แขวงรองเมือง เขตปทุมวัน กรุงเทพฯ 10330 ประเทศไทย  
+โทรศัพท์: (662) 613-7911-4  
+โทรสาร: (662) 613-7915  
+
+1.4 โทรศัพท์กรณีฉุกเฉิน  
+เบอร์โทรศัพท์ฉุกเฉิน: (662) 613-7911-4  
+
+ส่วนที่ 2: ข้อมูลบ่งชี้ความเป็นอันตราย (Hazards identification)
+
+2.1 การจัด分类สารเดี่ยวหรือสารผสม  
+การจัดประเภทตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+ของเหลวไวไฟ (ประเภทย่อย 2), H225  
+การระคายเคืองต่อดวงตา (ประเภทย่อย 2), H319  
+ความเป็นพิษต่ออวัยวะเป้าหมายอย่างเฉพาะเจาะจงจากการรับสัมผัสครั้งเดียว (ประเภทย่อย 3), ระบบประสาทส่วนกลาง, H336  
+สำหรับข้อความแบบเต็มของข้อความแสดงความอันตรายที่แสดงไว้ในส่วนนี้ โปรดดูส่วนที่ 16  
+
+2.2 องค์ประกอบของฉลาก  
+การติดฉลากตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+รูปสัญลักษณ์แสดงความเป็นอันตราย
+
+เอทิล อะซิเตต  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                หน้า 2 ของ 12  
+
+  
+ค่าสัญญาณ: อันตราย  
+
+ข้อความแสดงความอันตราย  
+H225: ของเหลวและไอระเหยไวไฟสูง  
+H319: ระคายเคืองต่อดวงตาอย่างรุนแรง  
+H336: อาจทำให้ง่วงซึมหรือมึนงง  
+EUH066: การสัมผัสซ้ำๆ เป็นประจำ อาจทำให้ผิวหนังแห้งและแตกได้  
+
+ข้อความแสดงข้อควรระวัง  
+P210: เก็บให้ห่างจากความร้อน พื้นผิวที่ร้อน ประกายไฟ เปลวไฟ และแหล่งกำเนิดประกายไฟอื่นๆ ห้ามสูบบุหรี่  
+P233: ปิดภาชนะบรรจุให้แน่น  
+P240: ต่อสายดินเชื่อมภาชนะบรรจุและอุปกรณ์รองรับ  
+P242: ใช้เครื่องมือที่ไม่ก่อให้เกิดประกายไฟ  
+P243: ใช้มาตรการป้องกันประจุไฟฟ้าสถิต  
+P261: หลีกเลี่ยงการหายใจเอาควัน/ก๊าซ/ละออง/ไอระเหย/สเปรย์เข้าไป  
+P264: ล้างมือให้สะอาดหลังจากใช้งาน  
+P271: ใช้เฉพาะภายนอกอาคารหรือในพื้นที่ที่มีการระบายอากาศที่ดี  
+P280: สวมถุงมือป้องกัน/ชุดป้องกัน/อุปกรณ์ป้องกันดวงตา/อุปกรณ์ป้องกันใบหน้า  
+P303 + P361 + P353: ถ้าสัมผัสผิวหนัง (หรือเส้นผม): ให้กำจัด/ถอดเสื้อผ้าที่ได้รับการปนเปื้อนออกทันที ล้างผิวหนังด้วยน้ำ/ฝักบัว  
+P304 + P340: ถ้าหายใจเข้าไป: ให้ย้ายคนไปยังที่ที่มีอากาศบริสุทธิ์ และทำให้หายใจได้สะดวก  
+P305 + P351 + P338: ถ้าเข้าตา: ล้างออกด้วยน้ำสะอาดหลายๆ ครั้งอย่างระมัดระวัง หากใส่คอนแทกเลนส์อยู่ ให้ถอดออกหากทำได้ไม่ยาก และล้างทำความสะอาดต่อไป  
+P319: หากรู้สึกไม่สบาย ให้ไปพบแพทย์  
+P337 + P317: หากการระคายเคืองดวงตามีอยู่อย่างต่อเนื่อง: ให้พบแพทย์  
+P370 + P378: ในกรณีเกิดเพลิงไหม้: ใช้คาร์บอนไดออกไซด์ เคมีผง หรือโฟมเพื่อดับเพลิง  
+P403 + P235: เก็บในสถานที่ที่มีอากาศถ่ายเทได้สะดวก เก็บในที่เย็น  
+P405: จัดเก็บปิดล็อกไว้  
+
+2.3 อันตรายอื่นๆ: ไม่มีข้อมูล  
+
+ส่วนที่ 3: องค์ประกอบ / ข้อมูลเกี่ยวกับส่วนผสม (Composition/information on ingredients)
+
+3.1 สารเคมี  
+ชื่ออื่น: Acetic acid ethyl ester, acetic ether, vinegar naphtha  
+
+เอทิล อะซิเตต  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                หน้า 3 ของ 12  
+
+  
+หมายเลข CAS: 141-78-6  
+หมายเลข EC: 205-500-4  
+หมายเลข EC-Index: 607-022-00-5  
+สูตรโมเลกุล: CH₃COOC₂H₅  
+น้ำหนักโมเลกุล: 88.11 กรัม/โมล  
+ปริมาณร้อยละ: ≤100  
+
+ส่วนผสมที่เป็นอันตรายตามข้อกำหนด (EC) ฉบับที่ 1272/2008  
+
+องค์ประกอบ: ความเข้มข้น | การจัดประเภท  
+เอทิล อะซิเตต  
+หมายเลข CAS: 141-78-6  
+หมายเลข EC: 205-500-4  
+หมายเลข EC-Index: 607-022-00-5  
+≤100% | ของเหลวไวไฟ (ประเภทย่อย 2), H225  
+| การระคายเคืองต่อดวงตา (ประเภทย่อย 2), H319  
+| ความเป็นพิษต่ออวัยวะเป้าหมายอย่างเฉพาะเจาะจงจากการรับสัมผัสครั้งเดียว (ประเภทย่อย 3), ระบบประสาทส่วนกลาง, H336  
+
+สำหรับข้อความแบบเต็มของข้อความแสดงความอันตรายที่แสดงไว้ในส่วนนี้ โปรดดูส่วนที่ 16  
+
+ส่วนที่ 4: มาตรการการปฐมพยาบาล (First aid measures)
+
+4.1 คำอธิบายของมาตรการการปฐมพยาบาล  
+
+ข้อแนะนำทั่วไป: ให้แสดงเอกสารข้อมูลความปลอดภัยนี้ต่อแพทย์เมื่อเข้าสู่ระบบหายใจ  
+เมื่อเข้าสู่ระบบหายใจ ให้เคลื่อนย้ายผู้ป่วยไปยังที่ที่มีอากาศบริสุทธิ์ ทำให้ผู้ป่วยตัวอุ่นอยู่ตลอดเวลา หากผู้ป่วยมีอาการหายใจไม่สะดวกหรือหายใจสั้นๆ ให้ออกซิเจนแก่ผู้ป่วย ให้ใช้เครื่องช่วยหายใจในกรณีที่ผู้ป่วยไม่มีการหายใจ หรืออยู่ภายใต้การดูแลของแพทย์เท่านั้น ห้ามช่วยเหลือผู้ป่วยโดยวิธีเป่าลมหายใจลักษณะปากต่อปาก หรือเป่าลมหายใจเข้าทางจมูก สามารถใช้อุปกรณ์/เครื่องมือที่เหมาะสมได้  
+เมื่อสัมผัสผิวหนัง: ถอดเสื้อผ้าที่ปนเปื้อนสารเคมีออก ล้างผิวหนังด้วยน้ำและสบู่ หากมีอาการเป็นพิษ ให้แก้ปัญหาเช่นเดียวกับกรณีการสูดดมแล้วรีบไปพบแพทย์ ทำความสะอาดเสื้อผ้าที่ปนเปื้อนก่อนนำกลับมาใช้ใหม่ เสื้อผ้าที่ปนเปื้อนสารเคมี อาจติดไฟและลุกไหม้อย่างรวดเร็วและรุนแรง  
+เมื่อเข้าตา: รีบล้างตาทันทีด้วยน้ำสะอาด อย่างน้อย 15 นาที แล้วรีบไปพบแพทย์  
+เมื่อเข้าสู่ระบบทางเดินอาหาร: รีบบ้วนปากทันทีด้วยน้ำสะอาดในปริมาณมาก อย่าทำให้อาเจียนออกมา ทำให้ผู้ป่วยตัวอุ่นอยู่ตลอดเวลา หากผู้ป่วยมีอาการหายใจไม่สะดวกหรือหายใจสั้นๆ ให้ออกซิเจนแก่ผู้ป่วย ให้ใช้เครื่องช่วยหายใจในกรณีที่ผู้ป่วยไม่มีการหายใจ หรืออยู่ภายใต้การดูแลของแพทย์เท่านั้น ห้ามช่วยเหลือผู้ป่วยโดยวิธีเป่าลมหายใจลักษณะปากต่อปาก หรือเป่าลมหายใจเข้าทางจมูก สามารถใช้อุปกรณ์/เครื่องมือที่เหมาะสมได้ ห้ามให้อะไรก็ตามทางปากแก่ผู้ป่วยที่ไม่รู้สึกตัว  
+
+เอทิล อะซิเตต  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                หน้า 4 ของ 12  
+
+  
+4.2 อาการและผลกระทบที่สำคัญทั้งที่เกิดแบบเฉียบพลันและที่เกิดภายหลัง  
+อาการและผลกระทบที่สำคัญอธิบายไว้ในหัวข้อ 2.2 และหัวข้อ 11  
+
+4.3 ข้อควรพิจารณาทางการแพทย์ที่ต้องทำทันที และการดูแลรักษาเฉพาะที่สำคัญที่ควรดำเนินการ  
+หากกลืนกินในปริมาณมาก ให้ผู้ป่วยดื่มน้ำทันที (2 แก้ว) หลังจากนั้นให้กินถ่านกัมมันต์ 20–40 กรัม ละลายในน้ำ 200–400 มิลลิลิตร ระวังการสำลัก ห้ามทำให้อาเจียน ทำให้ผู้ป่วยหายใจได้สะดวก ยาล้างลำไส้ ให้ใช้โซเดียมซัลเฟต 1 ช้อนโต๊ะ ผสมน้ำ 250 มิลลิลิตร ข้อบ่งชี้สำหรับแพทย์เมื่อกลืนกินในปริมาณมาก ให้ล้างท้อง  
+
+ส่วนที่ 5: มาตรการในการดับเพลิง (Firefighting measures)
+
+5.1 สารดับเพลิง  
+สารดับเพลิงที่เหมาะสม: คาร์บอนไดออกไซด์ ผงเคมีแห้ง หรือโฟม ลดความร้อนที่เกิดจากเพลิงไหม้ โดยใช้ละอองน้ำ  
+
+5.2 ความเป็นอันตรายเฉพาะที่เกิดจากสารเคมี  
+ถ้าเกิดเพลิงไหม้ ไอระเหยที่เกิดขึ้นอาจเกิดส่วนผสมที่สามารถระเบิดได้กับอากาศที่อุณหภูมิแวดล้อมที่เหมาะสม ไอระเหยจะแพร่กระจายไปในระดับพื้นดินเนื่องจากหนักกว่าอากาศ และย้อนกลับมาติดไฟได้  
+
+5.3 คำแนะนำสำหรับนักดับเพลิง  
+สวมชุดป้องกันไฟ และหน้ากากช่วยหายใจ  
+
+5.4 ข้อมูลเพิ่มเติม  
+ใช้ขั้นตอนมาตรฐานสำหรับการดับเพลิงที่เกิดจากสารเคมี ให้ป้องกันการเกิดไฟฟ้าสถิต และป้องกันไม่ให้น้ำที่ใช้ดับเพลิงแล้วไหลลงสู่แหล่งน้ำบนดินหรือใต้ดิน  
+
+ส่วนที่ 6: มาตรการจัดการเมื่อมีการหกรั่วไหล (Accidental release measures)
+
+6.1 ข้อควรระวังส่วนบุคคล อุปกรณ์ป้องกัน และวิธีการปฏิบัติงานกรณีเหตุฉุกเฉิน  
+ย้ายคนไปอยู่ในพื้นที่ปลอดภัย และให้อยู่บริเวณเหนือลมจากพื้นที่ที่มีการหกหรือรั่ว ให้เคลื่อนย้ายสิ่งที่สามารถติดไฟได้ทั้งหมดออกจากบริเวณ สวมชุดป้องกันสารเคมี และหน้ากากช่วยหายใจ ถ้าไม่มีความเสี่ยงอื่นใด ให้ปิดบริเวณที่มีการรั่วนั้น  
+
+6.2 ข้อควรระวังด้านสิ่งแวดล้อม  
+ให้เก็บหรือดูดซับสารเคมีที่รั่วไหลด้วยทรายหรือดิน ปรึกษาผู้เชี่ยวชาญ ป้องกันการไหลลงท่อระบายน้ำ หากมีการรั่วไหลเกิดขึ้น ให้ปรึกษาเจ้าหน้าที่ที่เกี่ยวข้องเพื่อกำจัด  
+
+6.3 วิธีและวัสดุสำหรับการกักเก็บและทำความสะอาด  
+เมื่อหกรั่วไหล อาจทำปฏิกิริยากับสารที่ติดไฟได้ ทำให้เกิดไฟไหม้หรือระเบิด และทำให้เกิดควันพิษ ควรดำเนินการป้องกันการเกิดไฟฟ้าสถิต (ทำให้ไอของสารอินทรีย์ติดไฟ) ดูดซับด้วยวัสดุที่ไม่ทำปฏิกิริยากับสารเคมี เช่น ทราย ซิลิกาเจล หรือ  
+
+เอทิล อะซิเตต  
+บริษัท อาร์ซีไอ แล็บสแกน จำกัด                                                                                                                                                                                                                หน้า 5 ของ 12  
+
+  
+แผ่นดูดซับสารเคมี แล้วเก็บกวาดใส่
+
+Ethyl Acetate  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 6 of 12 
+
+Predicted No Effect Concentration (PNEC)  
+Compartment  Value  
+Fresh water   0.26 mg/l  
+Fresh water sediment  1.25 mg/kg  
+Marine water   0.026 mg/l  
+Marine sediment  0.125 mg/kg  
+Soil    0.24 mg/kg  
+
+8.2 Exposure Control  
+Engineering Controls  
+Use the product in areas free from light and ignition sources. Perform operations within a fume hood and ensure exhaust fans are activated.  
+
+Personal Protective Equipment (PPE)  
+Eye/Face Protection  
+Wear chemical splash goggles.  
+
+Skin Protection  
+Wear appropriate chemical-resistant clothing and boots made of rubber or plastic.  
+
+Hand Protection  
+- Wear butyl rubber gloves when handling chemical mists.  
+- Glove selection shall comply with EU Directive 89/686 EEC and standard EN 374.  
+
+Respiratory Protection  
+Wear a chemical vapor filtering mask. In confined spaces with high vapor or mist concentrations, use filter type A (EN 141 or EN 14387) for organic vapors.  
+
+Environmental Risk Control  
+Prevent discharge into drainage systems.  
+
+Section 9: Physical and Chemical Properties  
+
+9.1 Physical and Chemical Property Data  
+
+General Appearance: State   Liquid  
+Color   Colorless-clear  
+Odor   Fruit-like odor  
+Odor Threshold Value   Not specified  
+pH   Not specified  
+Melting Point   -83 ºC  
+
+Ethyl Acetate  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 7 of 12 
+
+Boiling Point   77 ºC at 1013 hPa  
+Flash Point   -4 ºC (closed cup)  
+Evaporation Rate   Not specified  
+Flammability (solid, gas)   Not specified  
+Explosive Limits: Minimum   2.1 % (V)  
+Maximum    11.5 % (V)  
+Vapor Pressure   97 hPa at 20ºC  
+Relative Vapor Density   3.04  
+Density   0.900 g/ml at 20ºC  
+Water Solubility   85.3 g/l at 20ºC  
+Octanol-Water Partition Coefficient (log Pow)   0.73  
+Autoignition Temperature   460 ºC  
+Decomposition Temperature   Not specified  
+Viscosity   0.44 mPa·s at 20ºC  
+Explosive Properties   Non-explosive  
+Oxidizing Properties   Not an oxidizing agent  
+
+Section 10: Stability and Reactivity  
+
+10.1 Reactivity  
+Sensitive to heat, light, and air.  
+
+10.2 Chemical Stability  
+Stable under normal conditions when stored properly.  
+
+10.3 Hazardous Reactions  
+May explode upon contact with alkali metals and hydrides.  
+May pose hazards when reacting with strong oxidizers, fluorine, chlorosulfonic acid, potassium tert-butoxide, sodium amide, oleum.  
+
+10.4 Conditions to Avoid  
+High temperatures, open flames, and sparks.  
+
+10.5 Incompatible Materials  
+Alkali metals, fluorine, hydrides, strong oxidizers, moisture, air, and light; fuming sulfuric acid, lithium aluminum hydride, chlorosulfonic acid.  
+Unsuitable materials for use include various plastics.  
+
+10.6 Hazardous Decomposition Products  
+Upon combustion, produces carbon monoxide and carbon dioxide gases.  
+
+Ethyl Acetate  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 8 of 12 
+
+Section 11: Toxicological Information  
+
+11.1 Toxicological Effects Data  
+Acute Toxicity  
+LD50 (oral, rat): 5620 mg/kg  
+LD50 (dermal, rabbit): >18000 mg/kg  
+
+Acute Oral Toxicity  
+Symptoms: Mucosal irritation, loss of appetite, drowsiness, headache  
+
+Acute Inhalation Toxicity  
+Mucosal irritation, loss of appetite  
+
+Skin Corrosion/Irritation  
+Contact causes skin dryness and roughness due to dehydration.  
+
+Eye Damage/Eye Irritation  
+Irritation  
+
+Sensitization Potential to Respiratory Tract or Skin  
+Mouse skin sensitization test: Negative result.  
+Long-term exposure may lead to sensitization.  
+
+Mutagenicity  
+Bacterial reverse mutation assay (Ames test): Negative result.  
+
+Carcinogenicity  
+No data available.  
+
+Reproductive Toxicity  
+No data available.  
+
+Developmental Toxicity  
+No data available.  
+
+Specific Organ Toxicity After Single Exposure  
+May cause dizziness or lightheadedness.  
+
+Specific Organ Toxicity After Repeated Exposure  
+No data available.  
+
+Hazard from Accidental Ingestion  
+No data available.  
+
+Additional Information  
+High oral ingestion may cause excessive salivation, nausea, vomiting, drowsiness, respiratory failure.  
+If aspirated into lungs during vomiting, may induce chemical pneumonitis.  
+Handle with caution, similar to other chemicals.  
+
+Ethyl Acetate  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 9 of 12 
+
+Section 12: Ecological Information  
+
+12.1 Toxicity  
+Fish Toxicity   LC50 P. promelas: 230 mg/l / 96 h  
+Daphnia magna Toxicity   EC50: 717 mg/l / 48 h  
+Other Aquatic Invertebrates  
+Algal Toxicity   IC5 Desmodesmus subspicatus: 3300 mg/l / 48 h  
+Bacterial Toxicity   EC10 Ps. Putida: 2900 mg/l / 16 h  
+
+12.2 Persistence and Biodegradability  
+Biodegradability   100% / 28 days; readily biodegradable.  
+
+12.3 Bioaccumulation Potential  
+Octanol-Water Partition Coefficient (log Pow): 0.73 (experimental)  
+Not expected to bioaccumulate (log P o/w < 1).  
+
+12.4 Mobility in Soil  
+No data available.  
+
+12.5 Other Ecological Effects  
+Ecotoxicological effects: Toxic to fish and crustacea. No significant hazard to wastewater treatment systems when used and managed appropriately.  
+Do not dispose into water bodies, wastewater, or soil.  
+
+Ethyl Acetate  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 10 of 12 
+
+Section 13: Disposal Considerations  
+
+13.1 Disposal Methods  
+Product  
+There is no specific EC regulation governing disposal of this chemical or its waste as country-specific hazardous waste. Each EC member state has its own national legislation. Contact authorized waste management authorities or licensed waste disposal companies for guidance on proper disposal methods. Alternatively, incineration in a chemical waste incinerator equipped with a afterburner and scrubber system may be considered, but special care must be taken regarding fire risk due to high flammability. Authorization from relevant authorities is required.  
+
+Contaminated Packaging  
+Dispose according to local regulations. Contaminated packaging shall be handled similarly to the chemical itself. Clean, uncontaminated packaging may be disposed of as household waste or recycled/reused.  
+
+Section 14: Transport Information  
+
+Road Transport (ADR/RID)  
+UN Number   1173  
+Proper Shipping Name   ETHYL ACETATE  
+Hazard Class   3  
+Packaging Group   II  
+Environmental Hazard   No  
+Special Precautions for Users   Yes  
+
+Maritime Transport (IMDG)  
+UN Number   1173  
+Proper Shipping Name   ETHYL ACETATE  
+Hazard Class   3  
+Packaging Group   II  
+Marine Pollution   No  
+Special Precautions for Users   Yes  
+EmS   F-E S-D  
+
+Air Transport (IATA)  
+UN Number   1173  
+Proper Shipping Name   ETHYL ACETATE  
+Hazard Class   3  
+Packaging Group   II  
+Environmental Hazard   No  
+Special Precautions for Users   No  
+
+Domestic Waterway Transport (AND/ADNR)  
+(Not applicable)  
+
+Ethyl Acetate  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 11 of 12 
+
+Section 15: Regulatory Information  
+
+This safety data sheet was prepared in accordance with the Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+
+15.1 Specific Safety, Health, and Environmental Regulations for the Substance or Mixture  
+No data available.  
+
+15.2 Chemical Safety Assessment  
+No chemical safety assessment has been conducted for this product.  
+
+Section 16: Other Information  
+
+Complete text of hazard statements shown in Sections 2 and 3:  
+H225   Highly flammable liquid and vapor  
+H319   Causes serious eye irritation  
+H336   May cause drowsiness or dizziness  
+EUH066   Repeated exposure may cause skin dryness or cracking  
+
+Precautionary Statements  
+Check labels and safety data before use. Avoid actions that may generate sparks.  
+
+References  
+Globally Harmonized System of Classification and Labelling of Chemicals (GHS).  
+Labelling according to EC Directives 67/548 EEC and Regulation (EC) No 1272/2008.  
+Transport information according to Recommendations on the Transport of Dangerous Goods, Model Regulations. Twelfth revised edition. United Nations.  
+Institute for Occupational Safety and Health of the German Social Accident Insurance in Sankt Augustin/Germany, Source: IFA for Databases on hazardous substances (GESTIS).  
+
+Ethyl Acetate  
+RCI Labscan Co., Ltd.                                                                                                                                                                                                                Page 12 of 12 
+
+Additional Information  
+Contact RCI Labscan Co., Ltd.  
+
+Revision Date  
+01/04/2021  
+
+The information provided herein is based on current available data. This document is intended solely as a guide for safe handling, use, storage, transport, and disposal of the substance. It does not constitute product quality certification. The data presented reflect only the inherent properties of this substance and do not include information on mixtures with other substances or processes beyond those described herein.

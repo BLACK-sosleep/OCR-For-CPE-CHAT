@@ -1,0 +1,475 @@
+Steel 
+Safety Data Sheet  
+according to Regulation (EC) No. 1907/2006 (REACH) with its amendment Regulation (EU) 2020/878  
+Issue date: 13/03/2024   Revision date: 13/11/2024   Supersedes version of: 13/03/2024   Version: 2.0 
+  
+   
+13/11/2024 (Revision date) GB - en 1/9 
+ 
+SECTION 1: Identification of the substance/mixture and of the company/undertaking 
+1.1. Product identifier 
+Product form : Mixture 
+Product name : Steel 
+Product code : B1169, B2400, B2401, B2402, B2403, B2404, B2405, B2406, B2407, B2408, B2409, 
+B2410, B2411, B2412, B2413, B2414, B2415, B2416, B2417, B2418, B2419, B2420, 
+B2423, B2424, B2425, B2500, B2501, B2502, B2503, B2504, B2505, B2506, B2507, 
+B2508, B2510, B2511, B2512, B2513, B2514, B2515, B2516, B2517, B2518, B2519, 
+B2520, B2521, B2522, B2523, B2524, B2525, B2526, B2630, B2631, B2632, B2633, 
+B2750, B2751, B2752, B2753, B2754, B2755, B2756, B2757, B2758, B2759, B2760, 
+B2761, B2762, B2763, B2764, B2765 
+Product group : End product 
+1.2. Relevant identified uses of the substance or mixture and uses advised against  
+1.2.1. Relevant identified uses 
+Main use category : Professional use 
+Use of the substance/mixture : Laboratory chemicals 
+Function or use category : Laboratory chemicals 
+1.2.2. Uses advised against 
+No additional information available 
+1.3. Details of the supplier of the safety data sheet 
+1.4. Emergency telephone number 
+Emergency number : +44 (0) 7990 767375 
+SECTION 2: Hazards identification 
+2.1. Classification of the substance or mixture 
+Classification according to Regulation (EC) No. 1272/2008 [CLP] 
+Not classified 
+Adverse physicochemical, human health and environmental effects 
+To our knowledge, this product does not present any particular risk, provided it is handled in accordance with good occupational hygiene and safety 
+practice. 
+2.2. Label elements 
+Labelling according to Regulation (EC) No. 1272/2008 [CLP] 
+EUH-statements : EUH210 - Safety data sheet available on request. 
+2.3. Other hazards 
+Contains no PBT and/or vPvB substances ≥ 0.1% assessed in accordance with REACH Annex XIII 
+ 
+The mixture does not contain substance(s) included in the list established in accordance with Article 59(1) of REACH for having endocrine disrupting 
+properties, or substance(s) are not identified as having endocrine disrupting properties in accordance with the criteria set out in Commission 
+Delegated Regulation (EU) 2017/2100 or Commission Regulation (EU) 2018/605 at a concentration equal to or greater than 0,1 % 
+ 
+Elemental Microanalysis Ltd 
+1 Hameldown Road 
+Okehampton, Devon, EX20 1UB 
+GB United Kingdom 
+T +44 1837 54446 
+enquiries@microanalysis.co.uk, https://www.elementalmicroanalysis.com/ 
+
+Steel 
+Safety Data Sheet  
+according to Regulation (EC) No. 1907/2006 (REACH) with its amendment Regulation (EU) 2020/878  
+ 
+ 
+   
+13/11/2024 (Revision date) GB - en 2/9 
+ 
+SECTION 3: Composition/information on ingredients 
+3.1. Substances 
+Not applicable 
+3.2. Mixtures 
+Name Product identifier % Classification according to 
+Regulation (EC) No. 1272/2008 
+[CLP] 
+CHROMIUM 
+substance with national workplace exposure limit(s) 
+(AT, BE, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, 
+HU, IE, NL, PL, PT, SE, SI, SK, IS, CH); substance 
+with a Community workplace exposure limit 
+CAS-No.: 7440-47-3 
+EC-No.: 231-157-5 
+≤ 30 Not classified 
+CARBON 
+substance with national workplace exposure limit(s) 
+(AT, GB, PL) 
+CAS-No.: 7440-44-0 
+EC-No.: 215-609-9 
+≤ 4 Not classified 
+ 
+SECTION 4: First aid measures 
+4.1. Description of first aid measures 
+First-aid measures after inhalation : Remove person to fresh air and keep comfortable for breathing. 
+First-aid measures after skin contact : Wash skin with plenty of water. 
+First-aid measures after eye contact : Rinse eyes with water as a precaution. 
+First-aid measures after ingestion : Call a poison center or a doctor if you feel unwell. 
+4.2. Most important symptoms and effects, both acute and delayed 
+No additional information available 
+4.3. Indication of any immediate medical attention and special treatment needed  
+Treat symptomatically. 
+SECTION 5: Firefighting measures 
+5.1. Extinguishing media 
+Suitable extinguishing media : Water spray. Dry powder. Foam. 
+5.2. Special hazards arising from the substance or mixture 
+Hazardous decomposition products in case of fire : Toxic fumes may be released. 
+5.3. Advice for firefighters 
+Protection during firefighting : Do not attempt to take action without suitable protective equipment. Self-contained 
+breathing apparatus. Complete protective clothing. 
+SECTION 6: Accidental release measures 
+6.1. Personal precautions, protective equipment and emergency procedures 
+6.1.1. For non-emergency personnel 
+Emergency procedures : Ventilate spillage area. 
+
+Steel 
+Safety Data Sheet  
+according to Regulation (EC) No. 1907/2006 (REACH) with its amendment Regulation (EU) 2020/878  
+ 
+ 
+   
+13/11/2024 (Revision date) GB - en 3/9 
+ 
+6.1.2. For emergency responders 
+Protective equipment : Do not attempt to take action without suitable protective equipment. For further information 
+refer to section 8: "Exposure controls/personal protection". 
+6.2. Environmental precautions 
+Avoid release to the environment. 
+6.3. Methods and material for containment and cleaning up 
+Methods for cleaning up : Mechanically recover the product. 
+Other information : Dispose of materials or solid residues at an authorized site. 
+6.4. Reference to other sections 
+For further information refer to section 13. 
+SECTION 7: Handling and storage 
+7.1. Precautions for safe handling 
+Precautions for safe handling : Ensure good ventilation of the work station. Wear personal protective equipment. 
+Hygiene measures : Do not eat, drink or smoke when using this product. Always wash hands after handling the 
+product. 
+7.2. Conditions for safe storage, including any incompatibilities 
+Storage conditions : Store in a well-ventilated place. Keep cool. 
+7.3. Specific end use(s) 
+No additional information available 
+SECTION 8: Exposure controls/personal protection 
+8.1. Control parameters 
+8.1.1 National occupational exposure and biological limit values 
+ 
+CHROMIUM (7440-47-3) 
+EU - Indicative Occupational Exposure Limit (IOEL) 
+Local name Chromium metal 
+IOEL TWA 2 mg/m³ 
+Regulatory reference COMMISSION DIRECTIVE 2006/15/EC 
+United Kingdom - Occupational Exposure Limits 
+Local name Chromium 
+WEL TWA (OEL TWA) 0.5 mg/m³ 
+0.5 mg/m³ Chromium (II) compounds (as Cr) 
+0.5 mg/m³ Chromium (III) compounds (as Cr) 
+Regulatory reference EH40/2005 (Fourth edition, 2020). HSE 
+United Kingdom - Biological limit values 
+Local name Chromium VI 
+BMGV 10 µmol/mol creatinine Parameter: chromium - Medium: urine - Sampling time: Post shift 
+Regulatory reference EH40/2005 (Fourth edition, 2020). HSE 
+ 
+
+Steel 
+Safety Data Sheet  
+according to Regulation (EC) No. 1907/2006 (REACH) with its amendment Regulation (EU) 2020/878  
+ 
+ 
+   
+13/11/2024 (Revision date) GB - en 4/9 
+ 
+CARBON (7440-44-0) 
+United Kingdom - Occupational Exposure Limits 
+Local name Graphite 
+WEL TWA (OEL TWA) 10 mg/m³ inhalable dust 
+4 mg/m³ respirable 
+Regulatory reference EH40/2005 (Fourth edition, 2020). HSE 
+8.1.2. Recommended monitoring procedures 
+No additional information available 
+8.1.3. Air contaminants formed 
+No additional information available 
+8.1.4. DNEL and PNEC 
+No additional information available 
+8.1.5. Control banding 
+No additional information available 
+8.2. Exposure controls 
+8.2.1. Appropriate engineering controls 
+Appropriate engineering controls: 
+Ensure good ventilation of the work station. 
+8.2.2. Personal protection equipment 
+Personal protective equipment symbol(s): 
+   
+8.2.2.1. Eye and face protection 
+Eye protection: 
+Safety glasses 
+8.2.2.2. Skin protection 
+Skin and body protection: 
+Wear suitable protective clothing 
+ 
+Hand protection: 
+Protective gloves 
+8.2.2.3. Respiratory protection 
+Respiratory protection: 
+In case of insufficient ventilation, wear suitable respiratory equipment 
+8.2.2.4. Thermal hazards 
+No additional information available 
+8.2.3. Environmental exposure controls 
+Environmental exposure controls: 
+Avoid release to the environment. 
+SECTION 9: Physical and chemical properties 
+9.1. Information on basic physical and chemical properties 
+Physical state : Solid 
+
+
+Steel 
+Safety Data Sheet  
+according to Regulation (EC) No. 1907/2006 (REACH) with its amendment Regulation (EU) 2020/878  
+ 
+ 
+   
+13/11/2024 (Revision date) GB - en 5/9 
+ 
+Colour : Not available 
+Odour : Not available 
+Odour threshold : Not available 
+Melting point : Not available 
+Freezing point : Not applicable 
+Boiling point : Not available 
+Flammability : Non flammable. 
+Explosive limits : Not applicable 
+Lower explosion limit : Not applicable 
+Upper explosion limit : Not applicable 
+Flash point : Not applicable 
+Auto-ignition temperature : Not applicable 
+Decomposition temperature : Not available 
+pH : Not available 
+pH solution : Not available 
+Viscosity, kinematic : Not applicable 
+Solubility : Not available 
+Partition coefficient n-octanol/water (Log Kow) : Not available 
+Vapour pressure : Not available 
+Vapour pressure at 50°C : Not available 
+Density : Not available 
+Relative density : Not available 
+Relative vapour density at 20°C : Not applicable 
+Particle size : Not available 
+9.2. Other information 
+9.2.1. Information with regard to physical hazard classes 
+No additional information available 
+9.2.2. Other safety characteristics 
+No additional information available 
+SECTION 10: Stability and reactivity 
+10.1. Reactivity 
+The product is non-reactive under normal conditions of use, storage and transport. 
+10.2. Chemical stability 
+Stable under normal conditions. 
+10.3. Possibility of hazardous reactions 
+No dangerous reactions known under normal conditions of use. 
+10.4. Conditions to avoid 
+None under recommended storage and handling conditions (see section 7). 
+10.5. Incompatible materials 
+No additional information available 
+10.6. Hazardous decomposition products 
+Under normal conditions of storage and use, hazardous decomposition products should not be produced. 
+SECTION 11: Toxicological information 
+11.1. Information on hazard classes as defined in Regulation (EC) No 1272/2008  
+Acute toxicity (oral) : Not classified 
+Acute toxicity (dermal) : Not classified 
+
+Steel 
+Safety Data Sheet  
+according to Regulation (EC) No. 1907/2006 (REACH) with its amendment Regulation (EU) 2020/878  
+ 
+ 
+   
+13/11/2024 (Revision date) GB - en 6/9 
+ 
+Acute toxicity (inhalation) : Not classified 
+ 
+CHROMIUM (7440-47-3) 
+LD50 oral rat > 5000 mg/kg Source: ECHA 
+LC50 Inhalation - Rat > 5.41 mg/l air Animal: rat, Guideline: OECD Guideline 403 (Acute Inhalation Toxicity) 
+LC50 Inhalation - Rat (Dust/Mist) > 5.41 mg/l Source: ECHA 
+ 
+CARBON (7440-44-0) 
+LD50 oral rat > 10000 mg/kg Source: International Uniform ChemicaL Information Database 
+LC50 Inhalation - Rat (Vapours) > 64.4 mg/l 
+ 
+Skin corrosion/irritation : Not classified 
+ 
+Serious eye damage/irritation : Not classified 
+ 
+Respiratory or skin sensitisation : Not classified 
+ 
+Germ cell mutagenicity : Not classified 
+ 
+Carcinogenicity : Not classified 
+ 
+CHROMIUM (7440-47-3) 
+IARC group 3 - Not classifiable 
+ 
+Reproductive toxicity : Not classified 
+ 
+STOT-single exposure : Not classified 
+ 
+STOT-repeated exposure : Not classified 
+ 
+CHROMIUM (7440-47-3) 
+LOAEC (inhalation, rat, dust/mist/fume, 90 days) ≥ 0.0044 mg/l air Animal: rat, Guideline: OECD Guideline 413 (Subchronic Inhalation 
+Toxicity: 90-Day Study) 
+ 
+Aspiration hazard : Not classified 
+ 
+Steel  
+Viscosity, kinematic Not applicable 
+11.2. Information on other hazards 
+No additional information available 
+SECTION 12: Ecological information 
+12.1. Toxicity 
+Ecology - general : The product is not considered harmful to aquatic organisms nor to cause long-term adverse 
+effects in the environment. 
+Hazardous to the aquatic environment, short–term 
+(acute) 
+: Not classified 
+Hazardous to the aquatic environment, long–term 
+(chronic) 
+: Not classified 
+Not rapidly degradable 
+ 
+CHROMIUM (7440-47-3) 
+LC50 - Fish [1] 13.9 – 210 mg/l Source: GESTIS 
+EC50 - Crustacea [1] 13.1 – 14.7 mg/l Test organisms (species): Daphnia magna 
+EC50 72h - Algae [1] 0.1 – 17.8 mg/l Source: GESTIS 
+ 
+CARBON (7440-44-0) 
+LC50 - Fish [1] 5600 mg/l 
+12.2. Persistence and degradability 
+No additional information available 
+
+Steel 
+Safety Data Sheet  
+according to Regulation (EC) No. 1907/2006 (REACH) with its amendment Regulation (EU) 2020/878  
+ 
+ 
+   
+13/11/2024 (Revision date) GB - en 7/9 
+ 
+12.3. Bioaccumulative potential 
+CHROMIUM (7440-47-3) 
+Partition coefficient n-octanol/water (Log Pow) 0.23 Source: SRC 
+ 
+CARBON (7440-44-0) 
+Partition coefficient n-octanol/water (Log Pow) 0.78 Source: Quantitative Structure Activity Relation 
+12.4. Mobility in soil 
+No additional information available 
+12.5. Results of PBT and vPvB assessment 
+No additional information available 
+12.6. Endocrine disrupting properties 
+No additional information available 
+12.7. Other adverse effects 
+No additional information available 
+SECTION 13: Disposal considerations 
+13.1. Waste treatment methods 
+Waste treatment methods : Dispose of contents/container in accordance with licensed collector’s sorting instructions. 
+SECTION 14: Transport information 
+In accordance with ADR / IMDG / IATA / ADN / RID 
+ADR IMDG IATA ADN RID 
+14.1. UN number or ID number 
+Not regulated Not regulated Not regulated Not regulated Not regulated 
+14.2. UN proper shipping name 
+Not regulated Not regulated Not regulated Not regulated Not regulated 
+14.3. Transport hazard class(es) 
+Not regulated Not regulated Not regulated Not regulated Not regulated 
+14.4. Packing group 
+Not regulated Not regulated Not regulated Not regulated Not regulated 
+14.5. Environmental hazards 
+Not regulated Not regulated Not regulated Not regulated Not regulated 
+No supplementary information available 
+14.6. Special precautions for user 
+Overland transport 
+Not regulated 
+ 
+Transport by sea 
+Not regulated 
+ 
+
+Steel 
+Safety Data Sheet  
+according to Regulation (EC) No. 1907/2006 (REACH) with its amendment Regulation (EU) 2020/878  
+ 
+ 
+   
+13/11/2024 (Revision date) GB - en 8/9 
+ 
+Air transport 
+Not regulated 
+ 
+Inland waterway transport 
+Not regulated 
+ 
+Rail transport 
+Not regulated 
+14.7. Maritime transport in bulk according to IMO instruments 
+Not applicable 
+SECTION 15: Regulatory information 
+15.1. Safety, health and environmental regulations/legislation specific for the substance or mixture  
+15.1.1. EU-Regulations 
+REACH Annex XVII (Restriction List) 
+Contains no substance(s) listed on REACH Annex XVII (Restriction Conditions) 
+REACH Annex XIV (Authorisation List) 
+Contains no substance(s) listed on REACH Annex XIV (Authorisation List) 
+REACH Candidate List (SVHC) 
+Contains no substance(s) listed on the REACH Candidate List 
+PIC Regulation (Prior Informed Consent) 
+Contains no substance(s) listed on the PIC list (Regulation EU 649/2012 concerning the export and import of hazardous chemicals) 
+POP Regulation (Persistent Organic Pollutants) 
+Contains no substance(s) listed on the POP list (Regulation EU 2019/1021 on persistent organic pollutants) 
+Ozone Regulation (1005/2009) 
+Contains no substance(s) listed on the Ozone Depletion list (Regulation EU 1005/2009 on substances that deplete the ozone layer) 
+Explosives Precursors Regulation (2019/1148) 
+Contains no substance(s) listed on the Explosives Precursors list (Regulation EU 2019/1148 on the marketing and use of explosives precursors) 
+Drug Precursors Regulation (273/2004) 
+Contains no substance(s) listed on the Drug Precursors list (Regulation EC 273/2004 on the manufacture and the placing on market of certain 
+substances used in the illicit manufacture of narcotic drugs and psychotropic substances) 
+15.1.2. National regulations 
+No additional information available 
+15.2. Chemical safety assessment 
+No chemical safety assessment has been carried out 
+SECTION 16: Other information 
+Abbreviations and acronyms: 
+ADN European Agreement concerning the International Carriage of Dangerous Goods by Inland Waterways 
+ADR European Agreement concerning the International Carriage of Dangerous Goods by Road 
+ATE Acute Toxicity Estimate 
+BCF Bioconcentration factor 
+BLV Biological limit value 
+BOD Biochemical oxygen demand (BOD) 
+
+Steel 
+Safety Data Sheet  
+according to Regulation (EC) No. 1907/2006 (REACH) with its amendment Regulation (EU) 2020/878  
+ 
+ 
+   
+13/11/2024 (Revision date) GB - en 9/9 
+ 
+Abbreviations and acronyms: 
+COD Chemical oxygen demand (COD) 
+DMEL Derived Minimal Effect level 
+DNEL Derived-No Effect Level 
+EC-No. European Community number 
+EC50 Median effective concentration 
+EN European Standard 
+IARC International Agency for Research on Cancer 
+IATA International Air Transport Association 
+IMDG International Maritime Dangerous Goods 
+LC50 Median lethal concentration 
+LD50 Median lethal dose 
+LOAEL Lowest Observed Adverse Effect Level 
+NOAEC No-Observed Adverse Effect Concentration 
+NOAEL No-Observed Adverse Effect Level 
+NOEC No-Observed Effect Concentration 
+OECD Organisation for Economic Co-operation and Development 
+OEL Occupational Exposure Limit 
+PBT Persistent Bioaccumulative Toxic 
+PNEC Predicted No-Effect Concentration 
+RID Regulations concerning the International Carriage of Dangerous Goods by Rail 
+SDS Safety Data Sheet 
+STP Sewage treatment plant 
+ThOD Theoretical oxygen demand (ThOD) 
+TLM Median Tolerance Limit 
+VOC Volatile Organic Compounds 
+CAS-No. Chemical Abstract Service number 
+N.O.S. Not Otherwise Specified 
+vPvB Very Persistent and Very Bioaccumulative 
+ED Endocrine disruptor 
+ 
+Full text of H- and EUH-statements: 
+EUH210 Safety data sheet available on request. 
+ 
+The classification complies with : ATP 12 
+Safety Data Sheet (SDS)_EMAL, EU 
+This information is based on our current knowledge and is intended to describe the product for the purposes of health, safety and environmental 
+requirements only. It should not therefore be construed as guaranteeing any specific property of the product.
